@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Washington (2027)"
-description: "42 open sales internships in Washington, at Enterprise Mobility, Aerotek, Docusign and others. Updated every day."
+description: "43 open sales internships in Washington, at Enterprise Mobility, Aerotek, Docusign and others. Updated every day."
 ---
 
 # Sales internships in Washington (2027)
 
-**42 open at 12 companies, newest first. Updated Dec 25, 2026.**
+**43 open at 13 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [Washington on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=washington&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Washington on SalesJobs.Now](https:
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/?job=509b8a4d-8478-49d2-bf24-cf71a9b7d7c9&utm_source=github&utm_medium=sales-internship-list) | Seattle, WA |  | Dec 25 |
 | Arista Networks | [Intern - Associate Account Manager](https://salesjobs.now/jobs/intern-associate-account-manager-eac7ce4428db?utm_source=github&utm_medium=sales-internship-list) | Seattle, WA | $50,000–$55,000/yr | Dec 22 |
 | Schindler | [Construction Sales Intern](https://salesjobs.now/jobs/construction-sales-intern-3b44e580d0ec?utm_source=github&utm_medium=sales-internship-list) | Seattle, WA |  | Nov 30 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-2dd25cf3bec6?utm_source=github&utm_medium=sales-internship-list) | Seattle, WA |  | Nov 30 |

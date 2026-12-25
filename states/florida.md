@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Florida (2027)"
-description: "28 open sales internships in Florida, at Trane Technologies, Aerotek, United Rentals and others. Updated every day."
+description: "30 open sales internships in Florida, at Trane Technologies, Aerotek, United Rentals and others. Updated every day."
 ---
 
 # Sales internships in Florida (2027)
 
-**28 open at 18 companies, newest first. Updated Dec 25, 2026.**
+**30 open at 19 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=florida&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -17,6 +17,8 @@ Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://s
 | CDW | [2027 Sales Internship - Tampa](https://salesjobs.now/jobs/2027-sales-internship-tampa-a11ae56e3de8?utm_source=github&utm_medium=sales-internship-list) | Tampa, FL | $19/hr | Dec 17 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-e576805e9285?utm_source=github&utm_medium=sales-internship-list) | Tallahassee, FL | $15.35–$19.75/hr | Dec 16 |
 | Arrive Logistics | [Business Development Internship (Summer 2027)](https://salesjobs.now/jobs/business-development-internship-summer-2027-729911114da5?utm_source=github&utm_medium=sales-internship-list) | Tampa, FL |  | Dec 14 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-92b318635179?utm_source=github&utm_medium=sales-internship-list) | Fort Lauderdale, FL |  | Dec 10 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-ec81ba3290c8?utm_source=github&utm_medium=sales-internship-list) | Orlando, FL |  | Dec 10 |
 | Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-106e0b1d3694?utm_source=github&utm_medium=sales-internship-list) | Pensacola, FL | $21–$30/hr | Dec 8 |
 | LP Building Solutions | [Outside Sales Intern- Tampa](https://salesjobs.now/jobs/outside-sales-intern-tampa-8b65c76e57bc?utm_source=github&utm_medium=sales-internship-list) | Tampa, FL |  | Nov 20 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-b2b15b50865a?utm_source=github&utm_medium=sales-internship-list) | Jacksonville, FL |  | Nov 17 |

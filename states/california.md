@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in California (2027)"
-description: "60 open sales internships in California, at Aerotek, Keysight, Neurocrine Biosciences and others. Updated every day."
+description: "61 open sales internships in California, at Aerotek, Keysight, Neurocrine Biosciences and others. Updated every day."
 ---
 
 # Sales internships in California (2027)
 
-**60 open at 37 companies, newest first. Updated Dec 25, 2026.**
+**61 open at 37 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [California on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=california&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -24,6 +24,7 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 | Live Nation Entertainment | [Brand Partnerships Intern](https://salesjobs.now/jobs/brand-partnerships-intern-19b70c8f50d3?utm_source=github&utm_medium=sales-internship-list) | Beverly Hills, CA | $18.47–$20.00/hr | Dec 15 |
 | Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-b372c3c1b3e6?utm_source=github&utm_medium=sales-internship-list) | Salida, CA | $19.23/hr | Dec 11 |
 | Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-fc69406e6217?utm_source=github&utm_medium=sales-internship-list) | Bakersfield, CA | $19.23/hr | Dec 11 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-bf1ddf11e5ac?utm_source=github&utm_medium=sales-internship-list) | Ontario, CA | $22/hr | Dec 10 |
 | NVIDIA | [Segment Sales Intern, NVIDIA Cloud Partner - Summer 2027](https://salesjobs.now/jobs/segment-sales-intern-nvidia-cloud-partner-summer-2027-713689cdffe2?utm_source=github&utm_medium=sales-internship-list) | Santa Clara, CA | $20–$94/hr | Dec 10 |
 | Marsh McLennan | [Sales Intern](https://salesjobs.now/jobs/sales-intern-05db33bdc8cd?utm_source=github&utm_medium=sales-internship-list) | Walnut Creek, CA | $34,800–$59,400/yr | Dec 9 |
 | Bloom Energy | [AI Ecosystem Sales Associate Intern](https://salesjobs.now/jobs/ai-ecosystem-sales-associate-intern-2f7cf5131015?utm_source=github&utm_medium=sales-internship-list) | San Jose, CA | $45.75–$50/hr | Dec 8 |

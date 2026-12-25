@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Ohio (2027)"
-description: "29 open sales internships in Ohio, at Aerotek, United Rentals, Vertiv and others. Updated every day."
+description: "31 open sales internships in Ohio, at Aerotek, United Rentals, Vertiv and others. Updated every day."
 ---
 
 # Sales internships in Ohio (2027)
 
-**29 open at 17 companies, newest first. Updated Dec 25, 2026.**
+**31 open at 18 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [Ohio on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=ohio&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -18,6 +18,8 @@ Read from the companies' own careers pages. [Ohio on SalesJobs.Now](https://sale
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-8edbe1bb300e?utm_source=github&utm_medium=sales-internship-list) | Cleveland, OH | $19.15–$27.55/hr | Dec 18 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-53b68e0a68f6?utm_source=github&utm_medium=sales-internship-list) | Ohio |  | Dec 18 |
 | RPM International | [Sales Associate Intern](https://salesjobs.now/jobs/sales-associate-intern-0fb544487589?utm_source=github&utm_medium=sales-internship-list) | Beachwood, OH |  | Dec 18 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-041385451e38?utm_source=github&utm_medium=sales-internship-list) | Columbus, OH | $22–$23/hr | Dec 10 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-1b030068ef3f?utm_source=github&utm_medium=sales-internship-list) | Youngstown, OH |  | Dec 10 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-10786eaba754?utm_source=github&utm_medium=sales-internship-list) | Cleveland, OH |  | Dec 8 |
 | Fortune Brands Innovations | [Inside Sales Intern](https://salesjobs.now/jobs/inside-sales-intern-2e0e176dfca3?utm_source=github&utm_medium=sales-internship-list) | North Olmsted, OH | $33,300–$45,760/yr | Dec 3 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-403e88f05840?utm_source=github&utm_medium=sales-internship-list) | Perrysburg, OH |  | Dec 2 |

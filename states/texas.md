@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Texas (2027)"
-description: "80 open sales internships in Texas, at Sherwin-Williams, Texas AirSystems, Aerotek and others. Updated every day."
+description: "81 open sales internships in Texas, at Sherwin-Williams, Texas AirSystems, Aerotek and others. Updated every day."
 ---
 
 # Sales internships in Texas (2027)
 
-**80 open at 45 companies, newest first. Updated Dec 25, 2026.**
+**81 open at 46 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=texas&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -37,6 +37,7 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-0abd3db0fc4e?utm_source=github&utm_medium=sales-internship-list) | San Antonio, TX |  | Nov 13 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-2be4bebbb322?utm_source=github&utm_medium=sales-internship-list) | San Marcos, TX |  | Nov 13 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-b28111b4ad5e?utm_source=github&utm_medium=sales-internship-list) | Abilene, TX |  | Nov 13 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-eb134604ec93?utm_source=github&utm_medium=sales-internship-list) | Irving, TX |  | Nov 10 |
 | Hines | [REDI Private Wealth Solutions Sales Summer Intern](https://salesjobs.now/jobs/redi-private-wealth-solutions-sales-summer-intern-0172fe413f70?utm_source=github&utm_medium=sales-internship-list) | Houston, TX |  | Nov 10 |
 | Enterprise Mobility | [Summer Internship - Sales Management Trainee](https://salesjobs.now/jobs/summer-internship-sales-management-trainee-c8d62bbc2c96?utm_source=github&utm_medium=sales-internship-list) | Texas | $14/hr | Nov 10 |
 | Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-96e84124579f?utm_source=github&utm_medium=sales-internship-list) | Houston, TX | $19.23/hr | Nov 10 |

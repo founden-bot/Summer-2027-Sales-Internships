@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Wisconsin (2027)"
-description: "24 open sales internships in Wisconsin, at Steinhafels, Aerotek, Sherwin-Williams and others. Updated every day."
+description: "26 open sales internships in Wisconsin, at Steinhafels, Uline, Aerotek and others. Updated every day."
 ---
 
 # Sales internships in Wisconsin (2027)
 
-**24 open at 14 companies, newest first. Updated Dec 25, 2026.**
+**26 open at 14 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [Wisconsin on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=wisconsin&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -14,6 +14,7 @@ Read from the companies' own careers pages. [Wisconsin on SalesJobs.Now](https:/
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Hilton Grand Vacations | [2027 Summer Sales Internship](https://salesjobs.now/jobs/2027-summer-sales-internship-733284091ee5?utm_source=github&utm_medium=sales-internship-list) | Wisconsin Dells, WI | $20/hr | Dec 11 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-a57df280be91?utm_source=github&utm_medium=sales-internship-list) | Milwaukee, WI |  | Dec 10 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-7575e1b26fb3?utm_source=github&utm_medium=sales-internship-list) | Deforest, WI |  | Dec 9 |
 | Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-2ebb2884c246?utm_source=github&utm_medium=sales-internship-list) | Appleton, WI |  | Nov 18 |
 | UnitedHealth Group | [Enterprise Partnership Internship - PBDP -Milwaukee, WI](https://salesjobs.now/jobs/enterprise-partnership-internship-pbdp-milwaukee-wi-8235c82ba4d6?utm_source=github&utm_medium=sales-internship-list) | Milwaukee, WI | $18.00–$32.00/hr | Nov 17 |
@@ -31,6 +32,7 @@ Read from the companies' own careers pages. [Wisconsin on SalesJobs.Now](https:/
 | Sherwin-Williams | [2027 Management and Sales Summer Internship (Twin Cities)](https://salesjobs.now/jobs/2027-management-and-sales-summer-internship-twin-cities-f3a20f727ecf?utm_source=github&utm_medium=sales-internship-list) | Burnsville, MN and 12 more places |  | Nov 7 |
 | Grainger | [On-Campus Sales Intern - UW Madison](https://salesjobs.now/jobs/on-campus-sales-intern-uw-madison-d23a0e38f359?utm_source=github&utm_medium=sales-internship-list) | Madison, WI | $19.00/hr | Nov 7 |
 | Uline | [Sales Analyst Internship - Summer 2027](https://salesjobs.now/jobs/sales-analyst-internship-summer-2027-417492dcd164?utm_source=github&utm_medium=sales-internship-list) | Pleasant Prairie, WI |  | Oct 29 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-daaaa52c9df8?utm_source=github&utm_medium=sales-internship-list) | Kenosha, WI |  | Oct 28 |
 | Rockwell Automation | [Intern, Customer Success Professional](https://salesjobs.now/jobs/intern-customer-success-professional-aaf0a7f3f54c?utm_source=github&utm_medium=sales-internship-list) | Milwaukee, WI | $19–$28/hr | Oct 21 |
 | ProMach | [Intern - Inside Sales Specialist](https://salesjobs.now/jobs/intern-inside-sales-specialist-0b6625c5e3b5?utm_source=github&utm_medium=sales-internship-list) | Pewaukee, WI |  | Oct 19 |
 | Sherwin-Williams | [2027 Management and Sales Summer Internship (Milwaukee)](https://salesjobs.now/jobs/2027-management-and-sales-summer-internship-milwaukee-47cfff45ec72?utm_source=github&utm_medium=sales-internship-list) | Milwaukee, WI and 24 more places |  | Oct 1 |

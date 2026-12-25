@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Arizona (2027)"
-description: "14 open sales internships in Arizona, at Grainger, Aerotek, Arrive Logistics and others. Updated every day."
+description: "15 open sales internships in Arizona, at Grainger, Aerotek, Arrive Logistics and others. Updated every day."
 ---
 
 # Sales internships in Arizona (2027)
 
-**14 open at 13 companies, newest first. Updated Dec 25, 2026.**
+**15 open at 14 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [Arizona on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=arizona&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -16,6 +16,7 @@ Read from the companies' own careers pages. [Arizona on SalesJobs.Now](https://s
 | Taylor Morrison | [Sales Intern](https://salesjobs.now/jobs/sales-intern-206aceb22cb0?utm_source=github&utm_medium=sales-internship-list) | Arizona |  | Dec 21 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-0721a43a7607?utm_source=github&utm_medium=sales-internship-list) | Phoenix, AZ | $17.45–$22.50/hr | Dec 16 |
 | Arrive Logistics | [Business Development Internship (Summer 2027)](https://salesjobs.now/jobs/business-development-internship-summer-2027-3d40b5b846be?utm_source=github&utm_medium=sales-internship-list) | Phoenix, AZ |  | Dec 14 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-c884fa459b9b?utm_source=github&utm_medium=sales-internship-list) | Phoenix, AZ |  | Dec 10 |
 | Sparklight | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-ed515166314e?utm_source=github&utm_medium=sales-internship-list) | Phoenix, AZ |  | Nov 11 |
 | Carrier | [Field Sales Intern - Summer](https://salesjobs.now/jobs/field-sales-intern-summer-5a21d7fcd527?utm_source=github&utm_medium=sales-internship-list) | Phoenix, AZ | $43,500–$87,500/yr | Nov 10 |
 | Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-0138b6eb8942?utm_source=github&utm_medium=sales-internship-list) | Tempe, AZ |  | Nov 10 |

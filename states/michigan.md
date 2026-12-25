@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Michigan (2027)"
-description: "37 open sales internships in Michigan, at The Kendall Group, Enterprise Mobility, Trace3 and others. Updated every day."
+description: "38 open sales internships in Michigan, at The Kendall Group, Enterprise Mobility, Trace3 and others. Updated every day."
 ---
 
 # Sales internships in Michigan (2027)
 
-**37 open at 29 companies, newest first. Updated Dec 25, 2026.**
+**38 open at 30 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [Michigan on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=michigan&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -16,6 +16,7 @@ Read from the companies' own careers pages. [Michigan on SalesJobs.Now](https://
 | MillerKnoll | [AI Solutions Engineering Intern](https://salesjobs.now/jobs/ai-solutions-engineering-intern-ae276dbe30e9?utm_source=github&utm_medium=sales-internship-list) | Holland, MI |  | Dec 18 |
 | USA TODAY Co. | [Sales & Marketing Intern](https://salesjobs.now/jobs/sales-marketing-intern-41395a26f41b?utm_source=github&utm_medium=sales-internship-list) | Michigan |  | Dec 15 |
 | Hilton Grand Vacations | [2027 Summer Sales Internship](https://salesjobs.now/jobs/2027-summer-sales-internship-6fc68978129b?utm_source=github&utm_medium=sales-internship-list) | Boyne Falls, MI | $20/hr | Dec 11 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-71dba6c7113d?utm_source=github&utm_medium=sales-internship-list) | Novi, MI |  | Dec 10 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-617dd6da478f?utm_source=github&utm_medium=sales-internship-list) | Lansing, MI |  | Dec 8 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-135f48a286c8?utm_source=github&utm_medium=sales-internship-list) | Grand Rapids, MI |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-6ee3ad86a069?utm_source=github&utm_medium=sales-internship-list) | Romulus, MI |  | Dec 2 |

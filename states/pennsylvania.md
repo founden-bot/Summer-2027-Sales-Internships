@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Pennsylvania (2027)"
-description: "37 open sales internships in Pennsylvania, at Enterprise Mobility, Aerotek, Trane Technologies and others. Updated every day."
+description: "40 open sales internships in Pennsylvania, at Enterprise Mobility, Aerotek, Trane Technologies and others. Updated every day."
 ---
 
 # Sales internships in Pennsylvania (2027)
 
-**37 open at 17 companies, newest first. Updated Dec 25, 2026.**
+**40 open at 18 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [Pennsylvania on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=pennsylvania&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -15,6 +15,9 @@ Read from the companies' own careers pages. [Pennsylvania on SalesJobs.Now](http
 |---|---|---|---|---|
 | Synopsys | [Summer 2027 Technical Sales Internship](https://salesjobs.now/jobs/summer-2027-technical-sales-internship-6725b51c6d6c?utm_source=github&utm_medium=sales-internship-list) | Canonsburg, PA |  | Dec 18 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-85bbcd561fcd?utm_source=github&utm_medium=sales-internship-list) | Pennsylvania |  | Dec 15 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-ac6cffa6ece6?utm_source=github&utm_medium=sales-internship-list) | Pittsburgh, PA |  | Dec 10 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-4aefc86a379b?utm_source=github&utm_medium=sales-internship-list) | Allentown, PA |  | Dec 10 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-98979d22cbbf?utm_source=github&utm_medium=sales-internship-list) | Philadelphia, PA |  | Dec 10 |
 | Cumulus Media | [Promotions & Sales Intern](https://salesjobs.now/jobs/promotions-sales-intern-9927e65f2fbd?utm_source=github&utm_medium=sales-internship-list) | Allentown, PA | $15.00/hr | Dec 4 |
 | The Hershey Company | [Intern Sales Strategy & Planning (Summer 2027)](https://salesjobs.now/jobs/intern-sales-strategy-planning-summer-2027-b2e33aed6c11?utm_source=github&utm_medium=sales-internship-list) | Hershey, PA |  | Nov 30 |
 | Minitab | [Sales Operations Analyst Intern](https://salesjobs.now/jobs/sales-operations-analyst-intern-fc3295921fcd?utm_source=github&utm_medium=sales-internship-list) | State College, PA |  | Nov 20 |

@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Oregon (2027)"
-description: "6 open sales internships in Oregon, at Aerotek, Enterprise Mobility, Marsh McLennan and others. Updated every day."
+description: "7 open sales internships in Oregon, at Aerotek, Enterprise Mobility, Marsh McLennan and others. Updated every day."
 ---
 
 # Sales internships in Oregon (2027)
 
-**6 open at 5 companies, newest first. Updated Dec 25, 2026.**
+**7 open at 6 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [Oregon on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=oregon&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Oregon on SalesJobs.Now](https://sa
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-b8f5ce7e14b9?utm_source=github&utm_medium=sales-internship-list) | Portland, OR | $23/hr | Dec 16 |
 | Enterprise Mobility | [Sales Management Trainee Summer 2027 Internship](https://salesjobs.now/jobs/sales-management-trainee-summer-2027-internship-2c68bd7659da?utm_source=github&utm_medium=sales-internship-list) | Oregon | $18.50/hr | Nov 10 |
 | Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-56240ea339c2?utm_source=github&utm_medium=sales-internship-list) | Salem, OR | $19.23/hr | Nov 10 |
 | Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-6065716d80b3?utm_source=github&utm_medium=sales-internship-list) | Beaverton, OR | $19.23/hr | Nov 10 |

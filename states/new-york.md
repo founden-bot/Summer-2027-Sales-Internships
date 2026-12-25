@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in New York (2027)"
-description: "42 open sales internships in New York, at iHeartMedia, Coca-Cola Beverages Northeast, S&P Global and others. Updated every day."
+description: "43 open sales internships in New York, at iHeartMedia, Coca-Cola Beverages Northeast, S&P Global and others. Updated every day."
 ---
 
 # Sales internships in New York (2027)
 
-**42 open at 29 companies, newest first. Updated Dec 25, 2026.**
+**43 open at 30 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [New York on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=new-york&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -23,6 +23,7 @@ Read from the companies' own careers pages. [New York on SalesJobs.Now](https://
 | Coca-Cola Beverages Northeast | [Sales & Operations Intern - Syracuse University](https://salesjobs.now/jobs/sales-operations-intern-syracuse-university-5c8b3d424ad8?utm_source=github&utm_medium=sales-internship-list) | Syracuse, NY | $20.00/hr | Dec 14 |
 | S&P Global | [Summer intern, Inside Sales](https://salesjobs.now/jobs/summer-intern-inside-sales-1fd9ff920956?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $25–$30/hr | Dec 11 |
 | S&P Global | [Summer Intern, Americas Sales Strategy](https://salesjobs.now/jobs/summer-intern-americas-sales-strategy-035d2660ee91?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $25–$30/hr | Dec 11 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-8cf3730b2bf5?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $23.50/hr | Dec 10 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-e6aefdb93b5b?utm_source=github&utm_medium=sales-internship-list) | Valley Cottage, NY | $20.45–$30.70/hr | Dec 7 |
 | SAP | [SAP Customer Success iXp Intern – SAP Innovation Experience Customer Engagement Support NYC](https://salesjobs.now/jobs/sap-customer-success-ixp-intern-sap-innovation-experience-customer-engagement-b7b6e00f5036?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $25–$44/hr | Dec 7 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-11f98dbc7828?utm_source=github&utm_medium=sales-internship-list) | Bohemia, NY | $20.50–$32.85/hr | Dec 4 |
