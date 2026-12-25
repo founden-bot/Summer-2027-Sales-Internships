@@ -13,8 +13,8 @@ Read from its own careers page. [Uline on SalesJobs.Now](https://salesjobs.now/p
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/?job=509b8a4d-8478-49d2-bf24-cf71a9b7d7c9&utm_source=github&utm_medium=sales-internship-list) | Seattle, WA |  | Dec 25 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-f2d75b9338a5?utm_source=github&utm_medium=sales-internship-list) | Chicago, IL | $22/hr | Dec 23 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-509b8a4d8478?utm_source=github&utm_medium=sales-internship-list) | Seattle, WA | $23/hr | Dec 16 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-b8f5ce7e14b9?utm_source=github&utm_medium=sales-internship-list) | Portland, OR | $23/hr | Dec 16 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-a57df280be91?utm_source=github&utm_medium=sales-internship-list) | Milwaukee, WI |  | Dec 10 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-ac6cffa6ece6?utm_source=github&utm_medium=sales-internship-list) | Pittsburgh, PA |  | Dec 10 |

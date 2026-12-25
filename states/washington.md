@@ -13,8 +13,8 @@ Read from the companies' own careers pages. [Washington on SalesJobs.Now](https:
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/?job=509b8a4d-8478-49d2-bf24-cf71a9b7d7c9&utm_source=github&utm_medium=sales-internship-list) | Seattle, WA |  | Dec 25 |
 | Arista Networks | [Intern - Associate Account Manager](https://salesjobs.now/jobs/intern-associate-account-manager-eac7ce4428db?utm_source=github&utm_medium=sales-internship-list) | Seattle, WA | $50,000–$55,000/yr | Dec 22 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-509b8a4d8478?utm_source=github&utm_medium=sales-internship-list) | Seattle, WA | $23/hr | Dec 16 |
 | Schindler | [Construction Sales Intern](https://salesjobs.now/jobs/construction-sales-intern-3b44e580d0ec?utm_source=github&utm_medium=sales-internship-list) | Seattle, WA |  | Nov 30 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-2dd25cf3bec6?utm_source=github&utm_medium=sales-internship-list) | Seattle, WA |  | Nov 30 |
 | Fortive | [Channel Sales Intern](https://salesjobs.now/jobs/channel-sales-intern-273bca89529c?utm_source=github&utm_medium=sales-internship-list) | Everett, WA | $20–$40/hr | Nov 24 |

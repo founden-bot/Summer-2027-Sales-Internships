@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in California (2027)"
-description: "61 open sales internships in California, at Aerotek, Keysight, Neurocrine Biosciences and others. Updated every day."
+description: "57 open sales internships in California, at Aerotek, Keysight, Schindler and others. Updated every day."
 ---
 
 # Sales internships in California (2027)
 
-**61 open at 37 companies, newest first. Updated Dec 25, 2026.**
+**57 open at 36 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [California on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=california&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -14,11 +14,7 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Guardant Health | [Sales Planning Intern](https://salesjobs.now/jobs/sales-planning-intern-fc5037aec6fc?utm_source=github&utm_medium=sales-internship-list) | Palo Alto, CA |  | Dec 24 |
-| Neurocrine Biosciences | [Manufacturing Science and Technology (MSAT) Platform Enablement Intern](https://salesjobs.now/jobs/manufacturing-science-and-technology-msat-platform-enablement-intern-f02c6c062e50?utm_source=github&utm_medium=sales-internship-list) | San Diego, CA | $21–$28.12/hr | Dec 23 |
-| Neurocrine Biosciences | [IT Tech Enablement & Adoption Intern](https://salesjobs.now/jobs/it-tech-enablement-adoption-intern-e60b8fdf3e46?utm_source=github&utm_medium=sales-internship-list) | San Diego, CA | $21–$28.12/hr | Dec 23 |
-| Neurocrine Biosciences | [Business Development and Corporate Strategy Intern](https://salesjobs.now/jobs/business-development-and-corporate-strategy-intern-1dbc160912e0?utm_source=github&utm_medium=sales-internship-list) | San Diego, CA | $21–$28.12/hr | Dec 23 |
 | Cushman & Wakefield | [EIC CM Investment Sales Intern](https://salesjobs.now/jobs/eic-cm-investment-sales-intern-e04210793496?utm_source=github&utm_medium=sales-internship-list) | Los Angeles, CA | $19.55–$23/hr | Dec 23 |
-| Adobe | [2027 Intern - GTM AI Engineer Intern](https://salesjobs.now/jobs/2027-intern-gtm-ai-engineer-intern-68b4897d8e7e?utm_source=github&utm_medium=sales-internship-list) | San Jose, CA | $38.00–$51.00/hr | Dec 23 |
 | Marriott Vacations Worldwide | [Sales Front Desk - Intern](https://salesjobs.now/jobs/sales-front-desk-intern-fce3d968ab27?utm_source=github&utm_medium=sales-internship-list) | Palm Desert, CA |  | Dec 18 |
 | HUD | [GTM Engineer Intern (Summer 2027)](https://salesjobs.now/jobs/gtm-engineer-intern-summer-2027-866a85919d57?utm_source=github&utm_medium=sales-internship-list) | San Francisco, CA |  | Dec 16 |
 | Live Nation Entertainment | [Brand Partnerships Intern](https://salesjobs.now/jobs/brand-partnerships-intern-19b70c8f50d3?utm_source=github&utm_medium=sales-internship-list) | Beverly Hills, CA | $18.47–$20.00/hr | Dec 15 |

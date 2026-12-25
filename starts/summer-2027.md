@@ -1,11 +1,11 @@
 ---
 title: "Sales internships, Summer 2027"
-description: "209 open sales internships whose title names Summer 2027, at Enterprise Mobility, Uline, Sherwin-Williams and others. Updated every day."
+description: "208 open sales internships whose title names Summer 2027, at Enterprise Mobility, Uline, Sherwin-Williams and others. Updated every day."
 ---
 
 # Sales internships, Summer 2027
 
-**209 open at 79 companies, newest first. Updated Dec 25, 2026.**
+**208 open at 79 companies, newest first. Updated Dec 25, 2026.**
 
 Only jobs whose title names this season are here. Many postings leave it out of the title.
 
@@ -13,18 +13,17 @@ Only jobs whose title names this season are here. Many postings leave it out of 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/?job=509b8a4d-8478-49d2-bf24-cf71a9b7d7c9&utm_source=github&utm_medium=sales-internship-list) | Seattle, WA |  | Dec 25 |
 | Guardian Life | [2027 Guardian Summer Intern, Sales Trainee - Atlanta, GA](https://salesjobs.now/jobs/2027-guardian-summer-intern-sales-trainee-atlanta-ga-15b5dab6cec2?utm_source=github&utm_medium=sales-internship-list) | Atlanta, GA | $20–$35/hr | Dec 25 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-f2d75b9338a5?utm_source=github&utm_medium=sales-internship-list) | Chicago, IL | $22/hr | Dec 23 |
 | Tarte Cosmetics | [Summer 2027 Key Accounts Internship](https://salesjobs.now/jobs/summer-2027-key-accounts-internship-06794d1b3c18?utm_source=github&utm_medium=sales-internship-list) | New York | $21/hr | Dec 23 |
 | Attain Sports | [Summer 2027 Sales and Hospitality Intern - Frederick Keys](https://salesjobs.now/jobs/summer-2027-sales-and-hospitality-intern-frederick-keys-9e93b9246b8f?utm_source=github&utm_medium=sales-internship-list) | Frederick, MD |  | Dec 23 |
-| Attain Sports | [Summer 2027 Partnership Activations Intern - Frederick Keys](https://salesjobs.now/jobs/summer-2027-partnership-activations-intern-frederick-keys-1ec8ca305c4f?utm_source=github&utm_medium=sales-internship-list) | Frederick, MD |  | Dec 23 |
 | Love's Travel Stops | [Fleet Sales Intern (Summer 2027)](https://salesjobs.now/jobs/fleet-sales-intern-summer-2027-42278da39f98?utm_source=github&utm_medium=sales-internship-list) | Oklahoma City, OK |  | Dec 22 |
 | UKG | [Sales Internship - Summer 2027](https://salesjobs.now/jobs/sales-internship-summer-2027-588ece6b1ce6?utm_source=github&utm_medium=sales-internship-list) |  |  | Dec 21 |
 | Synopsys | [Summer 2027 Technical Sales Internship](https://salesjobs.now/jobs/summer-2027-technical-sales-internship-6725b51c6d6c?utm_source=github&utm_medium=sales-internship-list) | Canonsburg, PA |  | Dec 18 |
 | Rubrik | [Sales Development Representative Internship, Summer 2027](https://salesjobs.now/jobs/sales-development-representative-internship-summer-2027-23ef74b22d21?utm_source=github&utm_medium=sales-internship-list) | Austin, TX | $30–$32/hr | Dec 18 |
 | Grimco | [Field Sales Intern - Summer 2027](https://salesjobs.now/jobs/field-sales-intern-summer-2027-668b9efed417?utm_source=github&utm_medium=sales-internship-list) | Fenton, MO | $21–$23/hr | Dec 17 |
 | Zimmer Biomet | [2027 Summer Intern, Sales -Minneapolis, MN](https://salesjobs.now/jobs/2027-summer-intern-sales-minneapolis-mn-8b57fc418d25?utm_source=github&utm_medium=sales-internship-list) | Minneapolis, MN |  | Dec 16 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-509b8a4d8478?utm_source=github&utm_medium=sales-internship-list) | Seattle, WA | $23/hr | Dec 16 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-b8f5ce7e14b9?utm_source=github&utm_medium=sales-internship-list) | Portland, OR | $23/hr | Dec 16 |
 | Honeywell | [Sales- Summer 2027 Intern](https://salesjobs.now/jobs/sales-summer-2027-intern-b75ce825a57c?utm_source=github&utm_medium=sales-internship-list) |  | $20.00–$41.50/hr | Dec 16 |
 | HUD | [GTM Engineer Intern (Summer 2027)](https://salesjobs.now/jobs/gtm-engineer-intern-summer-2027-866a85919d57?utm_source=github&utm_medium=sales-internship-list) | San Francisco, CA |  | Dec 16 |
@@ -157,6 +156,7 @@ Only jobs whose title names this season are here. Many postings leave it out of 
 | Ally Logistics | [Sales Internship (Summer 2027)](https://salesjobs.now/jobs/sales-internship-summer-2027-91da42b525ca?utm_source=github&utm_medium=sales-internship-list) | Grand Rapids, MI |  | Nov 4 |
 | Marsh McLennan | [2027 Summer Internship Program: Sales](https://salesjobs.now/jobs/2027-summer-internship-program-sales-1194d0776905?utm_source=github&utm_medium=sales-internship-list) | Beaverton, OR | $18.85/hr | Nov 3 |
 | Marsh McLennan | [2027 Summer Internship Program - Sales Operations](https://salesjobs.now/jobs/2027-summer-internship-program-sales-operations-cbaa4887127a?utm_source=github&utm_medium=sales-internship-list) | Spokane and 1 more place | $18.85/hr | Nov 3 |
+| Heartland Business Systems (HBS) | [Sales Associate - Summer 2027 Internship Program](https://salesjobs.now/jobs/sales-associate-summer-2027-internship-program-a504734352cc?utm_source=github&utm_medium=sales-internship-list) | Little Chute, WI |  | Nov 3 |
 | IMA Financial Group | [Sales Management Intern - Summer 2027](https://salesjobs.now/jobs/sales-management-intern-summer-2027-1564b92d9224?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $18–$22/hr | Nov 2 |
 | PTC | [Inside Sales Intern (Summer 2027)](https://salesjobs.now/jobs/inside-sales-intern-summer-2027-57e8b39750bb?utm_source=github&utm_medium=sales-internship-list) | Boston, MA | $25–$27/hr | Oct 31 |
 | Allegion | [2027 Summer Intern - Multi-Family Sales & Business Development](https://salesjobs.now/jobs/2027-summer-intern-multi-family-sales-business-development-23a9455ef8ea?utm_source=github&utm_medium=sales-internship-list) | Wilmington, DE |  | Oct 31 |
@@ -213,7 +213,6 @@ Only jobs whose title names this season are here. Many postings leave it out of 
 | Mapei | [Concrete Admix Technical Sales Specialist, Intern (Summer 2027) MN](https://salesjobs.now/jobs/concrete-admix-technical-sales-specialist-intern-summer-2027-mn-078eaede572d?utm_source=github&utm_medium=sales-internship-list) | Eagan, MN | up to $23/hr | Sep 1 |
 | Vertiv | [Technical Sales Engineering Intern - IT Channel (Summer 2027)](https://salesjobs.now/jobs/technical-sales-engineering-intern-it-channel-summer-2027-1a788ab35e5d?utm_source=github&utm_medium=sales-internship-list) | Westerville, OH |  | Aug 31 |
 | Texas AirSystems | [HVAC Sales/Project Engineer Internship - Summer 2027 - Dallas](https://salesjobs.now/jobs/hvac-sales-project-engineer-internship-summer-2027-dallas-80c71ad6b5a7?utm_source=github&utm_medium=sales-internship-list) | Irving, TX |  | Aug 25 |
-| Heartland Business Systems (HBS) | [Sales Associate - Summer 2027 Internship Program](https://salesjobs.now/jobs/sales-associate-summer-2027-internship-program-a504734352cc?utm_source=github&utm_medium=sales-internship-list) | Little Chute, WI |  | Aug 25 |
 | Keurig Dr Pepper | [Summer 2027 Intern - Field Sales Management (Irving, TX)](https://salesjobs.now/jobs/summer-2027-intern-field-sales-management-irving-tx-8c796dabac02?utm_source=github&utm_medium=sales-internship-list) | Irving, TX | $28.00/hr | Aug 20 |
 | Keurig Dr Pepper | [Summer 2027 Intern - Field Sales Management (Indianapolis, IN)](https://salesjobs.now/jobs/summer-2027-intern-field-sales-management-indianapolis-in-04229341f2ae?utm_source=github&utm_medium=sales-internship-list) | Indianapolis, IN | $28.00/hr | Aug 20 |
 | Keurig Dr Pepper | [Summer 2027 Intern - Field Sales Management (Houston, TX)](https://salesjobs.now/jobs/summer-2027-intern-field-sales-management-houston-tx-11b4ea906a00?utm_source=github&utm_medium=sales-internship-list) | Houston, TX | $28.00/hr | Aug 20 |

@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Illinois (2027)"
-description: "56 open sales internships in Illinois, at Enterprise Mobility, Aerotek, Steinhafels and others. Updated every day."
+description: "54 open sales internships in Illinois, at Enterprise Mobility, Aerotek, Steinhafels and others. Updated every day."
 ---
 
 # Sales internships in Illinois (2027)
 
-**56 open at 27 companies, newest first. Updated Dec 25, 2026.**
+**54 open at 26 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [Illinois on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=illinois&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -14,8 +14,6 @@ Read from the companies' own careers pages. [Illinois on SalesJobs.Now](https://
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-f2d75b9338a5?utm_source=github&utm_medium=sales-internship-list) | Chicago, IL | $22/hr | Dec 23 |
-| SAP | [SAP Customer Success iXp Intern – SAP Experience Center Showcase Support](https://salesjobs.now/jobs/sap-customer-success-ixp-intern-sap-experience-center-showcase-support-6f6f72f9b34a?utm_source=github&utm_medium=sales-internship-list) | Chicago, IL | $20–$40/hr | Dec 23 |
-| Motorola Solutions | [Global Sales Operations, Accounting (2027 Internship)](https://salesjobs.now/jobs/global-sales-operations-accounting-2027-internship-172aa710bfd1?utm_source=github&utm_medium=sales-internship-list) | Chicago, IL |  | Dec 23 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-e9411c0005de?utm_source=github&utm_medium=sales-internship-list) | East Peoria, IL | $18.20–$26.25/hr | Dec 18 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-09a2c3dd28b8?utm_source=github&utm_medium=sales-internship-list) | Dekalb, IL | $20.45–$30.70/hr | Dec 15 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-567a753fa208?utm_source=github&utm_medium=sales-internship-list) | Elk Grove Vlg, IL | $20.45–$30.70/hr | Dec 15 |

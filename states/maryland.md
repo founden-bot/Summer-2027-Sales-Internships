@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Maryland (2027)"
-description: "13 open sales internships in Maryland, at Attain Sports, United Rentals, Aerotek and others. Updated every day."
+description: "12 open sales internships in Maryland, at Attain Sports, United Rentals, Aerotek and others. Updated every day."
 ---
 
 # Sales internships in Maryland (2027)
 
-**13 open at 9 companies, newest first. Updated Dec 25, 2026.**
+**12 open at 9 companies, newest first. Updated Dec 25, 2026.**
 
 Read from the companies' own careers pages. [Maryland on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=maryland&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -14,7 +14,6 @@ Read from the companies' own careers pages. [Maryland on SalesJobs.Now](https://
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Attain Sports | [Summer 2027 Sales and Hospitality Intern - Frederick Keys](https://salesjobs.now/jobs/summer-2027-sales-and-hospitality-intern-frederick-keys-9e93b9246b8f?utm_source=github&utm_medium=sales-internship-list) | Frederick, MD |  | Dec 23 |
-| Attain Sports | [Summer 2027 Partnership Activations Intern - Frederick Keys](https://salesjobs.now/jobs/summer-2027-partnership-activations-intern-frederick-keys-1ec8ca305c4f?utm_source=github&utm_medium=sales-internship-list) | Frederick, MD |  | Dec 23 |
 | Johnson Controls | [BEST Sales Intern - Security Systems](https://salesjobs.now/jobs/best-sales-intern-security-systems-5d2bd4587b5a?utm_source=github&utm_medium=sales-internship-list) | Linthicum, MD | $20–$23.50/hr | Dec 18 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-ee3a6978769b?utm_source=github&utm_medium=sales-internship-list) | Baltimore, MD | $20.05–$28.85/hr | Dec 7 |
 | Attain Sports | [Sales Intern, Chesapeake Baysox](https://salesjobs.now/jobs/sales-intern-chesapeake-baysox-531bef15d3b9?utm_source=github&utm_medium=sales-internship-list) | Bowie, MD |  | Dec 7 |
