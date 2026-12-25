@@ -1,0 +1,22 @@
+---
+title: "Keysight: sales internships (2027)"
+description: "7 open sales internships at Keysight. Updated every day."
+---
+
+# Keysight: sales internships (2027)
+
+**7 open, newest first. Updated Dec 25, 2026.**
+
+Read from its own careers page. [Keysight on SalesJobs.Now](https://salesjobs.now/platforms/keysight?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
+
+[All sales internships](../README.md) · [Other companies](../README.md#by-company)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Keysight | [RF/uW/Wireless Solution Engineer, Intern](https://salesjobs.now/jobs/rf-uw-wireless-solution-engineer-intern-af43b65e863d?utm_source=github&utm_medium=sales-internship-list) | Austin, TX |  | Nov 9 |
+| Keysight | [Solutions Engineering, Intern](https://salesjobs.now/jobs/solutions-engineering-intern-362335514958?utm_source=github&utm_medium=sales-internship-list) | Santa Clara, CA | $46.03/hr | Oct 30 |
+| Keysight | [RF/uW Solutions Engineering Intern](https://salesjobs.now/jobs/rf-uw-solutions-engineering-intern-e87a113deea1?utm_source=github&utm_medium=sales-internship-list) | El Segundo, CA |  | Oct 27 |
+| Keysight | [RF/uW Solution Engineering Intern](https://salesjobs.now/jobs/rf-uw-solution-engineering-intern-04c1b2e2ea79?utm_source=github&utm_medium=sales-internship-list) | Columbia, MD |  | Oct 22 |
+| Keysight | [Solutions Engineering Intern](https://salesjobs.now/jobs/solutions-engineering-intern-39459bc90e48?utm_source=github&utm_medium=sales-internship-list) | San Diego, CA and 2 more places |  | Oct 20 |
+| Keysight | [Quantum Application Engineering & Business Development Intern](https://salesjobs.now/jobs/quantum-application-engineering-business-development-intern-bf80443a81f4?utm_source=github&utm_medium=sales-internship-list) | Santa Rosa, CA | $34.39/hr | Oct 9 |
+| Keysight | [Sales Development Engineer Intern](https://salesjobs.now/jobs/sales-development-engineer-intern-263ec9a48488?utm_source=github&utm_medium=sales-internship-list) | Santa Rosa, CA | $27.93–$30.08/hr | Sep 29 |

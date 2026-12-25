@@ -1,0 +1,19 @@
+---
+title: "Sales internships in New Hampshire (2027)"
+description: "4 open sales internships in New Hampshire, at ALKU, Bottomline, Coca-Cola Beverages Northeast and others. Updated every day."
+---
+
+# Sales internships in New Hampshire (2027)
+
+**4 open at 4 companies, newest first. Updated Dec 25, 2026.**
+
+Read from the companies' own careers pages. [New Hampshire on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=new-hampshire&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+
+[All sales internships](../README.md) · [Other states](../README.md#by-state)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Graybar | [Summer 2027 Intern - Sales](https://salesjobs.now/jobs/summer-2027-intern-sales-83dfc71acdc9?utm_source=github&utm_medium=sales-internship-list) | Manchester, NH | $20.00/hr | Dec 7 |
+| Coca-Cola Beverages Northeast | [Sales & Operations Intern](https://salesjobs.now/jobs/sales-operations-intern-77b7cbb88e85?utm_source=github&utm_medium=sales-internship-list) | Londonderry, NH | $20.00/hr | Nov 25 |
+| Bottomline | [Vendor Sales Intern](https://salesjobs.now/jobs/vendor-sales-intern-56cfb3ff336a?utm_source=github&utm_medium=sales-internship-list) | Portsmouth, NH |  | Nov 16 |
+| ALKU | [Sales Internship Program](https://salesjobs.now/jobs/sales-internship-program-c35006c8af0e?utm_source=github&utm_medium=sales-internship-list) | Durham, NH | $16–$18/hr | Feb 28, 2025 |

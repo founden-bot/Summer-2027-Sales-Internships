@@ -1,0 +1,16 @@
+---
+title: "Sales internships in Wyoming (2027)"
+description: "1 open sales internships in Wyoming, at United Rentals. Updated every day."
+---
+
+# Sales internships in Wyoming (2027)
+
+**1 open at 1 company, newest first. Updated Dec 25, 2026.**
+
+Read from the companies' own careers pages. [Wyoming on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=wyoming&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+
+[All sales internships](../README.md) · [Other states](../README.md#by-state)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-867a4ad5b1dd?utm_source=github&utm_medium=sales-internship-list) | Cheyenne, WY |  | Dec 9 |

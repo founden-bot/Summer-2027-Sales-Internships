@@ -1,0 +1,30 @@
+---
+title: "Sales internships in Massachusetts (2027)"
+description: "15 open sales internships in Massachusetts, at ALKU, Coca-Cola Beverages Northeast, PTC and others. Updated every day."
+---
+
+# Sales internships in Massachusetts (2027)
+
+**15 open at 12 companies, newest first. Updated Dec 25, 2026.**
+
+Read from the companies' own careers pages. [Massachusetts on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=massachusetts&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+
+[All sales internships](../README.md) · [Other states](../README.md#by-state)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Johnson Controls | [BEST Sales Intern - Fire](https://salesjobs.now/jobs/best-sales-intern-fire-9672f73258f6?utm_source=github&utm_medium=sales-internship-list) | Canton, MA | $20.00–$23.50/hr | Dec 21 |
+| State Street | [Sales Enablement- Summer internship - CRD](https://salesjobs.now/jobs/sales-enablement-summer-internship-crd-c188d36658f8?utm_source=github&utm_medium=sales-internship-list) | Burlington, MA | $41,600–$65,000/yr | Dec 17 |
+| Sage Hospitality Group | [Sales & Marketing Intern](https://salesjobs.now/jobs/sales-marketing-intern-75746554ee28?utm_source=github&utm_medium=sales-internship-list) | Boston, MA | $25.00/hr | Dec 17 |
+| InterSystems | [Sales Operations Intern](https://salesjobs.now/jobs/sales-operations-intern-908dbcbbfbb7?utm_source=github&utm_medium=sales-internship-list) | Boston, MA |  | Dec 17 |
+| Medtronic | [Surgical Sales Internship - Summer 2027](https://salesjobs.now/jobs/surgical-sales-internship-summer-2027-d500fb44f18d?utm_source=github&utm_medium=sales-internship-list) | Boston, MA |  | Dec 15 |
+| PTC | [Strategic Technology Alliances Intern (Summer 2027)](https://salesjobs.now/jobs/strategic-technology-alliances-intern-summer-2027-6f93522887ce?utm_source=github&utm_medium=sales-internship-list) | Boston, MA | $25–$28/hr | Dec 11 |
+| Coca-Cola Beverages Northeast | [Sales & Operations Intern - Needham, MA](https://salesjobs.now/jobs/sales-operations-intern-needham-ma-b6c986dd13a8?utm_source=github&utm_medium=sales-internship-list) | Needham, MA | $20.00/hr | Nov 25 |
+| Coca-Cola Beverages Northeast | [Sales & Operations Intern - Greenfield, MA](https://salesjobs.now/jobs/sales-operations-intern-greenfield-ma-ad4a800e9dfd?utm_source=github&utm_medium=sales-internship-list) | Greenfield, MA | $20.00/hr | Nov 25 |
+| Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-9753d9d401ad?utm_source=github&utm_medium=sales-internship-list) | Woburn, MA | $24.04/hr | Nov 10 |
+| PTC | [Inside Sales Intern (Summer 2027)](https://salesjobs.now/jobs/inside-sales-intern-summer-2027-57e8b39750bb?utm_source=github&utm_medium=sales-internship-list) | Boston, MA | $25–$27/hr | Oct 31 |
+| Hewlett Packard Enterprise | [Sales Cyber Security Intern](https://salesjobs.now/jobs/sales-cyber-security-intern-cc24a4168a3b?utm_source=github&utm_medium=sales-internship-list) | Westford, MA | $26–$30/hr | Oct 27 |
+| Bimbo Bakeries USA | [Sales Intern](https://salesjobs.now/jobs/sales-intern-2ec3fc264328?utm_source=github&utm_medium=sales-internship-list) | Wilmington, MA | $19–$21/hr | Oct 12 |
+| Clean Harbors | [Sales Intern IS / Summer 2027](https://salesjobs.now/jobs/sales-intern-is-summer-2027-f6635b5bd90e?utm_source=github&utm_medium=sales-internship-list) | Norwell, MA | $20/hr | Oct 1 |
+| ALKU | [Sales Internship Program](https://salesjobs.now/jobs/sales-internship-program-837ef99a136c?utm_source=github&utm_medium=sales-internship-list) | Amherst, MA | $16–$18/hr | Feb 28, 2025 |
+| ALKU | [Sales Internship Program](https://salesjobs.now/jobs/sales-internship-program-7df8467ab92f?utm_source=github&utm_medium=sales-internship-list) | Andover, MA | $16–$18/hr | Feb 28, 2025 |

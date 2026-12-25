@@ -1,0 +1,22 @@
+---
+title: "Sales internships in Kansas (2027)"
+description: "7 open sales internships in Kansas, at Aerotek, United Rentals, Kunkel & Associates and others. Updated every day."
+---
+
+# Sales internships in Kansas (2027)
+
+**7 open at 5 companies, newest first. Updated Dec 25, 2026.**
+
+Read from the companies' own careers pages. [Kansas on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=kansas&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+
+[All sales internships](../README.md) · [Other states](../README.md#by-state)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-b1cd696fac00?utm_source=github&utm_medium=sales-internship-list) | Olathe, KS |  | Dec 8 |
+| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-6b00970f1ed4?utm_source=github&utm_medium=sales-internship-list) | Wichita, KS |  | Dec 4 |
+| Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-2443edc715e7?utm_source=github&utm_medium=sales-internship-list) | Overland Park, KS | $19.23/hr | Nov 10 |
+| Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-bc41916a0ba2?utm_source=github&utm_medium=sales-internship-list) | Wichita, KS |  | Nov 10 |
+| Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-650c7aa79b4b?utm_source=github&utm_medium=sales-internship-list) | Wichita, KS | $21–$30/hr | Sep 28 |
+| Sherwin-Williams | [Management and Sales Summer 2027 Internship (Kansas City District)](https://salesjobs.now/jobs/management-and-sales-summer-2027-internship-kansas-city-district-baeebf01e5af?utm_source=github&utm_medium=sales-internship-list) | Lenexa, KS and 3 more places |  | Sep 11 |
+| Kunkel & Associates | [Summer 2027 Internship- Transportation Sales (Kansas City)](https://salesjobs.now/jobs/summer-2027-internship-transportation-sales-kansas-city-c565ae79ae85?utm_source=github&utm_medium=sales-internship-list) | Overland Park, KS |  | Sep 10 |

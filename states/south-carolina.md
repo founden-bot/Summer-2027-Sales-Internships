@@ -1,0 +1,26 @@
+---
+title: "Sales internships in South Carolina (2027)"
+description: "11 open sales internships in South Carolina, at Trane Technologies, Aerotek, Hubbell and others. Updated every day."
+---
+
+# Sales internships in South Carolina (2027)
+
+**11 open at 7 companies, newest first. Updated Dec 25, 2026.**
+
+Read from the companies' own careers pages. [South Carolina on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=south-carolina&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+
+[All sales internships](../README.md) · [Other states](../README.md#by-state)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-96c91bba05d4?utm_source=github&utm_medium=sales-internship-list) | Charleston, SC | $16.10–$20.75/hr | Dec 16 |
+| thyssenkrupp Materials NA | [Sales Intern](https://salesjobs.now/jobs/sales-intern-7bddcf26324a?utm_source=github&utm_medium=sales-internship-list) | Richburg, SC |  | Dec 10 |
+| Hubbell | [2027 Summer Intern: Sales - U.S. Southeast](https://salesjobs.now/jobs/2027-summer-intern-sales-u-s-southeast-80b5b7a06919?utm_source=github&utm_medium=sales-internship-list) | Columbia, SC | $22.50–$29.00/hr | Dec 9 |
+| Trane Technologies | [2027 Technical Sales Intern - Equipment](https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-de7e35b70935?utm_source=github&utm_medium=sales-internship-list) | North Charleston, SC | $21–$30/hr | Nov 24 |
+| Hubbell | [2027 Summer Intern: Sales - U.S. Southeast](https://salesjobs.now/jobs/2027-summer-intern-sales-u-s-southeast-3ac3b19744bb?utm_source=github&utm_medium=sales-internship-list) | Columbia, SC | $22.50–$29.00/hr | Nov 17 |
+| Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-0c1130b26e19?utm_source=github&utm_medium=sales-internship-list) | Daniel Island, SC |  | Nov 16 |
+| Aerotek | [Sales Internship (Charleston, SC)](https://salesjobs.now/jobs/sales-internship-charleston-sc-8c4b705e43c8?utm_source=github&utm_medium=sales-internship-list) | North Charleston, SC |  | Nov 10 |
+| Trane Technologies | [2027 Technical Sales Intern - Controls](https://salesjobs.now/jobs/2027-technical-sales-intern-controls-2208d52aaac1?utm_source=github&utm_medium=sales-internship-list) | West Columbia, SC | $21–$30/hr | Nov 7 |
+| Pepsi Bottling Ventures | [Sales Intern](https://salesjobs.now/jobs/sales-intern-2f319150e47c?utm_source=github&utm_medium=sales-internship-list) | North Myrtle Beach, SC |  | Oct 6 |
+| Trane Technologies | [2027 Technical Sales Intern - Equipment](https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-922ce9746cc9?utm_source=github&utm_medium=sales-internship-list) | Greenville, SC | $21–$30/hr | Aug 31 |
+| Maddox Transformer | [Sales Internship (6 Months)](https://salesjobs.now/jobs/sales-internship-6-months-878e6dbcbd5e?utm_source=github&utm_medium=sales-internship-list) | Greer, SC | $18/hr | May 9, 2025 |

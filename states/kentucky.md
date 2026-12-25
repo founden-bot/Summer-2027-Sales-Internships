@@ -1,0 +1,22 @@
+---
+title: "Sales internships in Kentucky (2027)"
+description: "7 open sales internships in Kentucky, at Aerotek, Gordon Food Service, UnitedHealth Group and others. Updated every day."
+---
+
+# Sales internships in Kentucky (2027)
+
+**7 open at 4 companies, newest first. Updated Dec 25, 2026.**
+
+Read from the companies' own careers pages. [Kentucky on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=kentucky&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+
+[All sales internships](../README.md) · [Other states](../README.md#by-state)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| UnitedHealth Group | [Enterprise Partnerships Internship - PBDP - Owensboro, KY](https://salesjobs.now/jobs/enterprise-partnerships-internship-pbdp-owensboro-ky-7df934ad151e?utm_source=github&utm_medium=sales-internship-list) | Owensboro, KY | $18–$32/hr | Nov 19 |
+| Xometry | [Sales Intern](https://salesjobs.now/jobs/sales-intern-2355ade72bb7?utm_source=github&utm_medium=sales-internship-list) | Lexington, KY | $22.00/hr | Nov 16 |
+| Gordon Food Service | [Sales Intern](https://salesjobs.now/jobs/sales-intern-8fe2c7d394ca?utm_source=github&utm_medium=sales-internship-list) | Shepherdsville, KY | $20.22/hr | Nov 11 |
+| Aerotek | [Sales Internship - Louisville, KY](https://salesjobs.now/jobs/sales-internship-louisville-ky-ac88f7c570b0?utm_source=github&utm_medium=sales-internship-list) | Louisville, KY | $19.23/hr | Nov 10 |
+| Aerotek | [Sales Internship - Lexington, KY](https://salesjobs.now/jobs/sales-internship-lexington-ky-00990d00c4da?utm_source=github&utm_medium=sales-internship-list) | Lexington, KY | $19.23/hr | Nov 10 |
+| Aerotek | [Sales Internship - Florence, KY](https://salesjobs.now/jobs/sales-internship-florence-ky-6fc73b8b9f17?utm_source=github&utm_medium=sales-internship-list) | Florence, KY | $19.23/hr | Nov 10 |
+| Aerotek | [Sales Internship - Bowling Green, KY](https://salesjobs.now/jobs/sales-internship-bowling-green-ky-acc9139190b0?utm_source=github&utm_medium=sales-internship-list) | Bowling Green, KY | $19.23/hr | Nov 10 |

@@ -1,0 +1,21 @@
+---
+title: "Sales internships in Oregon (2027)"
+description: "6 open sales internships in Oregon, at Aerotek, Enterprise Mobility, Marsh McLennan and others. Updated every day."
+---
+
+# Sales internships in Oregon (2027)
+
+**6 open at 5 companies, newest first. Updated Dec 25, 2026.**
+
+Read from the companies' own careers pages. [Oregon on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=oregon&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+
+[All sales internships](../README.md) · [Other states](../README.md#by-state)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Enterprise Mobility | [Sales Management Trainee Summer 2027 Internship](https://salesjobs.now/jobs/sales-management-trainee-summer-2027-internship-2c68bd7659da?utm_source=github&utm_medium=sales-internship-list) | Oregon | $18.50/hr | Nov 10 |
+| Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-56240ea339c2?utm_source=github&utm_medium=sales-internship-list) | Salem, OR | $19.23/hr | Nov 10 |
+| Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-6065716d80b3?utm_source=github&utm_medium=sales-internship-list) | Beaverton, OR | $19.23/hr | Nov 10 |
+| Marsh McLennan | [2027 Summer Internship Program: Sales](https://salesjobs.now/jobs/2027-summer-internship-program-sales-1194d0776905?utm_source=github&utm_medium=sales-internship-list) | Beaverton, OR | $18.85/hr | Nov 3 |
+| Sherwin-Williams | [Management and Sales Summer Internship 2027 (Portland)](https://salesjobs.now/jobs/management-and-sales-summer-internship-2027-portland-b750e8969a7f?utm_source=github&utm_medium=sales-internship-list) | Portland, OR and 8 more places |  | Oct 1 |
+| Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-20a039aeb43c?utm_source=github&utm_medium=sales-internship-list) | Portland, OR | $22.68–$32.40/hr | Aug 31 |

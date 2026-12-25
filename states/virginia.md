@@ -1,0 +1,37 @@
+---
+title: "Sales internships in Virginia (2027)"
+description: "22 open sales internships in Virginia, at Trane Technologies, Aerotek, ALKU and others. Updated every day."
+---
+
+# Sales internships in Virginia (2027)
+
+**22 open at 15 companies, newest first. Updated Dec 25, 2026.**
+
+Read from the companies' own careers pages. [Virginia on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=virginia&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+
+[All sales internships](../README.md) · [Other states](../README.md#by-state)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| CrowdStrike | [Customer Success Launch Intern - TAM (Summer 2027)](https://salesjobs.now/jobs/customer-success-launch-intern-tam-summer-2027-2f5fbcd0729d?utm_source=github&utm_medium=sales-internship-list) | Arlington, VA | $22–$30/hr | Dec 8 |
+| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-9eff780b9c87?utm_source=github&utm_medium=sales-internship-list) | Herndon, VA | $20.45–$30.70/hr | Dec 4 |
+| Ecolab | [Mining Engineering Technical Sales Intern](https://salesjobs.now/jobs/mining-engineering-technical-sales-intern-6921f58003f6?utm_source=github&utm_medium=sales-internship-list) | Blacksburg, VA | $23.00–$25.00/hr | Dec 3 |
+| Aerotek | [Sales Internship - Roanoke, VA](https://salesjobs.now/jobs/sales-internship-roanoke-va-d30a2e2b67a3?utm_source=github&utm_medium=sales-internship-list) | Roanoke, VA | $19.23/hr | Dec 1 |
+| IDEMIA Public Security | [Business Development Internship](https://salesjobs.now/jobs/business-development-internship-37671a2e89c0?utm_source=github&utm_medium=sales-internship-list) | Reston, VA | $20/hr | Nov 26 |
+| Coloplast | [Sales Operations Intern](https://salesjobs.now/jobs/sales-operations-intern-c1f847c7dddc?utm_source=github&utm_medium=sales-internship-list) | Arlington, VA |  | Nov 18 |
+| Gallagher | [U.S. Internship - Sales - ALL LOCATIONS](https://salesjobs.now/jobs/u-s-internship-sales-all-locations-4e081a94f7b9?utm_source=github&utm_medium=sales-internship-list) | Rolling Meadows, IL and 7 more places |  | Nov 17 |
+| Coca-Cola Consolidated | [Field Sales Intern](https://salesjobs.now/jobs/field-sales-intern-398c2a1ebdbe?utm_source=github&utm_medium=sales-internship-list) | Sandston, VA | $20/hr | Nov 17 |
+| Enterprise Mobility | [Sales Management Trainee Intern](https://salesjobs.now/jobs/sales-management-trainee-intern-0119fe7d612c?utm_source=github&utm_medium=sales-internship-list) | Virginia | $18/hr | Nov 10 |
+| Aerotek | [Sales Internship - Virginia Beach, VA](https://salesjobs.now/jobs/sales-internship-virginia-beach-va-dea201859421?utm_source=github&utm_medium=sales-internship-list) | Virginia Beach, VA | $19.23/hr | Nov 10 |
+| Aerotek | [Sales Internship - Richmond, VA](https://salesjobs.now/jobs/sales-internship-richmond-va-5ef3cdf015b6?utm_source=github&utm_medium=sales-internship-list) | Richmond, VA | $19.23/hr | Nov 10 |
+| NetApp | [Intern - Sales](https://salesjobs.now/jobs/intern-sales-70399e8bb994?utm_source=github&utm_medium=sales-internship-list) | Rtp, NC and 3 more places |  | Nov 6 |
+| KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list) | Arlington, VA |  | Nov 1 |
+| Smithfield Foods | [Fresh Sales Summer Intern](https://salesjobs.now/jobs/fresh-sales-summer-intern-9ef0a5b4be0d?utm_source=github&utm_medium=sales-internship-list) | Smithfield, VA |  | Oct 31 |
+| KnowBe4 | [Sales Development Representative Intern (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-intern-hybrid-8d7a5844f157?utm_source=github&utm_medium=sales-internship-list) | Arlington, VA |  | Oct 6 |
+| Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-8426fe5aa264?utm_source=github&utm_medium=sales-internship-list) | Chesapeake, VA | $21–$30/hr | Aug 31 |
+| Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-1000ac08a39a?utm_source=github&utm_medium=sales-internship-list) | Ashland, VA | $21–$30/hr | Aug 31 |
+| Trane Technologies | [2027 Technical Sales Intern - Equipment](https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-3d0e3deeb212?utm_source=github&utm_medium=sales-internship-list) | Ashland, VA | $21–$30/hr | Aug 31 |
+| Trane Technologies | [2027 Technical Sales Intern - Equipment](https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-8e7a29d29ae7?utm_source=github&utm_medium=sales-internship-list) | Chesapeake, VA | $21–$30/hr | Aug 31 |
+| ALKU | [Sales Internship Program](https://salesjobs.now/jobs/sales-internship-program-6cdf98959a6a?utm_source=github&utm_medium=sales-internship-list) | Herndon, VA | $16–$18/hr | Jul 29, 2025 |
+| ALKU | [Sales Internship Program](https://salesjobs.now/jobs/sales-internship-program-bd91d57e45a4?utm_source=github&utm_medium=sales-internship-list) | Harrisonburg, VA | $16–$18/hr | Feb 28, 2025 |
+| memoryBlue | [High-Tech Sales Development Representative INTERNSHIP (Summer 2027)](https://salesjobs.now/jobs/high-tech-sales-development-representative-internship-summer-2027-3a5b33bea1ee?utm_source=github&utm_medium=sales-internship-list) | Tysons, VA |  | Jul 31, 2023 |
