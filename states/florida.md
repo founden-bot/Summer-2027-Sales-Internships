@@ -5,7 +5,7 @@ description: "29 open sales internships in Florida, at Trane Technologies, Aerot
 
 # Sales internships in Florida (2027)
 
-**29 open at 18 companies, newest first. Updated Dec 25, 2026.**
+**29 open at 18 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=florida&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

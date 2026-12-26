@@ -5,7 +5,7 @@ description: "26 open sales internships at Sherwin-Williams. Updated every day."
 
 # Sherwin-Williams: sales internships (2027)
 
-**26 open, newest first. Updated Dec 25, 2026.**
+**26 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [Sherwin-Williams on SalesJobs.Now](https://salesjobs.now/platforms/sherwin-williams?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

@@ -5,7 +5,7 @@ description: "5 open sales internships in Idaho, at Micron, Aerotek, Schindler a
 
 # Sales internships in Idaho (2027)
 
-**5 open at 4 companies, newest first. Updated Dec 25, 2026.**
+**5 open at 4 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Idaho on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=idaho&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

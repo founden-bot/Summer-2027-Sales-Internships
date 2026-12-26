@@ -5,7 +5,7 @@ description: "11 open sales internships in South Dakota, at CHS, Enterprise Mobi
 
 # Sales internships in South Dakota (2027)
 
-**11 open at 4 companies, newest first. Updated Dec 25, 2026.**
+**11 open at 4 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [South Dakota on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=south-dakota&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

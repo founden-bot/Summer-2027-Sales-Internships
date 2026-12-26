@@ -5,7 +5,7 @@ description: "6 open sales internships in North Dakota, at CHS, Enterprise Mobil
 
 # Sales internships in North Dakota (2027)
 
-**6 open at 3 companies, newest first. Updated Dec 25, 2026.**
+**6 open at 3 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [North Dakota on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=north-dakota&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

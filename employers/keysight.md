@@ -5,7 +5,7 @@ description: "7 open sales internships at Keysight. Updated every day."
 
 # Keysight: sales internships (2027)
 
-**7 open, newest first. Updated Dec 25, 2026.**
+**7 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [Keysight on SalesJobs.Now](https://salesjobs.now/platforms/keysight?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

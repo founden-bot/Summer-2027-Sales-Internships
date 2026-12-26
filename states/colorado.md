@@ -5,7 +5,7 @@ description: "7 open sales internships in Colorado, at Sherwin-Williams, Aerotek
 
 # Sales internships in Colorado (2027)
 
-**7 open at 5 companies, newest first. Updated Dec 25, 2026.**
+**7 open at 5 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Colorado on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=colorado&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

@@ -5,7 +5,7 @@ description: "5 open sales internships in Oklahoma, at Airgas, Enterprise Mobili
 
 # Sales internships in Oklahoma (2027)
 
-**5 open at 5 companies, newest first. Updated Dec 25, 2026.**
+**5 open at 5 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Oklahoma on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=oklahoma&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

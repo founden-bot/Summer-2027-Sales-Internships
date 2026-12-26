@@ -5,7 +5,7 @@ description: "1 open sales internships in West Virginia, at United Rentals. Upda
 
 # Sales internships in West Virginia (2027)
 
-**1 open at 1 company, newest first. Updated Dec 25, 2026.**
+**1 open at 1 company, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [West Virginia on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=west-virginia&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

@@ -5,7 +5,7 @@ description: "13 open sales internships in New Jersey, at Enterprise Mobility, A
 
 # Sales internships in New Jersey (2027)
 
-**13 open at 7 companies, newest first. Updated Dec 25, 2026.**
+**13 open at 7 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [New Jersey on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=new-jersey&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

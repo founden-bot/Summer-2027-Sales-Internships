@@ -5,7 +5,7 @@ description: "43 open sales internships in New York, at iHeartMedia, Coca-Cola B
 
 # Sales internships in New York (2027)
 
-**43 open at 30 companies, newest first. Updated Dec 25, 2026.**
+**43 open at 30 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [New York on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=new-york&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -28,12 +28,12 @@ Read from the companies' own careers pages. [New York on SalesJobs.Now](https://
 | SAP | [SAP Customer Success iXp Intern – SAP Innovation Experience Customer Engagement Support NYC](https://salesjobs.now/jobs/sap-customer-success-ixp-intern-sap-innovation-experience-customer-engagement-b7b6e00f5036?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $25–$44/hr | Dec 7 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-11f98dbc7828?utm_source=github&utm_medium=sales-internship-list) | Bohemia, NY | $20.50–$32.85/hr | Dec 4 |
 | Graybar | [Summer 2027 Intern - Sales](https://salesjobs.now/jobs/summer-2027-intern-sales-b3498c48b252?utm_source=github&utm_medium=sales-internship-list) | Albany, NY | $20.00/hr | Dec 4 |
-| iHeartMedia | [Sales Research Insights Intern](https://salesjobs.now/jobs/sales-research-insights-intern-d369166bd5ef?utm_source=github&utm_medium=sales-internship-list) | New York, NY |  | Dec 1 |
-| iHeartMedia | [Podcast Sales & Strategy Intern](https://salesjobs.now/jobs/podcast-sales-strategy-intern-c6f83c9d4a7e?utm_source=github&utm_medium=sales-internship-list) | New York, NY |  | Dec 1 |
-| iHeartMedia | [National Media Team Sales Intern](https://salesjobs.now/jobs/national-media-team-sales-intern-6020d1d66ba5?utm_source=github&utm_medium=sales-internship-list) | New York, NY |  | Dec 1 |
-| iHeartMedia | [National Digital Sales Intern](https://salesjobs.now/jobs/national-digital-sales-intern-65be38285985?utm_source=github&utm_medium=sales-internship-list) | New York, NY |  | Dec 1 |
-| iHeartMedia | [Go-To-Market Strategy Summer Intern](https://salesjobs.now/jobs/go-to-market-strategy-summer-intern-c84ccd445259?utm_source=github&utm_medium=sales-internship-list) | New York, NY |  | Dec 1 |
-| iHeartMedia | [Enterprise Business Development Intern](https://salesjobs.now/jobs/enterprise-business-development-intern-355dcfb40743?utm_source=github&utm_medium=sales-internship-list) | New York, NY |  | Dec 1 |
+| iHeartMedia | [Sales Research Insights Intern](https://salesjobs.now/jobs/sales-research-insights-intern-d369166bd5ef?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $17.00/hr | Dec 1 |
+| iHeartMedia | [Podcast Sales & Strategy Intern](https://salesjobs.now/jobs/podcast-sales-strategy-intern-c6f83c9d4a7e?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $17.00/hr | Dec 1 |
+| iHeartMedia | [National Media Team Sales Intern](https://salesjobs.now/jobs/national-media-team-sales-intern-6020d1d66ba5?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $17.00/hr | Dec 1 |
+| iHeartMedia | [National Digital Sales Intern](https://salesjobs.now/jobs/national-digital-sales-intern-65be38285985?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $17.00/hr | Dec 1 |
+| iHeartMedia | [Go-To-Market Strategy Summer Intern](https://salesjobs.now/jobs/go-to-market-strategy-summer-intern-c84ccd445259?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $17.00/hr | Dec 1 |
+| iHeartMedia | [Enterprise Business Development Intern](https://salesjobs.now/jobs/enterprise-business-development-intern-355dcfb40743?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $17.00/hr | Dec 1 |
 | HSBC | [Markets - Sales and Trading - Internship](https://salesjobs.now/jobs/markets-sales-and-trading-internship-dbaea28d75f3?utm_source=github&utm_medium=sales-internship-list) | New York, NY |  | Nov 30 |
 | Watts Water Technologies | [Sales Intern, Summer 2027](https://salesjobs.now/jobs/sales-intern-summer-2027-b45105c8047e?utm_source=github&utm_medium=sales-internship-list) | Blauvelt, NY |  | Nov 25 |
 | Coca-Cola Beverages Northeast | [Sales & Operations Intern - Halfmoon, NY](https://salesjobs.now/jobs/sales-operations-intern-halfmoon-ny-ed3e3636f5fc?utm_source=github&utm_medium=sales-internship-list) | Albany, NY | $20.00/hr | Nov 25 |

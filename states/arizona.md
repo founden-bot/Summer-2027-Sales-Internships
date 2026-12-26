@@ -5,7 +5,7 @@ description: "15 open sales internships in Arizona, at Grainger, Aerotek, Arrive
 
 # Sales internships in Arizona (2027)
 
-**15 open at 14 companies, newest first. Updated Dec 25, 2026.**
+**15 open at 14 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Arizona on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=arizona&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

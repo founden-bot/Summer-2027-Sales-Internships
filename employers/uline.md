@@ -5,7 +5,7 @@ description: "21 open sales internships at Uline. Updated every day."
 
 # Uline: sales internships (2027)
 
-**21 open, newest first. Updated Dec 25, 2026.**
+**21 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [Uline on SalesJobs.Now](https://salesjobs.now/platforms/uline?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

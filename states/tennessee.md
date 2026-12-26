@@ -5,7 +5,7 @@ description: "11 open sales internships in Tennessee, at Aerotek, Trane Technolo
 
 # Sales internships in Tennessee (2027)
 
-**11 open at 8 companies, newest first. Updated Dec 25, 2026.**
+**11 open at 8 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Tennessee on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=tennessee&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

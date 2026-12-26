@@ -5,7 +5,7 @@ description: "40 open sales internships in Pennsylvania, at Enterprise Mobility,
 
 # Sales internships in Pennsylvania (2027)
 
-**40 open at 18 companies, newest first. Updated Dec 25, 2026.**
+**40 open at 18 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Pennsylvania on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=pennsylvania&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

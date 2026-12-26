@@ -5,7 +5,7 @@ description: "19 open sales internships in Missouri, at Grimco, United Rentals, 
 
 # Sales internships in Missouri (2027)
 
-**19 open at 8 companies, newest first. Updated Dec 25, 2026.**
+**19 open at 8 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Missouri on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=missouri&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

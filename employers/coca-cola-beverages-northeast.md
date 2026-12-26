@@ -5,7 +5,7 @@ description: "7 open sales internships at Coca-Cola Beverages Northeast. Updated
 
 # Coca-Cola Beverages Northeast: sales internships (2027)
 
-**7 open, newest first. Updated Dec 25, 2026.**
+**7 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [Coca-Cola Beverages Northeast on SalesJobs.Now](https://salesjobs.now/platforms/coca-cola-beverages-northeast?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

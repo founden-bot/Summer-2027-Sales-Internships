@@ -5,7 +5,7 @@ description: "11 open sales internships at Grainger. Updated every day."
 
 # Grainger: sales internships (2027)
 
-**11 open, newest first. Updated Dec 25, 2026.**
+**11 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [Grainger on SalesJobs.Now](https://salesjobs.now/platforms/grainger?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

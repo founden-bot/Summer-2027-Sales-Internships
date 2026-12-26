@@ -5,7 +5,7 @@ description: "11 open sales internships in South Carolina, at Trane Technologies
 
 # Sales internships in South Carolina (2027)
 
-**11 open at 7 companies, newest first. Updated Dec 25, 2026.**
+**11 open at 7 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [South Carolina on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=south-carolina&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

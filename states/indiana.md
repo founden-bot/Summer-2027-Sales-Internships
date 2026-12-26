@@ -5,7 +5,7 @@ description: "13 open sales internships in Indiana, at Aerotek, United Rentals, 
 
 # Sales internships in Indiana (2027)
 
-**13 open at 8 companies, newest first. Updated Dec 25, 2026.**
+**13 open at 8 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Indiana on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=indiana&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

@@ -5,7 +5,7 @@ description: "10 open sales internships at Grimco. Updated every day."
 
 # Grimco: sales internships (2027)
 
-**10 open, newest first. Updated Dec 25, 2026.**
+**10 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [Grimco on SalesJobs.Now](https://salesjobs.now/platforms/grimco?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

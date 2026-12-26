@@ -5,7 +5,7 @@ description: "22 open sales internships in Virginia, at Trane Technologies, Aero
 
 # Sales internships in Virginia (2027)
 
-**22 open at 15 companies, newest first. Updated Dec 25, 2026.**
+**22 open at 15 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Virginia on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=virginia&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

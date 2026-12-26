@@ -5,7 +5,7 @@ description: "6 open sales internships at Daktronics. Updated every day."
 
 # Daktronics: sales internships (2027)
 
-**6 open, newest first. Updated Dec 25, 2026.**
+**6 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [Daktronics on SalesJobs.Now](https://salesjobs.now/platforms/daktronics?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

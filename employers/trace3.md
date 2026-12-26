@@ -5,7 +5,7 @@ description: "5 open sales internships at Trace3. Updated every day."
 
 # Trace3: sales internships (2027)
 
-**5 open, newest first. Updated Dec 25, 2026.**
+**5 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [Trace3 on SalesJobs.Now](https://salesjobs.now/platforms/trace3?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

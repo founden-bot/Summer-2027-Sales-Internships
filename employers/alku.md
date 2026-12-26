@@ -5,7 +5,7 @@ description: "8 open sales internships at ALKU. Updated every day."
 
 # ALKU: sales internships (2027)
 
-**8 open, newest first. Updated Dec 25, 2026.**
+**8 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [ALKU on SalesJobs.Now](https://salesjobs.now/platforms/alku?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

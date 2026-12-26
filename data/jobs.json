@@ -1,7 +1,7 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "jobs": [
   {
    "company": "Guardian Life",
@@ -2163,7 +2163,7 @@
    "states": [
     "NY"
    ],
-   "pay": null,
+   "pay": "$17.00/hr",
    "season": null,
    "posted": "2026-12-01",
    "url": "https://salesjobs.now/jobs/sales-research-insights-intern-d369166bd5ef?utm_source=github&utm_medium=sales-internship-list"
@@ -2177,7 +2177,7 @@
    "states": [
     "NY"
    ],
-   "pay": null,
+   "pay": "$17.00/hr",
    "season": null,
    "posted": "2026-12-01",
    "url": "https://salesjobs.now/jobs/podcast-sales-strategy-intern-c6f83c9d4a7e?utm_source=github&utm_medium=sales-internship-list"
@@ -2191,7 +2191,7 @@
    "states": [
     "NY"
    ],
-   "pay": null,
+   "pay": "$17.00/hr",
    "season": null,
    "posted": "2026-12-01",
    "url": "https://salesjobs.now/jobs/national-media-team-sales-intern-6020d1d66ba5?utm_source=github&utm_medium=sales-internship-list"
@@ -2205,7 +2205,7 @@
    "states": [
     "NY"
    ],
-   "pay": null,
+   "pay": "$17.00/hr",
    "season": null,
    "posted": "2026-12-01",
    "url": "https://salesjobs.now/jobs/national-digital-sales-intern-65be38285985?utm_source=github&utm_medium=sales-internship-list"
@@ -2219,7 +2219,7 @@
    "states": [
     "NY"
    ],
-   "pay": null,
+   "pay": "$17.00/hr",
    "season": null,
    "posted": "2026-12-01",
    "url": "https://salesjobs.now/jobs/go-to-market-strategy-summer-intern-c84ccd445259?utm_source=github&utm_medium=sales-internship-list"
@@ -2233,7 +2233,7 @@
    "states": [
     "NY"
    ],
-   "pay": null,
+   "pay": "$17.00/hr",
    "season": null,
    "posted": "2026-12-01",
    "url": "https://salesjobs.now/jobs/enterprise-business-development-intern-355dcfb40743?utm_source=github&utm_medium=sales-internship-list"
@@ -3502,7 +3502,7 @@
    "title": "Solutions Engineering Intern",
    "places": [],
    "states": [],
-   "pay": null,
+   "pay": "$65,000–$75,000/yr",
    "season": null,
    "posted": "2026-11-17",
    "url": "https://salesjobs.now/jobs/solutions-engineering-intern-a73c67bf125f?utm_source=github&utm_medium=sales-internship-list"
@@ -7425,20 +7425,6 @@
    "url": "https://salesjobs.now/jobs/2027-summer-internship-program-sales-operations-cbaa4887127a?utm_source=github&utm_medium=sales-internship-list"
   },
   {
-   "company": "Heartland Business Systems (HBS)",
-   "title": "Sales Associate - Summer 2027 Internship Program",
-   "places": [
-    "Little Chute, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "pay": null,
-   "season": "Summer 2027",
-   "posted": "2026-11-03",
-   "url": "https://salesjobs.now/jobs/sales-associate-summer-2027-internship-program-a504734352cc?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
    "company": "White Cap",
    "title": "Corporate Intern - Sales Strategy & Analytics",
    "places": [
@@ -10400,6 +10386,20 @@
    "season": "Summer 2027",
    "posted": "2026-08-25",
    "url": "https://salesjobs.now/jobs/hvac-sales-project-engineer-internship-summer-2027-dallas-80c71ad6b5a7?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "Heartland Business Systems (HBS)",
+   "title": "Sales Associate - Summer 2027 Internship Program",
+   "places": [
+    "Little Chute, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "pay": null,
+   "season": "Summer 2027",
+   "posted": "2026-08-25",
+   "url": "https://salesjobs.now/jobs/sales-associate-summer-2027-internship-program-a504734352cc?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Johns Manville",

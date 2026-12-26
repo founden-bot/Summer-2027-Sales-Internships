@@ -5,7 +5,7 @@ description: "57 open sales internships in California, at Aerotek, Keysight, Sch
 
 # Sales internships in California (2027)
 
-**57 open at 36 companies, newest first. Updated Dec 25, 2026.**
+**57 open at 36 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [California on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=california&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

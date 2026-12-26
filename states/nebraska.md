@@ -5,7 +5,7 @@ description: "12 open sales internships in Nebraska, at Enterprise Mobility, CHS
 
 # Sales internships in Nebraska (2027)
 
-**12 open at 8 companies, newest first. Updated Dec 25, 2026.**
+**12 open at 8 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Nebraska on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=nebraska&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

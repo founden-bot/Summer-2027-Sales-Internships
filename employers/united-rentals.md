@@ -5,7 +5,7 @@ description: "54 open sales internships at United Rentals. Updated every day."
 
 # United Rentals: sales internships (2027)
 
-**54 open, newest first. Updated Dec 25, 2026.**
+**54 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [United Rentals on SalesJobs.Now](https://salesjobs.now/platforms/united-rentals?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

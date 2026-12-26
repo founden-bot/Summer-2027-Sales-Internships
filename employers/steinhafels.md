@@ -5,7 +5,7 @@ description: "13 open sales internships at Steinhafels. Updated every day."
 
 # Steinhafels: sales internships (2027)
 
-**13 open, newest first. Updated Dec 25, 2026.**
+**13 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [Steinhafels on SalesJobs.Now](https://salesjobs.now/platforms/steinhafels?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

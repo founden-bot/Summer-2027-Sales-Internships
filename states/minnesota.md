@@ -5,7 +5,7 @@ description: "22 open sales internships in Minnesota, at Aerotek, CHS, 3M and ot
 
 # Sales internships in Minnesota (2027)
 
-**22 open at 10 companies, newest first. Updated Dec 25, 2026.**
+**22 open at 10 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Minnesota on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=minnesota&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

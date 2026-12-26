@@ -5,7 +5,7 @@ description: "1 open sales internships in Hawaii, at Sherwin-Williams. Updated e
 
 # Sales internships in Hawaii (2027)
 
-**1 open at 1 company, newest first. Updated Dec 25, 2026.**
+**1 open at 1 company, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Hawaii on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=hawaii&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

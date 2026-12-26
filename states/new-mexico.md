@@ -5,7 +5,7 @@ description: "2 open sales internships in New Mexico, at Aerotek, Trane Technolo
 
 # Sales internships in New Mexico (2027)
 
-**2 open at 2 companies, newest first. Updated Dec 25, 2026.**
+**2 open at 2 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [New Mexico on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=new-mexico&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

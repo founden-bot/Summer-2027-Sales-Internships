@@ -5,7 +5,7 @@ description: "22 open sales internships in Iowa, at Enterprise Mobility, Aerotek
 
 # Sales internships in Iowa (2027)
 
-**22 open at 8 companies, newest first. Updated Dec 25, 2026.**
+**22 open at 8 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Iowa on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=iowa&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

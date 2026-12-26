@@ -5,7 +5,7 @@ description: "21 open sales internships in North Carolina, at Pepsi Bottling Ven
 
 # Sales internships in North Carolina (2027)
 
-**21 open at 17 companies, newest first. Updated Dec 25, 2026.**
+**21 open at 17 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=north-carolina&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

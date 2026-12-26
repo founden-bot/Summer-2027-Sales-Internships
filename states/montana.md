@@ -5,7 +5,7 @@ description: "4 open sales internships in Montana, at CHS, Aerotek, Enterprise M
 
 # Sales internships in Montana (2027)
 
-**4 open at 3 companies, newest first. Updated Dec 25, 2026.**
+**4 open at 3 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Montana on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=montana&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

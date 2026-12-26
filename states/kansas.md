@@ -5,7 +5,7 @@ description: "7 open sales internships in Kansas, at Aerotek, United Rentals, Ku
 
 # Sales internships in Kansas (2027)
 
-**7 open at 5 companies, newest first. Updated Dec 25, 2026.**
+**7 open at 5 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Kansas on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=kansas&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

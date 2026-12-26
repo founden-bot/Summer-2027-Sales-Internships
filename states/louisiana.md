@@ -5,7 +5,7 @@ description: "5 open sales internships in Louisiana, at United Rentals, Aerotek,
 
 # Sales internships in Louisiana (2027)
 
-**5 open at 4 companies, newest first. Updated Dec 25, 2026.**
+**5 open at 4 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Louisiana on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=louisiana&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

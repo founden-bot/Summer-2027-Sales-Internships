@@ -5,7 +5,7 @@ description: "7 open sales internships in Alabama, at United Rentals, Aerotek, E
 
 # Sales internships in Alabama (2027)
 
-**7 open at 4 companies, newest first. Updated Dec 25, 2026.**
+**7 open at 4 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Alabama on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=alabama&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

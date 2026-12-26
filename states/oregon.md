@@ -5,7 +5,7 @@ description: "7 open sales internships in Oregon, at Aerotek, Enterprise Mobilit
 
 # Sales internships in Oregon (2027)
 
-**7 open at 6 companies, newest first. Updated Dec 25, 2026.**
+**7 open at 6 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Oregon on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=oregon&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

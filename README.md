@@ -2,9 +2,9 @@
 
 Open sales and business development internships at US companies, for students in any major. You work beside a salesperson for a summer or a semester: finding companies that might buy, writing to them, joining calls and visits.
 
-**792 open jobs at 236 companies in 49 states and the District of Columbia. Updated Dec 25, 2026.**
+**792 open jobs at 236 companies in 49 states and the District of Columbia. Updated Dec 26, 2026.**
 
-[SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?utm_source=github&utm_medium=sales-internship-list) reads the companies' own careers pages every day and this list follows once a day. A job is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it (416 of them do).
+[SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?utm_source=github&utm_medium=sales-internship-list) reads the companies' own careers pages every day and this list follows once a day. A job is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it (423 of them do).
 
 Read the job page before you apply: which year of college it is for, whether you need a driver's license, and whether housing or travel is paid. Many companies close a posting once enough people have applied.
 
@@ -193,12 +193,12 @@ The state pages above hold the rest.
 | Trane Technologies | [2027 Technical Sales Intern - Equipment](https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-01797dddaa80?utm_source=github&utm_medium=sales-internship-list) | Willowbrook, IL | $22.68–$32.40/hr | Dec 2 |
 | Micron | [Intern - Sales Operations AI](https://salesjobs.now/jobs/intern-sales-operations-ai-5f184de9b535?utm_source=github&utm_medium=sales-internship-list) | Boise, ID |  | Dec 2 |
 | Hewlett Packard Enterprise | [HPC and AI Sales Specialist Intern](https://salesjobs.now/jobs/hpc-and-ai-sales-specialist-intern-ff3ae2ec9ce1?utm_source=github&utm_medium=sales-internship-list) | Spring, TX | $35–$41/hr | Dec 2 |
-| iHeartMedia | [Sales Research Insights Intern](https://salesjobs.now/jobs/sales-research-insights-intern-d369166bd5ef?utm_source=github&utm_medium=sales-internship-list) | New York, NY |  | Dec 1 |
-| iHeartMedia | [Podcast Sales & Strategy Intern](https://salesjobs.now/jobs/podcast-sales-strategy-intern-c6f83c9d4a7e?utm_source=github&utm_medium=sales-internship-list) | New York, NY |  | Dec 1 |
-| iHeartMedia | [National Media Team Sales Intern](https://salesjobs.now/jobs/national-media-team-sales-intern-6020d1d66ba5?utm_source=github&utm_medium=sales-internship-list) | New York, NY |  | Dec 1 |
-| iHeartMedia | [National Digital Sales Intern](https://salesjobs.now/jobs/national-digital-sales-intern-65be38285985?utm_source=github&utm_medium=sales-internship-list) | New York, NY |  | Dec 1 |
-| iHeartMedia | [Go-To-Market Strategy Summer Intern](https://salesjobs.now/jobs/go-to-market-strategy-summer-intern-c84ccd445259?utm_source=github&utm_medium=sales-internship-list) | New York, NY |  | Dec 1 |
-| iHeartMedia | [Enterprise Business Development Intern](https://salesjobs.now/jobs/enterprise-business-development-intern-355dcfb40743?utm_source=github&utm_medium=sales-internship-list) | New York, NY |  | Dec 1 |
+| iHeartMedia | [Sales Research Insights Intern](https://salesjobs.now/jobs/sales-research-insights-intern-d369166bd5ef?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $17.00/hr | Dec 1 |
+| iHeartMedia | [Podcast Sales & Strategy Intern](https://salesjobs.now/jobs/podcast-sales-strategy-intern-c6f83c9d4a7e?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $17.00/hr | Dec 1 |
+| iHeartMedia | [National Media Team Sales Intern](https://salesjobs.now/jobs/national-media-team-sales-intern-6020d1d66ba5?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $17.00/hr | Dec 1 |
+| iHeartMedia | [National Digital Sales Intern](https://salesjobs.now/jobs/national-digital-sales-intern-65be38285985?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $17.00/hr | Dec 1 |
+| iHeartMedia | [Go-To-Market Strategy Summer Intern](https://salesjobs.now/jobs/go-to-market-strategy-summer-intern-c84ccd445259?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $17.00/hr | Dec 1 |
+| iHeartMedia | [Enterprise Business Development Intern](https://salesjobs.now/jobs/enterprise-business-development-intern-355dcfb40743?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $17.00/hr | Dec 1 |
 | Uber Freight | [Sales Intern, Mid Market (Summer 2027)](https://salesjobs.now/jobs/sales-intern-mid-market-summer-2027-ae077f73dd10?utm_source=github&utm_medium=sales-internship-list) | Chicago, IL |  | Dec 1 |
 | Swank Motion Pictures | [Sales Development Intern - Summer 2027](https://salesjobs.now/jobs/sales-development-intern-summer-2027-02f1402372f3?utm_source=github&utm_medium=sales-internship-list) | St. Louis, MO |  | Dec 1 |
 | Principal Financial Group | [Sales Internship - Workplace Benefits (Summer 2027) \*Updated Location - Houston & Charlotte\*](https://salesjobs.now/jobs/sales-internship-workplace-benefits-summer-2027-updated-location-houston-a6943c4eda71?utm_source=github&utm_medium=sales-internship-list) | Houston, TX and 1 more place | $24/hr | Dec 1 |
@@ -290,7 +290,7 @@ The state pages above hold the rest.
 | Coca-Cola Consolidated | [Field Sales Intern](https://salesjobs.now/jobs/field-sales-intern-398c2a1ebdbe?utm_source=github&utm_medium=sales-internship-list) | Sandston, VA | $20/hr | Nov 17 |
 | Coca-Cola Consolidated | [Field Sales Intern](https://salesjobs.now/jobs/field-sales-intern-8302d9b09d05?utm_source=github&utm_medium=sales-internship-list) | Knoxville, TN | $20/hr | Nov 17 |
 | Bosch | [Sales Intern](https://salesjobs.now/jobs/sales-intern-30433976ff09?utm_source=github&utm_medium=sales-internship-list) | Plymouth, MI |  | Nov 17 |
-| Bask Health | [Solutions Engineering Intern](https://salesjobs.now/jobs/solutions-engineering-intern-a73c67bf125f?utm_source=github&utm_medium=sales-internship-list) |  |  | Nov 17 |
+| Bask Health | [Solutions Engineering Intern](https://salesjobs.now/jobs/solutions-engineering-intern-a73c67bf125f?utm_source=github&utm_medium=sales-internship-list) |  | $65,000–$75,000/yr | Nov 17 |
 | Bask Health | [Sales Strategy & Operations Intern](https://salesjobs.now/jobs/sales-strategy-operations-intern-ecc4b5fc2fe1?utm_source=github&utm_medium=sales-internship-list) |  |  | Nov 17 |
 | Bask Health | [Sales Development Intern](https://salesjobs.now/jobs/sales-development-intern-bea49c8b5da9?utm_source=github&utm_medium=sales-internship-list) |  |  | Nov 17 |
 | Allen Lund Company | [Sales Internship](https://salesjobs.now/jobs/sales-internship-b6226dfe0e58?utm_source=github&utm_medium=sales-internship-list) | La Cañada, CA | $18/hr | Nov 17 |

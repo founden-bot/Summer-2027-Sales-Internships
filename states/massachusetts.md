@@ -5,7 +5,7 @@ description: "15 open sales internships in Massachusetts, at ALKU, Coca-Cola Bev
 
 # Sales internships in Massachusetts (2027)
 
-**15 open at 12 companies, newest first. Updated Dec 25, 2026.**
+**15 open at 12 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Massachusetts on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=massachusetts&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

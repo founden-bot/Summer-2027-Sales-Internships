@@ -5,7 +5,7 @@ description: "1 open sales internships in District of Columbia, at Schindler. Up
 
 # Sales internships in District of Columbia (2027)
 
-**1 open at 1 company, newest first. Updated Dec 25, 2026.**
+**1 open at 1 company, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [District of Columbia on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=district-of-columbia&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

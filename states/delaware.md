@@ -5,7 +5,7 @@ description: "7 open sales internships in Delaware, at Enterprise Mobility, Sole
 
 # Sales internships in Delaware (2027)
 
-**7 open at 3 companies, newest first. Updated Dec 25, 2026.**
+**7 open at 3 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Delaware on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=delaware&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

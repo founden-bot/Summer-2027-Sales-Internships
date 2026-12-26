@@ -5,7 +5,7 @@ description: "4 open sales internships in New Hampshire, at ALKU, Bottomline, Co
 
 # Sales internships in New Hampshire (2027)
 
-**4 open at 4 companies, newest first. Updated Dec 25, 2026.**
+**4 open at 4 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [New Hampshire on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=new-hampshire&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

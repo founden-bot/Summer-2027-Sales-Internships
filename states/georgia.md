@@ -5,7 +5,7 @@ description: "18 open sales internships in Georgia, at Aerotek, Barracuda Networ
 
 # Sales internships in Georgia (2027)
 
-**18 open at 14 companies, newest first. Updated Dec 25, 2026.**
+**18 open at 14 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Georgia on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=georgia&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

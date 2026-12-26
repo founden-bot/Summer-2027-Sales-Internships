@@ -5,7 +5,7 @@ description: "4 open sales internships in Alaska, at Enterprise Mobility. Update
 
 # Sales internships in Alaska (2027)
 
-**4 open at 1 company, newest first. Updated Dec 25, 2026.**
+**4 open at 1 company, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Alaska on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=alaska&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

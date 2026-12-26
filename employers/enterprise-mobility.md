@@ -5,7 +5,7 @@ description: "89 open sales internships at Enterprise Mobility. Updated every da
 
 # Enterprise Mobility: sales internships (2027)
 
-**89 open, newest first. Updated Dec 25, 2026.**
+**89 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own careers page. [Enterprise Mobility on SalesJobs.Now](https://salesjobs.now/platforms/enterprise-mobility?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

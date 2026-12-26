@@ -5,7 +5,7 @@ description: "12 open sales internships in Maryland, at Attain Sports, United Re
 
 # Sales internships in Maryland (2027)
 
-**12 open at 9 companies, newest first. Updated Dec 25, 2026.**
+**12 open at 9 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Maryland on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=maryland&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

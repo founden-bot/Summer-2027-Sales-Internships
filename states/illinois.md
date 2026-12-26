@@ -5,7 +5,7 @@ description: "54 open sales internships in Illinois, at Enterprise Mobility, Aer
 
 # Sales internships in Illinois (2027)
 
-**54 open at 26 companies, newest first. Updated Dec 25, 2026.**
+**54 open at 26 companies, newest first. Updated Dec 26, 2026.**
 
 Read from the companies' own careers pages. [Illinois on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=illinois&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
