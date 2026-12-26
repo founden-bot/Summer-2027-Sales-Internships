@@ -246,8 +246,8 @@ The state pages above hold the rest.
 | Waste Connections | [Sales Internship Summer 2027](https://salesjobs.now/jobs/sales-internship-summer-2027-728acf6ff93b?utm_source=github&utm_medium=sales-internship-list) | Elk Grove Village, IL |  | Nov 23 |
 | Travel + Leisure Co. | [Summer Sales Internship](https://salesjobs.now/jobs/summer-sales-internship-12018d4523e2?utm_source=github&utm_medium=sales-internship-list) | Williamsburg | $20/hr | Nov 23 |
 | LP Building Solutions | [Outside Sales Intern- Salt Lake City](https://salesjobs.now/jobs/outside-sales-intern-salt-lake-city-74cf09225e4c?utm_source=github&utm_medium=sales-internship-list) | Salt Lake, UT |  | Nov 23 |
-| Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-be8c0cc65a49?utm_source=github&utm_medium=sales-internship-list) | Alpharetta, GA |  | Nov 23 |
 | Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-e8436fbb9f1b?utm_source=github&utm_medium=sales-internship-list) | Campbell, CA | $25.00–$31.00/hr OTE | Nov 23 |
+| Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-be8c0cc65a49?utm_source=github&utm_medium=sales-internship-list) | Alpharetta, GA |  | Nov 23 |
 | Barracuda Networks | [Sales Enablement Intern](https://salesjobs.now/jobs/sales-enablement-intern-a33dd2a7dc15?utm_source=github&utm_medium=sales-internship-list) | Alpharetta, GA |  | Nov 23 |
 | Barracuda Networks | [Sales Development Intern](https://salesjobs.now/jobs/sales-development-intern-2341b799cae3?utm_source=github&utm_medium=sales-internship-list) | Campbell, CA | $25.00–$31.00/hr OTE | Nov 23 |
 | Aerotek | [Sales Internship (Dunwoody, GA)](https://salesjobs.now/jobs/sales-internship-dunwoody-ga-e99c9610277e?utm_source=github&utm_medium=sales-internship-list) | Sandy Springs, GA |  | Nov 23 |
