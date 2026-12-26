@@ -443,3 +443,8 @@ The state pages above hold the rest.
 ## Missing a company, or is a job closed?
 
 Write to hello@salesjobs.now with the company or the job, and we look at it.
+
+## Full-Time US & Europe B2B Sales Roles (AE, SDR, Sales Engineer) + MCP Server
+
+- **Q1 2027 US & Europe B2B Sales Jobs (140 curated live roles + 171,752 total live):** [Interactive Explorer](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html) | [Remote Sales Jobs](https://salesjobs.now/remote-sales-jobs?utm_source=github&utm_medium=internships_readme) | [Sales Jobs in Europe](https://salesjobs.now/sales-jobs-in-europe?utm_source=github&utm_medium=internships_readme) | [2027 OTE & Quota Benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=internships_readme)
+- **Free Zero-Auth MCP Server for Claude, Perplexity & Cursor:** `https://salesjobs.now/api/mcp` ([Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SalesJobs.Now&connectorUrl=https%3A%2F%2Fsalesjobs.now%2Fapi%2Fmcp))
