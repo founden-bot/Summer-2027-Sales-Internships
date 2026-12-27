@@ -1,11 +1,11 @@
 ---
 title: "Trane Technologies: sales internships (2027)"
-description: "40 open sales internships at Trane Technologies. Updated every day."
+description: "39 open sales internships at Trane Technologies. Updated every day."
 ---
 
 # Trane Technologies: sales internships (2027)
 
-**40 open, newest first. Updated Dec 27, 2026.**
+**39 open, newest first. Updated Dec 27, 2026.**
 
 Read from its own careers page. [Trane Technologies on SalesJobs.Now](https://salesjobs.now/platforms/trane-technologies?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 
@@ -29,7 +29,6 @@ Read from its own careers page. [Trane Technologies on SalesJobs.Now](https://sa
 | Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-20a039aeb43c?utm_source=github&utm_medium=sales-internship-list) | Portland, OR | $22.68–$32.40/hr | Aug 31 |
 | Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-2bcff6e2c1e5?utm_source=github&utm_medium=sales-internship-list) | Carrollton, TX | $22.68–$32.40/hr | Aug 31 |
 | Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-c68d1a3b457c?utm_source=github&utm_medium=sales-internship-list) | West Palm Beach, FL | $21–$30/hr | Aug 31 |
-| Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-d563d095e3c4?utm_source=github&utm_medium=sales-internship-list) | Cincinnati, OH | $21–$30/hr | Aug 31 |
 | Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-471340f4ed3a?utm_source=github&utm_medium=sales-internship-list) | Fort Worth, TX | $22.68–$32.40/hr | Aug 31 |
 | Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-5d0ac42d9444?utm_source=github&utm_medium=sales-internship-list) | Broken Arrow, OK | $21–$30/hr | Aug 31 |
 | Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-b9a7cf016dcf?utm_source=github&utm_medium=sales-internship-list) | Jacksonville, FL | $21–$30/hr | Aug 31 |

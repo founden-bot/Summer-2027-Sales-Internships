@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Ohio (2027)"
-description: "31 open sales internships in Ohio, at Aerotek, United Rentals, Vertiv and others. Updated every day."
+description: "30 open sales internships in Ohio, at Aerotek, United Rentals, Vertiv and others. Updated every day."
 ---
 
 # Sales internships in Ohio (2027)
 
-**31 open at 18 companies, newest first. Updated Dec 27, 2026.**
+**30 open at 17 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [Ohio on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=ohio&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -39,7 +39,6 @@ Read from the companies' own careers pages. [Ohio on SalesJobs.Now](https://sale
 | Procter & Gamble | [Procter & Gamble - Sales Internship - Summer 2027](https://salesjobs.now/jobs/procter-gamble-sales-internship-summer-2027-e52ab7cd167f?utm_source=github&utm_medium=sales-internship-list) | Cincinnati General, OH | $29.00–$50.00/hr | Oct 1 |
 | Avery Dennison | [Sales Intern - Summer 2027](https://salesjobs.now/jobs/sales-intern-summer-2027-a8baecfb6498?utm_source=github&utm_medium=sales-internship-list) | Mentor, OH | $22–$27/hr | Sep 17 |
 | Vertiv | [Technical Sales Engineering Intern - IT Channel (Summer 2027)](https://salesjobs.now/jobs/technical-sales-engineering-intern-it-channel-summer-2027-1a788ab35e5d?utm_source=github&utm_medium=sales-internship-list) | Westerville, OH |  | Aug 31 |
-| Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-d563d095e3c4?utm_source=github&utm_medium=sales-internship-list) | Cincinnati, OH | $21–$30/hr | Aug 31 |
 | Ecolab | [Animal Health, Dairy Farm, Agriculture Industry - Technical Sales Intern](https://salesjobs.now/jobs/animal-health-dairy-farm-agriculture-industry-technical-sales-intern-8d18475e85c4?utm_source=github&utm_medium=sales-internship-list) | Columbus, OH | $23.00–$25.00/hr | Aug 21 |
 | Vertiv | [Technical Sales Engineering Intern - IT Channel (Summer 2027)](https://salesjobs.now/jobs/technical-sales-engineering-intern-it-channel-summer-2027-fa0feb32b3db?utm_source=github&utm_medium=sales-internship-list) | Columbus, OH |  | Aug 13 |
 | Vertiv | [Sales Data Analytics Intern (Summer 2027)](https://salesjobs.now/jobs/sales-data-analytics-intern-summer-2027-e2cb5e6cebd8?utm_source=github&utm_medium=sales-internship-list) | Westerville, OH |  | Aug 13 |

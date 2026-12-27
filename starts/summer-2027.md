@@ -1,11 +1,11 @@
 ---
 title: "Sales internships, Summer 2027"
-description: "208 open sales internships whose title names Summer 2027, at Enterprise Mobility, Uline, Sherwin-Williams and others. Updated every day."
+description: "207 open sales internships whose title names Summer 2027, at Enterprise Mobility, Uline, Sherwin-Williams and others. Updated every day."
 ---
 
 # Sales internships, Summer 2027
 
-**208 open at 79 companies, newest first. Updated Dec 27, 2026.**
+**207 open at 78 companies, newest first. Updated Dec 27, 2026.**
 
 Only jobs whose title names this season are here. Many postings leave it out of the title.
 
@@ -17,7 +17,6 @@ Only jobs whose title names this season are here. Many postings leave it out of 
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-f2d75b9338a5?utm_source=github&utm_medium=sales-internship-list) | Chicago, IL | $22/hr | Dec 23 |
 | Tarte Cosmetics | [Summer 2027 Key Accounts Internship](https://salesjobs.now/jobs/summer-2027-key-accounts-internship-06794d1b3c18?utm_source=github&utm_medium=sales-internship-list) | New York | $21/hr | Dec 23 |
 | Attain Sports | [Summer 2027 Sales and Hospitality Intern - Frederick Keys](https://salesjobs.now/jobs/summer-2027-sales-and-hospitality-intern-frederick-keys-9e93b9246b8f?utm_source=github&utm_medium=sales-internship-list) | Frederick, MD |  | Dec 23 |
-| Love's Travel Stops | [Fleet Sales Intern (Summer 2027)](https://salesjobs.now/jobs/fleet-sales-intern-summer-2027-42278da39f98?utm_source=github&utm_medium=sales-internship-list) | Oklahoma City, OK |  | Dec 22 |
 | UKG | [Sales Internship - Summer 2027](https://salesjobs.now/jobs/sales-internship-summer-2027-588ece6b1ce6?utm_source=github&utm_medium=sales-internship-list) |  |  | Dec 21 |
 | Synopsys | [Summer 2027 Technical Sales Internship](https://salesjobs.now/jobs/summer-2027-technical-sales-internship-6725b51c6d6c?utm_source=github&utm_medium=sales-internship-list) | Canonsburg, PA |  | Dec 18 |
 | Rubrik | [Sales Development Representative Internship, Summer 2027](https://salesjobs.now/jobs/sales-development-representative-internship-summer-2027-23ef74b22d21?utm_source=github&utm_medium=sales-internship-list) | Austin, TX | $30–$32/hr | Dec 18 |
