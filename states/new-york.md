@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in New York (2027)"
-description: "43 open sales internships in New York, at iHeartMedia, Coca-Cola Beverages Northeast, S&P Global and others. Updated every day."
+description: "46 open sales internships in New York, at iHeartMedia, CLEAR, Coca-Cola Beverages Northeast and others. Updated every day."
 ---
 
 # Sales internships in New York (2027)
 
-**43 open at 30 companies, newest first. Updated Dec 26, 2026.**
+**46 open at 31 companies, newest first. Updated Dec 27, 2026.**
 
 Read from the companies' own careers pages. [New York on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=new-york&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,6 +13,9 @@ Read from the companies' own careers pages. [New York on SalesJobs.Now](https://
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| CLEAR | [Revenue Operations Intern](https://salesjobs.now/jobs/revenue-operations-intern-e2a59249194e?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $26/hr | Dec 27 |
+| CLEAR | [Revenue Enablement Intern](https://salesjobs.now/jobs/revenue-enablement-intern-c5fafefa940a?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $26/hr | Dec 27 |
+| CLEAR | [Channel Partnerships MBA Intern](https://salesjobs.now/jobs/channel-partnerships-mba-intern-e6d6848b4a85?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $30/hr | Dec 27 |
 | Tarte Cosmetics | [Summer 2027 Key Accounts Internship](https://salesjobs.now/jobs/summer-2027-key-accounts-internship-06794d1b3c18?utm_source=github&utm_medium=sales-internship-list) | New York | $21/hr | Dec 23 |
 | MongoDB | [2027 - Sales Intern, US](https://salesjobs.now/jobs/2027-sales-intern-us-768255f14e03?utm_source=github&utm_medium=sales-internship-list) | Austin, TX and 1 more place | $56,160/yr | Dec 22 |
 | Labcorp | [Intern - Commercial Sales](https://salesjobs.now/jobs/intern-commercial-sales-7b1929893d2d?utm_source=github&utm_medium=sales-internship-list) | Albany, NY | $20–$25/hr | Dec 22 |

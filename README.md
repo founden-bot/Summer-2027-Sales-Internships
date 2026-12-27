@@ -2,9 +2,9 @@
 
 Open sales and business development internships at US companies, for students in any major. You work beside a salesperson for a summer or a semester: finding companies that might buy, writing to them, joining calls and visits.
 
-**792 open jobs at 236 companies in 49 states and the District of Columbia. Updated Dec 26, 2026.**
+**795 open jobs at 237 companies in 49 states and the District of Columbia. Updated Dec 27, 2026.**
 
-[SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?utm_source=github&utm_medium=sales-internship-list) reads the companies' own careers pages every day and this list follows once a day. A job is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it (423 of them do).
+[SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?utm_source=github&utm_medium=sales-internship-list) reads the companies' own careers pages every day and this list follows once a day. A job is added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it (426 of them do).
 
 Read the job page before you apply: which year of college it is for, whether you need a driver's license, and whether housing or travel is paid. Many companies close a posting once enough people have applied.
 
@@ -20,7 +20,7 @@ Only the jobs whose title names a season are counted here.
 
 ## By state
 
-[Texas](states/texas.md) (81), [California](states/california.md) (57), [Illinois](states/illinois.md) (54), [New York](states/new-york.md) (43), [Washington](states/washington.md) (43), [Pennsylvania](states/pennsylvania.md) (40), [Michigan](states/michigan.md) (38), [Ohio](states/ohio.md) (31), [Florida](states/florida.md) (29), [Wisconsin](states/wisconsin.md) (26), [Iowa](states/iowa.md) (22), [Minnesota](states/minnesota.md) (22), [Virginia](states/virginia.md) (22), [North Carolina](states/north-carolina.md) (21), [Missouri](states/missouri.md) (19), [Georgia](states/georgia.md) (18), [Arizona](states/arizona.md) (15), [Massachusetts](states/massachusetts.md) (15), [Indiana](states/indiana.md) (13), [New Jersey](states/new-jersey.md) (13), [Maryland](states/maryland.md) (12), [Nebraska](states/nebraska.md) (12), [South Carolina](states/south-carolina.md) (11), [South Dakota](states/south-dakota.md) (11), [Tennessee](states/tennessee.md) (11), [Alabama](states/alabama.md) (7), [Colorado](states/colorado.md) (7), [Delaware](states/delaware.md) (7), [Kansas](states/kansas.md) (7), [Kentucky](states/kentucky.md) (7), [Oregon](states/oregon.md) (7), [Utah](states/utah.md) (7), [North Dakota](states/north-dakota.md) (6), [Connecticut](states/connecticut.md) (5), [Idaho](states/idaho.md) (5), [Louisiana](states/louisiana.md) (5), [Oklahoma](states/oklahoma.md) (5), [Alaska](states/alaska.md) (4), [Arkansas](states/arkansas.md) (4), [Mississippi](states/mississippi.md) (4), [Montana](states/montana.md) (4), [New Hampshire](states/new-hampshire.md) (4), [Maine](states/maine.md) (2), [Nevada](states/nevada.md) (2), [New Mexico](states/new-mexico.md) (2), [District of Columbia](states/district-of-columbia.md) (1), [Hawaii](states/hawaii.md) (1), [Vermont](states/vermont.md) (1), [West Virginia](states/west-virginia.md) (1), [Wyoming](states/wyoming.md) (1)
+[Texas](states/texas.md) (81), [California](states/california.md) (57), [Illinois](states/illinois.md) (54), [New York](states/new-york.md) (46), [Washington](states/washington.md) (43), [Pennsylvania](states/pennsylvania.md) (40), [Michigan](states/michigan.md) (38), [Ohio](states/ohio.md) (31), [Florida](states/florida.md) (29), [Wisconsin](states/wisconsin.md) (26), [Iowa](states/iowa.md) (22), [Minnesota](states/minnesota.md) (22), [Virginia](states/virginia.md) (22), [North Carolina](states/north-carolina.md) (21), [Missouri](states/missouri.md) (19), [Georgia](states/georgia.md) (18), [Arizona](states/arizona.md) (15), [Massachusetts](states/massachusetts.md) (15), [Indiana](states/indiana.md) (13), [New Jersey](states/new-jersey.md) (13), [Maryland](states/maryland.md) (12), [Nebraska](states/nebraska.md) (12), [South Carolina](states/south-carolina.md) (11), [South Dakota](states/south-dakota.md) (11), [Tennessee](states/tennessee.md) (11), [Alabama](states/alabama.md) (7), [Colorado](states/colorado.md) (7), [Delaware](states/delaware.md) (7), [Kansas](states/kansas.md) (7), [Kentucky](states/kentucky.md) (7), [Oregon](states/oregon.md) (7), [Utah](states/utah.md) (7), [North Dakota](states/north-dakota.md) (6), [Connecticut](states/connecticut.md) (5), [Idaho](states/idaho.md) (5), [Louisiana](states/louisiana.md) (5), [Oklahoma](states/oklahoma.md) (5), [Alaska](states/alaska.md) (4), [Arkansas](states/arkansas.md) (4), [Mississippi](states/mississippi.md) (4), [Montana](states/montana.md) (4), [New Hampshire](states/new-hampshire.md) (4), [Maine](states/maine.md) (2), [Nevada](states/nevada.md) (2), [New Mexico](states/new-mexico.md) (2), [District of Columbia](states/district-of-columbia.md) (1), [Hawaii](states/hawaii.md) (1), [Vermont](states/vermont.md) (1), [West Virginia](states/west-virginia.md) (1), [Wyoming](states/wyoming.md) (1)
 
 ## By company
 
@@ -39,6 +39,9 @@ The state pages above hold the rest.
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| CLEAR | [Revenue Operations Intern](https://salesjobs.now/jobs/revenue-operations-intern-e2a59249194e?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $26/hr | Dec 27 |
+| CLEAR | [Revenue Enablement Intern](https://salesjobs.now/jobs/revenue-enablement-intern-c5fafefa940a?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $26/hr | Dec 27 |
+| CLEAR | [Channel Partnerships MBA Intern](https://salesjobs.now/jobs/channel-partnerships-mba-intern-e6d6848b4a85?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $30/hr | Dec 27 |
 | Guardian Life | [2027 Guardian Summer Intern, Sales Trainee - Atlanta, GA](https://salesjobs.now/jobs/2027-guardian-summer-intern-sales-trainee-atlanta-ga-15b5dab6cec2?utm_source=github&utm_medium=sales-internship-list) | Atlanta, GA | $20–$35/hr | Dec 25 |
 | Guardant Health | [Sales Planning Intern](https://salesjobs.now/jobs/sales-planning-intern-fc5037aec6fc?utm_source=github&utm_medium=sales-internship-list) | Palo Alto, CA |  | Dec 24 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-f2d75b9338a5?utm_source=github&utm_medium=sales-internship-list) | Chicago, IL | $22/hr | Dec 23 |
@@ -88,12 +91,12 @@ The state pages above hold the rest.
 | Honeywell | [Sales- Summer 2027 Intern](https://salesjobs.now/jobs/sales-summer-2027-intern-b75ce825a57c?utm_source=github&utm_medium=sales-internship-list) |  | $20.00–$41.50/hr | Dec 16 |
 | HUD | [GTM Engineer Intern (Summer 2027)](https://salesjobs.now/jobs/gtm-engineer-intern-summer-2027-866a85919d57?utm_source=github&utm_medium=sales-internship-list) | San Francisco, CA |  | Dec 16 |
 | Disney | [Ad Sales Internships, Summer 2027](https://salesjobs.now/jobs/ad-sales-internships-summer-2027-7d659a1db960?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $23/hr | Dec 16 |
-| Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-0721a43a7607?utm_source=github&utm_medium=sales-internship-list) | Phoenix, AZ | $17.45–$22.50/hr | Dec 16 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-96c91bba05d4?utm_source=github&utm_medium=sales-internship-list) | Charleston, SC | $16.10–$20.75/hr | Dec 16 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-b1bc9e598734?utm_source=github&utm_medium=sales-internship-list) | Houston, TX | $17.75–$22.90/hr | Dec 16 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-eda3d7a16d85?utm_source=github&utm_medium=sales-internship-list) | Dallas, TX | $17.55–$22.60/hr | Dec 16 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-6bb8c1182869?utm_source=github&utm_medium=sales-internship-list) | Brookings, SD | $15.50–$20.00/hr | Dec 16 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-e576805e9285?utm_source=github&utm_medium=sales-internship-list) | Tallahassee, FL | $15.35–$19.75/hr | Dec 16 |
+| Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-0721a43a7607?utm_source=github&utm_medium=sales-internship-list) | Phoenix, AZ | $17.45–$22.50/hr | Dec 16 |
 | Centric Brands | [Sales Intern - Summer 2027 Internship Program](https://salesjobs.now/jobs/sales-intern-summer-2027-internship-program-3c9702f10f47?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $22/hr | Dec 16 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-09a2c3dd28b8?utm_source=github&utm_medium=sales-internship-list) | Dekalb, IL | $20.45–$30.70/hr | Dec 15 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-567a753fa208?utm_source=github&utm_medium=sales-internship-list) | Elk Grove Vlg, IL | $20.45–$30.70/hr | Dec 15 |
@@ -246,8 +249,8 @@ The state pages above hold the rest.
 | Waste Connections | [Sales Internship Summer 2027](https://salesjobs.now/jobs/sales-internship-summer-2027-728acf6ff93b?utm_source=github&utm_medium=sales-internship-list) | Elk Grove Village, IL |  | Nov 23 |
 | Travel + Leisure Co. | [Summer Sales Internship](https://salesjobs.now/jobs/summer-sales-internship-12018d4523e2?utm_source=github&utm_medium=sales-internship-list) | Williamsburg | $20/hr | Nov 23 |
 | LP Building Solutions | [Outside Sales Intern- Salt Lake City](https://salesjobs.now/jobs/outside-sales-intern-salt-lake-city-74cf09225e4c?utm_source=github&utm_medium=sales-internship-list) | Salt Lake, UT |  | Nov 23 |
-| Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-e8436fbb9f1b?utm_source=github&utm_medium=sales-internship-list) | Campbell, CA | $25.00–$31.00/hr OTE | Nov 23 |
 | Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-be8c0cc65a49?utm_source=github&utm_medium=sales-internship-list) | Alpharetta, GA |  | Nov 23 |
+| Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-e8436fbb9f1b?utm_source=github&utm_medium=sales-internship-list) | Campbell, CA | $25.00–$31.00/hr OTE | Nov 23 |
 | Barracuda Networks | [Sales Enablement Intern](https://salesjobs.now/jobs/sales-enablement-intern-a33dd2a7dc15?utm_source=github&utm_medium=sales-internship-list) | Alpharetta, GA |  | Nov 23 |
 | Barracuda Networks | [Sales Development Intern](https://salesjobs.now/jobs/sales-development-intern-2341b799cae3?utm_source=github&utm_medium=sales-internship-list) | Campbell, CA | $25.00–$31.00/hr OTE | Nov 23 |
 | Aerotek | [Sales Internship (Dunwoody, GA)](https://salesjobs.now/jobs/sales-internship-dunwoody-ga-e99c9610277e?utm_source=github&utm_medium=sales-internship-list) | Sandy Springs, GA |  | Nov 23 |
@@ -436,15 +439,7 @@ The state pages above hold the rest.
 | Aerotek | [Sales Internship (Schaumburg, IL)](https://salesjobs.now/jobs/sales-internship-schaumburg-il-2b0808678c42?utm_source=github&utm_medium=sales-internship-list) | Schaumburg, IL |  | Nov 10 |
 | Aerotek | [Sales Internship (Savannah, GA)](https://salesjobs.now/jobs/sales-internship-savannah-ga-deaa7c896bed?utm_source=github&utm_medium=sales-internship-list) | Savannah, GA |  | Nov 10 |
 | Aerotek | [Sales Internship (Sarasota, FL)](https://salesjobs.now/jobs/sales-internship-sarasota-fl-e81a2c1ab23e?utm_source=github&utm_medium=sales-internship-list) | Sarasota, FL |  | Nov 10 |
-| Aerotek | [Sales Internship (Rockford, IL)](https://salesjobs.now/jobs/sales-internship-rockford-il-0442f004caaf?utm_source=github&utm_medium=sales-internship-list) | Rockford, IL |  | Nov 10 |
-| Aerotek | [Sales Internship (Rochester, MN)](https://salesjobs.now/jobs/sales-internship-rochester-mn-b48cfa7ac197?utm_source=github&utm_medium=sales-internship-list) | Rochester, MN |  | Nov 10 |
-| Aerotek | [Sales Internship (Raleigh, NC)](https://salesjobs.now/jobs/sales-internship-raleigh-nc-25821d1ead5d?utm_source=github&utm_medium=sales-internship-list) | Raleigh, NC |  | Nov 10 |
 
 ## Missing a company, or is a job closed?
 
 Write to hello@salesjobs.now with the company or the job, and we look at it.
-
-## Full-Time US & Europe B2B Sales Roles (AE, SDR, Sales Engineer) + MCP Server
-
-- **Q1 2027 US & Europe B2B Sales Jobs (140 curated live roles + 171,752 total live):** [Interactive Explorer](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html) | [Remote Sales Jobs](https://salesjobs.now/remote-sales-jobs?utm_source=github&utm_medium=internships_readme) | [Sales Jobs in Europe](https://salesjobs.now/sales-jobs-in-europe?utm_source=github&utm_medium=internships_readme) | [2027 OTE & Quota Benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=internships_readme)
-- **Free Zero-Auth MCP Server for Claude, Perplexity & Cursor:** `https://salesjobs.now/api/mcp` ([Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SalesJobs.Now&connectorUrl=https%3A%2F%2Fsalesjobs.now%2Fapi%2Fmcp))

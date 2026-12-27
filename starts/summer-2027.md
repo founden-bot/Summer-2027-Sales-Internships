@@ -5,7 +5,7 @@ description: "208 open sales internships whose title names Summer 2027, at Enter
 
 # Sales internships, Summer 2027
 
-**208 open at 79 companies, newest first. Updated Dec 26, 2026.**
+**208 open at 79 companies, newest first. Updated Dec 27, 2026.**
 
 Only jobs whose title names this season are here. Many postings leave it out of the title.
 

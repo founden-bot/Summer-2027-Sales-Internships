@@ -1,8 +1,50 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "jobs": [
+  {
+   "company": "CLEAR",
+   "title": "Revenue Operations Intern",
+   "places": [
+    "New York, NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "pay": "$26/hr",
+   "season": null,
+   "posted": "2026-12-27",
+   "url": "https://salesjobs.now/jobs/revenue-operations-intern-e2a59249194e?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "CLEAR",
+   "title": "Revenue Enablement Intern",
+   "places": [
+    "New York, NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "pay": "$26/hr",
+   "season": null,
+   "posted": "2026-12-27",
+   "url": "https://salesjobs.now/jobs/revenue-enablement-intern-c5fafefa940a?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "CLEAR",
+   "title": "Channel Partnerships MBA Intern",
+   "places": [
+    "New York, NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "pay": "$30/hr",
+   "season": null,
+   "posted": "2026-12-27",
+   "url": "https://salesjobs.now/jobs/channel-partnerships-mba-intern-e6d6848b4a85?utm_source=github&utm_medium=sales-internship-list"
+  },
   {
    "company": "Guardian Life",
    "title": "2027 Guardian Summer Intern, Sales Trainee - Atlanta, GA",
@@ -685,20 +727,6 @@
    "company": "Daktronics",
    "title": "Sales Intern",
    "places": [
-    "Phoenix, AZ"
-   ],
-   "states": [
-    "AZ"
-   ],
-   "pay": "$17.45–$22.50/hr",
-   "season": null,
-   "posted": "2026-12-16",
-   "url": "https://salesjobs.now/jobs/sales-intern-0721a43a7607?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Daktronics",
-   "title": "Sales Intern",
-   "places": [
     "Charleston, SC"
    ],
    "states": [
@@ -764,6 +792,20 @@
    "season": null,
    "posted": "2026-12-16",
    "url": "https://salesjobs.now/jobs/sales-intern-e576805e9285?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "Daktronics",
+   "title": "Sales Intern",
+   "places": [
+    "Phoenix, AZ"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay": "$17.45–$22.50/hr",
+   "season": null,
+   "posted": "2026-12-16",
+   "url": "https://salesjobs.now/jobs/sales-intern-0721a43a7607?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Centric Brands",
@@ -2888,20 +2930,6 @@
    "company": "Barracuda Networks",
    "title": "Sales Renewals Intern",
    "places": [
-    "Campbell, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "pay": "$25.00–$31.00/hr OTE",
-   "season": null,
-   "posted": "2026-11-23",
-   "url": "https://salesjobs.now/jobs/sales-renewals-intern-e8436fbb9f1b?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Barracuda Networks",
-   "title": "Sales Renewals Intern",
-   "places": [
     "Alpharetta, GA"
    ],
    "states": [
@@ -2911,6 +2939,20 @@
    "season": null,
    "posted": "2026-11-23",
    "url": "https://salesjobs.now/jobs/sales-renewals-intern-be8c0cc65a49?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "Barracuda Networks",
+   "title": "Sales Renewals Intern",
+   "places": [
+    "Campbell, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "pay": "$25.00–$31.00/hr OTE",
+   "season": null,
+   "posted": "2026-11-23",
+   "url": "https://salesjobs.now/jobs/sales-renewals-intern-e8436fbb9f1b?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Barracuda Networks",
@@ -7498,20 +7540,6 @@
    "company": "KnowBe4",
    "title": "Sales Development Representative Summer Internship (Hybrid)",
    "places": [
-    "Arlington, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-01",
-   "url": "https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "KnowBe4",
-   "title": "Sales Development Representative Summer Internship (Hybrid)",
-   "places": [
     "Clearwater, FL"
    ],
    "states": [
@@ -7521,6 +7549,20 @@
    "season": null,
    "posted": "2026-11-01",
    "url": "https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "KnowBe4",
+   "title": "Sales Development Representative Summer Internship (Hybrid)",
+   "places": [
+    "Arlington, VA"
+   ],
+   "states": [
+    "VA"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-01",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Townsquare Media",
