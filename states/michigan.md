@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Michigan (2027)"
-description: "38 open sales internships in Michigan, at The Kendall Group, Enterprise Mobility, Trace3 and others. Updated every day."
+description: "37 open sales internships in Michigan, at The Kendall Group, Enterprise Mobility, United Rentals and others. Updated every day."
 ---
 
 # Sales internships in Michigan (2027)
 
-**38 open at 30 companies, newest first. Updated Dec 27, 2026.**
+**37 open at 30 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Michigan on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=michigan&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -35,7 +35,6 @@ Read from the companies' own careers pages. [Michigan on SalesJobs.Now](https://
 | Ecolab | [Food, Beverage, Dairy Plant Sanitation - Technical Sales Intern](https://salesjobs.now/jobs/food-beverage-dairy-plant-sanitation-technical-sales-intern-b6b5df632cd7?utm_source=github&utm_medium=sales-internship-list) | Grand Rapids, MI | $23.00–$25.00/hr | Oct 31 |
 | BorgWarner | [Sales Intern - May 2027 Year-Round Internship](https://salesjobs.now/jobs/sales-intern-may-2027-year-round-internship-ad5c2bd67235?utm_source=github&utm_medium=sales-internship-list) | Auburn Hills, MI |  | Oct 28 |
 | Trace3 | [Lifecycle Renewals Intern](https://salesjobs.now/jobs/lifecycle-renewals-intern-d36d738e4790?utm_source=github&utm_medium=sales-internship-list) | Grand Rapids, MI | $17–$21/hr | Oct 27 |
-| Trace3 | [Sales Operations Intern](https://salesjobs.now/jobs/sales-operations-intern-576cbf0b9b53?utm_source=github&utm_medium=sales-internship-list) | Grand Rapids, MI | $17–$21/hr | Oct 21 |
 | The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-9e661b9315a8?utm_source=github&utm_medium=sales-internship-list) | Grand Rapids, MI |  | Oct 21 |
 | The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-ba25a58d7591?utm_source=github&utm_medium=sales-internship-list) | Grand Rapids, MI |  | Oct 21 |
 | M/I Homes | [Sales and Marketing Intern](https://salesjobs.now/jobs/sales-and-marketing-intern-2be1bdaf4286?utm_source=github&utm_medium=sales-internship-list) | Bloomfield Hills, MI |  | Oct 21 |

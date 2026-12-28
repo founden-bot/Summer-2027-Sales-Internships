@@ -5,7 +5,7 @@ description: "26 open sales internships in Wisconsin, at Steinhafels, Uline, Aer
 
 # Sales internships in Wisconsin (2027)
 
-**26 open at 14 companies, newest first. Updated Dec 27, 2026.**
+**26 open at 14 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Wisconsin on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=wisconsin&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

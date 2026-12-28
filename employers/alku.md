@@ -5,7 +5,7 @@ description: "8 open sales internships at ALKU. Updated every day."
 
 # ALKU: sales internships (2027)
 
-**8 open, newest first. Updated Dec 27, 2026.**
+**8 open, newest first. Updated Dec 28, 2026.**
 
 Read from its own careers page. [ALKU on SalesJobs.Now](https://salesjobs.now/platforms/alku?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 
@@ -18,6 +18,6 @@ Read from its own careers page. [ALKU on SalesJobs.Now](https://salesjobs.now/pl
 | ALKU | [Sales Internship Program](https://salesjobs.now/jobs/sales-internship-program-2658093cd423?utm_source=github&utm_medium=sales-internship-list) | Franklin, TN | $16–$18/hr | Jul 1, 2025 |
 | ALKU | [Sales Internship Program](https://salesjobs.now/jobs/sales-internship-program-c35006c8af0e?utm_source=github&utm_medium=sales-internship-list) | Durham, NH | $16–$18/hr | Feb 28, 2025 |
 | ALKU | [Sales Internship Program](https://salesjobs.now/jobs/sales-internship-program-837ef99a136c?utm_source=github&utm_medium=sales-internship-list) | Amherst, MA | $16–$18/hr | Feb 28, 2025 |
-| ALKU | [Sales Internship Program](https://salesjobs.now/jobs/sales-internship-program-bd91d57e45a4?utm_source=github&utm_medium=sales-internship-list) | Harrisonburg, VA | $16–$18/hr | Feb 28, 2025 |
 | ALKU | [Sales Internship Program](https://salesjobs.now/jobs/sales-internship-program-7df8467ab92f?utm_source=github&utm_medium=sales-internship-list) | Andover, MA | $16–$18/hr | Feb 28, 2025 |
+| ALKU | [Sales Internship Program](https://salesjobs.now/jobs/sales-internship-program-bd91d57e45a4?utm_source=github&utm_medium=sales-internship-list) | Harrisonburg, VA | $16–$18/hr | Feb 28, 2025 |
 | ALKU | [Sales Internship Program](https://salesjobs.now/jobs/sales-internship-program-812040e7e575?utm_source=github&utm_medium=sales-internship-list) | Charlotte, NC | $16–$18/hr | Feb 28, 2025 |

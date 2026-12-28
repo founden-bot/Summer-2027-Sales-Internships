@@ -5,7 +5,7 @@ description: "4 open sales internships in Mississippi, at United Rentals, Ecolab
 
 # Sales internships in Mississippi (2027)
 
-**4 open at 2 companies, newest first. Updated Dec 27, 2026.**
+**4 open at 2 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Mississippi on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=mississippi&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

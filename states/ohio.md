@@ -5,7 +5,7 @@ description: "30 open sales internships in Ohio, at Aerotek, United Rentals, Ver
 
 # Sales internships in Ohio (2027)
 
-**30 open at 17 companies, newest first. Updated Dec 27, 2026.**
+**30 open at 17 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [Ohio on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=ohio&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

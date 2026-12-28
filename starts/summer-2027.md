@@ -5,7 +5,7 @@ description: "207 open sales internships whose title names Summer 2027, at Enter
 
 # Sales internships, Summer 2027
 
-**207 open at 78 companies, newest first. Updated Dec 27, 2026.**
+**207 open at 78 companies, newest first. Updated Dec 28, 2026.**
 
 Only jobs whose title names this season are here. Many postings leave it out of the title.
 
@@ -63,6 +63,7 @@ Only jobs whose title names this season are here. Many postings leave it out of 
 | Principal Financial Group | [Sales Internship - Workplace Benefits (Summer 2027) \*Updated Location - Houston & Charlotte\*](https://salesjobs.now/jobs/sales-internship-workplace-benefits-summer-2027-updated-location-houston-a6943c4eda71?utm_source=github&utm_medium=sales-internship-list) | Houston, TX and 1 more place | $24/hr | Dec 1 |
 | The Hershey Company | [Intern Sales Strategy & Planning (Summer 2027)](https://salesjobs.now/jobs/intern-sales-strategy-planning-summer-2027-b2e33aed6c11?utm_source=github&utm_medium=sales-internship-list) | Hershey, PA |  | Nov 30 |
 | Snowflake | [Sales Development Representative Intern (Summer 2027, Atlanta)](https://salesjobs.now/jobs/sales-development-representative-intern-summer-2027-atlanta-41f3a1dd49d2?utm_source=github&utm_medium=sales-internship-list) | Atlanta, GA | $21–$23/hr | Nov 30 |
+| Kunkel & Associates | [Summer 2027 Internship- Transportation Sales (Kansas City)](https://salesjobs.now/jobs/summer-2027-internship-transportation-sales-kansas-city-c565ae79ae85?utm_source=github&utm_medium=sales-internship-list) | Overland Park, KS |  | Nov 26 |
 | Watts Water Technologies | [Sales Intern, Summer 2027](https://salesjobs.now/jobs/sales-intern-summer-2027-b45105c8047e?utm_source=github&utm_medium=sales-internship-list) | Blauvelt, NY |  | Nov 25 |
 | OpenSesame | [Sales Operations Internship - Summer 2027](https://salesjobs.now/jobs/sales-operations-internship-summer-2027-6045b3609b27?utm_source=github&utm_medium=sales-internship-list) |  | $20/hr | Nov 25 |
 | OpenSesame | [Sales Internship - Summer 2027](https://salesjobs.now/jobs/sales-internship-summer-2027-277cf7a07a99?utm_source=github&utm_medium=sales-internship-list) |  | $20/hr | Nov 25 |
@@ -193,15 +194,14 @@ Only jobs whose title names this season are here. Many postings leave it out of 
 | Inmar Intelligence | [Sales Internships, Summer 2027](https://salesjobs.now/jobs/sales-internships-summer-2027-254ce6c5b809?utm_source=github&utm_medium=sales-internship-list) | Winston Salem, NC |  | Sep 15 |
 | Sherwin-Williams | [Management and Sales Summer 2027 Internship (Kansas City District)](https://salesjobs.now/jobs/management-and-sales-summer-2027-internship-kansas-city-district-baeebf01e5af?utm_source=github&utm_medium=sales-internship-list) | Lenexa, KS and 3 more places |  | Sep 11 |
 | Pacific Life | [Summer 2027 Sales Intern](https://salesjobs.now/jobs/summer-2027-sales-intern-98d18876fd4d?utm_source=github&utm_medium=sales-internship-list) | Omaha, NE | $23.00/hr | Sep 11 |
-| Kunkel & Associates | [Summer 2027 Internship- Transportation Sales (Kansas City)](https://salesjobs.now/jobs/summer-2027-internship-transportation-sales-kansas-city-c565ae79ae85?utm_source=github&utm_medium=sales-internship-list) | Overland Park, KS |  | Sep 10 |
 | Kunkel & Associates | [Summer 2027 Internship - Sales Internship](https://salesjobs.now/jobs/summer-2027-internship-sales-internship-f2feffa41d4a?utm_source=github&utm_medium=sales-internship-list) | Dubuque, IA |  | Sep 10 |
 | David Weekley Homes | [Summer 2027 Sales Intern](https://salesjobs.now/jobs/summer-2027-sales-intern-c5e62aea8185?utm_source=github&utm_medium=sales-internship-list) | San Antonio, TX |  | Sep 9 |
 | David Weekley Homes | [Summer 2027 Sales Intern](https://salesjobs.now/jobs/summer-2027-sales-intern-1044f9c211c5?utm_source=github&utm_medium=sales-internship-list) | Austin, TX |  | Sep 9 |
 | Sherwin-Williams | [2027 Management & Sales Summer Intern - Dallas Fort Worth](https://salesjobs.now/jobs/2027-management-sales-summer-intern-dallas-fort-worth-188172185639?utm_source=github&utm_medium=sales-internship-list) | Irving, TX and 12 more places |  | Sep 8 |
 | RF-SMART | [SaaS Sales Internship - Summer 2027](https://salesjobs.now/jobs/saas-sales-internship-summer-2027-3b697056c846?utm_source=github&utm_medium=sales-internship-list) | Jacksonville, FL | $20/hr | Sep 8 |
 | Pella | [Pella Direct Sales Network (PDSN) Account Team Intern – Summer 2027](https://salesjobs.now/jobs/pella-direct-sales-network-pdsn-account-team-intern-summer-2027-4be997b27de3?utm_source=github&utm_medium=sales-internship-list) | Pella, IA | $23.00/hr | Sep 8 |
-| National Life Group | [Distribution Sales Intern – Summer 2027](https://salesjobs.now/jobs/distribution-sales-intern-summer-2027-8f5d710df765?utm_source=github&utm_medium=sales-internship-list) | Montpelier, VT | $19–$28/hr | Sep 8 |
 | National Life Group | [Distribution Sales Intern – Summer 2027](https://salesjobs.now/jobs/distribution-sales-intern-summer-2027-15bfd2da1145?utm_source=github&utm_medium=sales-internship-list) | Addison, TX | $19–$28/hr | Sep 8 |
+| National Life Group | [Distribution Sales Intern – Summer 2027](https://salesjobs.now/jobs/distribution-sales-intern-summer-2027-8f5d710df765?utm_source=github&utm_medium=sales-internship-list) | Montpelier, VT | $19–$28/hr | Sep 8 |
 | Texas AirSystems | [HVAC Sales/Project Engineer Internship - Summer 2027 - Lubbock](https://salesjobs.now/jobs/hvac-sales-project-engineer-internship-summer-2027-lubbock-780cad6ecb7f?utm_source=github&utm_medium=sales-internship-list) | Lubbock, TX |  | Sep 2 |
 | Texas AirSystems | [HVAC Sales/Project Engineer Internship - Summer 2027 - Houston](https://salesjobs.now/jobs/hvac-sales-project-engineer-internship-summer-2027-houston-679be3a95c81?utm_source=github&utm_medium=sales-internship-list) | Houston, TX |  | Sep 2 |
 | Texas AirSystems | [HVAC Sales/Project Engineer Internship - Summer 2027 - Fort Worth](https://salesjobs.now/jobs/hvac-sales-project-engineer-internship-summer-2027-fort-worth-0336c4f75327?utm_source=github&utm_medium=sales-internship-list) | Fort Worth, TX |  | Sep 2 |

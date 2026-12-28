@@ -1,7 +1,7 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "jobs": [
   {
    "company": "CLEAR",
@@ -172,20 +172,6 @@
    "season": null,
    "posted": "2026-12-22",
    "url": "https://salesjobs.now/jobs/2027-sales-intern-us-768255f14e03?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Labcorp",
-   "title": "Intern - Commercial Sales",
-   "places": [
-    "Albany, NY"
-   ],
-   "states": [
-    "NY"
-   ],
-   "pay": "$20–$25/hr",
-   "season": null,
-   "posted": "2026-12-22",
-   "url": "https://salesjobs.now/jobs/intern-commercial-sales-7b1929893d2d?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Arista Networks",
@@ -713,6 +699,20 @@
    "company": "Daktronics",
    "title": "Sales Intern",
    "places": [
+    "Phoenix, AZ"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay": "$17.45–$22.50/hr",
+   "season": null,
+   "posted": "2026-12-16",
+   "url": "https://salesjobs.now/jobs/sales-intern-0721a43a7607?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "Daktronics",
+   "title": "Sales Intern",
+   "places": [
     "Charleston, SC"
    ],
    "states": [
@@ -778,20 +778,6 @@
    "season": null,
    "posted": "2026-12-16",
    "url": "https://salesjobs.now/jobs/sales-intern-e576805e9285?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Daktronics",
-   "title": "Sales Intern",
-   "places": [
-    "Phoenix, AZ"
-   ],
-   "states": [
-    "AZ"
-   ],
-   "pay": "$17.45–$22.50/hr",
-   "season": null,
-   "posted": "2026-12-16",
-   "url": "https://salesjobs.now/jobs/sales-intern-0721a43a7607?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Centric Brands",
@@ -895,20 +881,6 @@
    "company": "United Rentals",
    "title": "Sales Intern (Paid)",
    "places": [
-    "Crown Point, IN"
-   ],
-   "states": [
-    "IN"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-15",
-   "url": "https://salesjobs.now/jobs/sales-intern-paid-2975300c9db2?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "United Rentals",
-   "title": "Sales Intern (Paid)",
-   "places": [
     "Chicago, IL"
    ],
    "states": [
@@ -918,6 +890,20 @@
    "season": null,
    "posted": "2026-12-15",
    "url": "https://salesjobs.now/jobs/sales-intern-paid-8e832f84aba7?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "United Rentals",
+   "title": "Sales Intern (Paid)",
+   "places": [
+    "Crown Point, IN"
+   ],
+   "states": [
+    "IN"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-15",
+   "url": "https://salesjobs.now/jobs/sales-intern-paid-2975300c9db2?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "United Rentals",
@@ -1495,6 +1481,20 @@
    "company": "United Rentals",
    "title": "Sales Intern (Paid)",
    "places": [
+    "Deforest, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-09",
+   "url": "https://salesjobs.now/jobs/sales-intern-paid-7575e1b26fb3?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "United Rentals",
+   "title": "Sales Intern (Paid)",
+   "places": [
     "South St Paul, MN"
    ],
    "states": [
@@ -1518,20 +1518,6 @@
    "season": null,
    "posted": "2026-12-09",
    "url": "https://salesjobs.now/jobs/sales-intern-paid-867a4ad5b1dd?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "United Rentals",
-   "title": "Sales Intern (Paid)",
-   "places": [
-    "Deforest, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-09",
-   "url": "https://salesjobs.now/jobs/sales-intern-paid-7575e1b26fb3?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Trane Technologies",
@@ -2547,6 +2533,20 @@
    "season": null,
    "posted": "2026-11-30",
    "url": "https://salesjobs.now/jobs/sales-intern-10334deee785?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "Kunkel & Associates",
+   "title": "Summer 2027 Internship- Transportation Sales (Kansas City)",
+   "places": [
+    "Overland Park, KS"
+   ],
+   "states": [
+    "KS"
+   ],
+   "pay": null,
+   "season": "Summer 2027",
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/summer-2027-internship-transportation-sales-kansas-city-c565ae79ae85?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "IDEMIA Public Security",
@@ -3840,7 +3840,7 @@
    "title": "Customer Success Intern",
    "places": [],
    "states": [],
-   "pay": null,
+   "pay": "$50,000–$75,000/yr",
    "season": null,
    "posted": "2026-11-13",
    "url": "https://salesjobs.now/jobs/customer-success-intern-ee439e84a1fe?utm_source=github&utm_medium=sales-internship-list"
@@ -7974,20 +7974,6 @@
    "url": "https://salesjobs.now/jobs/technology-sales-intern-c60c085395d0?utm_source=github&utm_medium=sales-internship-list"
   },
   {
-   "company": "Trace3",
-   "title": "Sales Operations Intern",
-   "places": [
-    "Grand Rapids, MI"
-   ],
-   "states": [
-    "MI"
-   ],
-   "pay": "$17–$21/hr",
-   "season": null,
-   "posted": "2026-10-21",
-   "url": "https://salesjobs.now/jobs/sales-operations-intern-576cbf0b9b53?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
    "company": "The Kendall Group",
    "title": "Sales Intern",
    "places": [
@@ -9565,20 +9551,6 @@
   },
   {
    "company": "Kunkel & Associates",
-   "title": "Summer 2027 Internship- Transportation Sales (Kansas City)",
-   "places": [
-    "Overland Park, KS"
-   ],
-   "states": [
-    "KS"
-   ],
-   "pay": null,
-   "season": "Summer 2027",
-   "posted": "2026-09-10",
-   "url": "https://salesjobs.now/jobs/summer-2027-internship-transportation-sales-kansas-city-c565ae79ae85?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Kunkel & Associates",
    "title": "Summer 2027 Internship - Sales Internship",
    "places": [
     "Dubuque, IA"
@@ -9719,20 +9691,6 @@
    "company": "National Life Group",
    "title": "Distribution Sales Intern – Summer 2027",
    "places": [
-    "Montpelier, VT"
-   ],
-   "states": [
-    "VT"
-   ],
-   "pay": "$19–$28/hr",
-   "season": "Summer 2027",
-   "posted": "2026-09-08",
-   "url": "https://salesjobs.now/jobs/distribution-sales-intern-summer-2027-8f5d710df765?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "National Life Group",
-   "title": "Distribution Sales Intern – Summer 2027",
-   "places": [
     "Addison, TX"
    ],
    "states": [
@@ -9742,6 +9700,20 @@
    "season": "Summer 2027",
    "posted": "2026-09-08",
    "url": "https://salesjobs.now/jobs/distribution-sales-intern-summer-2027-15bfd2da1145?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "National Life Group",
+   "title": "Distribution Sales Intern – Summer 2027",
+   "places": [
+    "Montpelier, VT"
+   ],
+   "states": [
+    "VT"
+   ],
+   "pay": "$19–$28/hr",
+   "season": "Summer 2027",
+   "posted": "2026-09-08",
+   "url": "https://salesjobs.now/jobs/distribution-sales-intern-summer-2027-8f5d710df765?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Bosch",
@@ -9985,20 +9957,6 @@
    "company": "Trane Technologies",
    "title": "2027 Technical Sales Intern - Services",
    "places": [
-    "Ashland, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "pay": "$21–$30/hr",
-   "season": null,
-   "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-services-1000ac08a39a?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Trane Technologies",
-   "title": "2027 Technical Sales Intern - Services",
-   "places": [
     "Portland, OR"
    ],
    "states": [
@@ -10022,6 +9980,20 @@
    "season": null,
    "posted": "2026-08-31",
    "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-services-2bcff6e2c1e5?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "Trane Technologies",
+   "title": "2027 Technical Sales Intern - Services",
+   "places": [
+    "Ashland, VA"
+   ],
+   "states": [
+    "VA"
+   ],
+   "pay": "$21–$30/hr",
+   "season": null,
+   "posted": "2026-08-31",
+   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-services-1000ac08a39a?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Trane Technologies",
@@ -10097,20 +10069,6 @@
    "company": "Trane Technologies",
    "title": "2027 Technical Sales Intern - Equipment",
    "places": [
-    "Ashland, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "pay": "$21–$30/hr",
-   "season": null,
-   "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-3d0e3deeb212?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Trane Technologies",
-   "title": "2027 Technical Sales Intern - Equipment",
-   "places": [
     "Mechanicsburg, PA"
    ],
    "states": [
@@ -10134,6 +10092,20 @@
    "season": null,
    "posted": "2026-08-31",
    "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-b14a2971c43b?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "Trane Technologies",
+   "title": "2027 Technical Sales Intern - Equipment",
+   "places": [
+    "Ashland, VA"
+   ],
+   "states": [
+    "VA"
+   ],
+   "pay": "$21–$30/hr",
+   "season": null,
+   "posted": "2026-08-31",
+   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-3d0e3deeb212?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Trane Technologies",
@@ -10279,20 +10251,6 @@
    "company": "Trane Technologies",
    "title": "2027 Technical Sales Intern - Equipment",
    "places": [
-    "Metairie, LA"
-   ],
-   "states": [
-    "LA"
-   ],
-   "pay": "$21–$30/hr",
-   "season": null,
-   "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-17da81ac5994?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Trane Technologies",
-   "title": "2027 Technical Sales Intern - Equipment",
-   "places": [
     "Charlotte, NC"
    ],
    "states": [
@@ -10302,6 +10260,20 @@
    "season": null,
    "posted": "2026-08-31",
    "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-6e74828f90b2?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "Trane Technologies",
+   "title": "2027 Technical Sales Intern - Equipment",
+   "places": [
+    "Metairie, LA"
+   ],
+   "states": [
+    "LA"
+   ],
+   "pay": "$21–$30/hr",
+   "season": null,
+   "posted": "2026-08-31",
+   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-17da81ac5994?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Trane Technologies",
@@ -10889,20 +10861,6 @@
    "company": "ALKU",
    "title": "Sales Internship Program",
    "places": [
-    "Harrisonburg, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "pay": "$16–$18/hr",
-   "season": null,
-   "posted": "2025-02-28",
-   "url": "https://salesjobs.now/jobs/sales-internship-program-bd91d57e45a4?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "ALKU",
-   "title": "Sales Internship Program",
-   "places": [
     "Andover, MA"
    ],
    "states": [
@@ -10912,6 +10870,20 @@
    "season": null,
    "posted": "2025-02-28",
    "url": "https://salesjobs.now/jobs/sales-internship-program-7df8467ab92f?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "ALKU",
+   "title": "Sales Internship Program",
+   "places": [
+    "Harrisonburg, VA"
+   ],
+   "states": [
+    "VA"
+   ],
+   "pay": "$16–$18/hr",
+   "season": null,
+   "posted": "2025-02-28",
+   "url": "https://salesjobs.now/jobs/sales-internship-program-bd91d57e45a4?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "ALKU",

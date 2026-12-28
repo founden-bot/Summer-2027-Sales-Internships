@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in New York (2027)"
-description: "46 open sales internships in New York, at iHeartMedia, CLEAR, Coca-Cola Beverages Northeast and others. Updated every day."
+description: "45 open sales internships in New York, at iHeartMedia, CLEAR, Coca-Cola Beverages Northeast and others. Updated every day."
 ---
 
 # Sales internships in New York (2027)
 
-**46 open at 31 companies, newest first. Updated Dec 27, 2026.**
+**45 open at 30 companies, newest first. Updated Dec 28, 2026.**
 
 Read from the companies' own careers pages. [New York on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=new-york&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -18,7 +18,6 @@ Read from the companies' own careers pages. [New York on SalesJobs.Now](https://
 | CLEAR | [Channel Partnerships MBA Intern](https://salesjobs.now/jobs/channel-partnerships-mba-intern-e6d6848b4a85?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $30/hr | Dec 27 |
 | Tarte Cosmetics | [Summer 2027 Key Accounts Internship](https://salesjobs.now/jobs/summer-2027-key-accounts-internship-06794d1b3c18?utm_source=github&utm_medium=sales-internship-list) | New York | $21/hr | Dec 23 |
 | MongoDB | [2027 - Sales Intern, US](https://salesjobs.now/jobs/2027-sales-intern-us-768255f14e03?utm_source=github&utm_medium=sales-internship-list) | Austin, TX and 1 more place | $56,160/yr | Dec 22 |
-| Labcorp | [Intern - Commercial Sales](https://salesjobs.now/jobs/intern-commercial-sales-7b1929893d2d?utm_source=github&utm_medium=sales-internship-list) | Albany, NY | $20–$25/hr | Dec 22 |
 | The Leading Hotels of the World | [Sales Intern](https://salesjobs.now/jobs/sales-intern-79ebf2ebda6a?utm_source=github&utm_medium=sales-internship-list) | New York | $19.00/hr | Dec 18 |
 | SAP | [SAP Customer Success iXp Intern – SAP Innovation Experience Customer Engagement Support NYC](https://salesjobs.now/jobs/sap-customer-success-ixp-intern-sap-innovation-experience-customer-engagement-5168b595efde?utm_source=github&utm_medium=sales-internship-list) | Hudson Yards, NY |  | Dec 17 |
 | Disney | [Ad Sales Internships, Summer 2027](https://salesjobs.now/jobs/ad-sales-internships-summer-2027-7d659a1db960?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $23/hr | Dec 16 |
