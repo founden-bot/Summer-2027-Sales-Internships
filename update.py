@@ -202,6 +202,8 @@ def main():
         f"added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it ({with_pay:,} of them do).", "",
         me["before"], "",
         f"- {other_words}: [{other['title']}](https://github.com/{OWNER}/{other['repo']})",
+        f"- Looking for a permanent role? [Remote US sales development jobs]({link('/?work=sales-development&remote=1&sort=recent&country=US#live-roles')})"
+        f" or [compare roles and countries](https://{OWNER}.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?role=sdr&country=US).",
         f"- New sales jobs by email, free: [salesjobs.now]({link('/')})",
         "- The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0)", "",
     ]

@@ -9,6 +9,7 @@ Open sales and business development internships at US companies, for students in
 Read the job page before you apply: which year of college it is for, whether you need a driver's license, and whether housing or travel is paid. Many companies close a posting once enough people have applied.
 
 - Graduating in 2027? Sales training programs and new graduate jobs have their own list: [New Grad Sales Jobs and Sales Training Programs, 2027](https://github.com/founden-bot/2027-New-Grad-Sales-Jobs)
+- Looking for a permanent role? [Remote US sales development jobs](https://salesjobs.now/?work=sales-development&remote=1&sort=recent&country=US&utm_source=github&utm_medium=sales-internship-list#live-roles) or [compare roles and countries](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?role=sdr&country=US).
 - New sales jobs by email, free: [salesjobs.now](https://salesjobs.now/?utm_source=github&utm_medium=sales-internship-list)
 - The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0)
 
