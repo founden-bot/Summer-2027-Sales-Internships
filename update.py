@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Rebuilds a public list of sales jobs for students or new graduates from the file SalesJobs.Now publishes: README.md, one
-page per state, city, field, kind of work, season and employer, and the same rows as data. Standard library only.
+page per state or country, city, field, kind of work, season and employer, and the same rows as data. Standard library only.
 
     LIST=internships python3 update.py     sales internships for students
     LIST=graduates python3 update.py       sales training programs, trainee jobs and new graduate seats
+    LIST=europe python3 update.py          both kinds in Europe, by country
 
 Which jobs are on the list, the season a title names, the pay a posting states, who can apply and every address come from that file
 (https://salesjobs.now/feeds/student-sales-jobs.json). This script only lays them out, and it writes nothing when the file
@@ -42,6 +43,9 @@ STATES = {
 KINDS = {"sales-development": "Sales development (SDR and BDR)", "sales-engineering": "Sales engineering", "revenue-operations": "Revenue operations",
          "account-management": "Account management", "partner-sales": "Partner sales", "customer-success": "Customer success", "retail-sales": "Retail sales"}
 
+# The Europe list holds both kinds of seat: what each is under its title, and all of them together.
+LEVELS = {"internship": ("Internship", "sales internships"), "graduate": ("Graduate or trainee job", "graduate sales jobs and trainee programs")}
+
 # The year of college someone can be in today and still qualify, as the posting says it.
 YEARS = {"freshman": "Freshmen", "sophomore": "Sophomores", "junior": "Juniors", "senior": "Seniors", "graduate": "Graduate students"}
 
@@ -65,7 +69,8 @@ LISTS = {
             ("Practice a sales call with a buyer who answers back, free", "/cold-call-practice"),
             ("Practice a sales interview, free", "/sales-interview-practice"),
         ],
-        "other": ("graduates", "Graduating in 2027? Sales training programs and new graduate jobs have their own list"),
+        "other": [("graduates", "Graduating in 2027? Sales training programs and new graduate jobs have their own list"),
+                  ("europe", "Looking in Europe? Its internships and graduate sales jobs have their own list")],
     },
     "graduates": {
         "repo": "2027-New-Grad-Sales-Jobs",
@@ -86,7 +91,32 @@ LISTS = {
             ("Companies that hire with no sales experience", "/companies-that-hire-with-no-sales-experience"),
             ("Practice a sales interview, free", "/sales-interview-practice"),
         ],
-        "other": ("internships", "Still studying? Sales internships have their own list"),
+        "other": [("internships", "Still studying? Sales internships have their own list"),
+                  ("europe", "Looking in Europe? Its graduate sales jobs and internships have their own list")],
+    },
+    "europe": {
+        "repo": "Europe-Sales-Internships-Graduate-Jobs-2027",
+        "tag": "utm_source=github&utm_medium=europe-sales-internship-list",
+        "title": "Sales Internships and Graduate Sales Jobs in Europe, 2027",
+        "what": "sales internships and graduate sales jobs",
+        "group": "Sales internships and graduate jobs",
+        "of": "internships and graduate jobs in Europe",
+        "term": " (2027)",
+        "area": ("countries", "country", "countries"),
+        "page": "/sales-jobs-in-europe",
+        "intro": "Open sales and business development internships, graduate programmes and trainee jobs at companies hiring in the UK, "
+                 "Germany, France, Spain, Italy, the Netherlands and the rest of Europe, for students and recent graduates in any subject.",
+        "before": "Read the job page for the language the work is done in and for what you need to work in that country: a posting written in "
+                  "English can still ask for German or French, and some internships are only for students whose university signs an agreement.",
+        "guides": [
+            ("Every sales job in Europe", "/sales-jobs-in-europe"),
+            ("Sales jobs by country, with what they pay", "/countries"),
+            ("How to get into sales: the first seats and how people get them", "/learn/how-to-get-into-sales"),
+            ("Practice a sales interview, free", "/sales-interview-practice"),
+        ],
+        "permanent": ("Every open sales job in Europe", "/sales-jobs-in-europe"),
+        "other": [("internships", "Looking in the US? Its sales internships have their own list"),
+                  ("graduates", "And so have its training programs and new graduate jobs")],
     },
 }
 
@@ -115,9 +145,14 @@ def day(iso, year=False):
 def where(job):
     places = job.get("places") or []
     if not places:
-        return ", ".join(job.get("states") or [])
+        return ", ".join(job.get("states") or job.get("countries") or [])
     more = len(places) - 1
     return text(places[0]) + (f" and {more} more place{'s' if more > 1 else ''}" if more else "")
+
+
+def inside(area):
+    """A state's or a country's name after "in", as people write it when they look."""
+    return {"United Kingdom": "the UK", "Netherlands": "the Netherlands", "District of Columbia": "the District of Columbia"}.get(area, area)
 
 
 def names(items, n):
@@ -138,6 +173,8 @@ def main():
     if kind not in LISTS:
         sys.exit(f"LIST must be one of {', '.join(LISTS)}")
     me = LISTS[kind]
+    # What the list is cut by first: a US job's states, a European one's countries (the folder, one of them, several).
+    area_dir, area_word, area_words = me.get("area", ("states", "state", "states"))
 
     def link(url):
         base, _, section = (url if url.startswith("http") else SITE + url).partition("#")
@@ -150,7 +187,7 @@ def main():
     else:
         with open(SOURCE) as f:
             doc = json.load(f)
-    jobs = sorted(doc[kind], key=lambda j: (j["posted"], j["employer"], j["title"]), reverse=True)
+    jobs = sorted(doc.get(kind) or [], key=lambda j: (j["posted"], j["employer"], j["title"]), reverse=True)
     data_file = os.path.join(ROOT, "data", "jobs.json")
     before = 0
     if os.path.exists(data_file):
@@ -161,12 +198,13 @@ def main():
 
     read = doc["read"]
     updated = day(read, year=True)
-    by_state, by_city, by_field, by_kind, by_employer, by_start, by_year = {}, {}, {}, {}, {}, {}, {}
+    by_area, by_city, by_field, by_kind, by_level, by_employer, by_start, by_year = {}, {}, {}, {}, {}, {}, {}, {}
     for j in jobs:
         by_employer.setdefault(j["employer_slug"], []).append(j)
-        for code in j["states"]:
-            if code in STATES:
-                by_state.setdefault(code, []).append(j)
+        for area in j.get("countries") or [STATES[code] for code in j["states"] if code in STATES]:
+            by_area.setdefault(area, []).append(j)
+        if j.get("level") in LEVELS:
+            by_level.setdefault(j["level"], []).append(j)
         for city in j.get("cities") or []:
             by_city.setdefault(city, []).append(j)
         for field in j.get("fields") or []:
@@ -178,14 +216,15 @@ def main():
                 by_year.setdefault(y, []).append(j)
         if j.get("start"):
             by_start.setdefault((j["start"]["order"], j["start"]["label"]), []).append(j)
-    # The site's own page of a state, a city or a year of college, where it has one.
+    # The site's own page of a state, a country, a city or a year of college, where it has one.
     on_site = (doc.get("pages") or {}).get(kind) or []
-    state_page = {p["state"]: p["url"] for p in on_site if p.get("state")}
+    area_page = {STATES.get(p.get("state"), p["name"]): p["url"] for p in on_site if p.get("state") or p.get("country")}
     year_page = {YEARS[p["year"]]: p["url"] for p in on_site if p.get("year") in YEARS}
     city_page = {p["name"]: p["url"] for p in on_site if p.get("city")}
     told = any(j.get("facts") for j in jobs)
     big = [(k, v) for k, v in sorted(by_employer.items(), key=lambda x: (-len(x[1]), x[1][0]["employer"])) if len(v) >= GROUP_MIN]
-    ranked = sorted(by_state.items(), key=lambda x: (-len(x[1]), STATES[x[0]]))
+    ranked = sorted(by_area.items(), key=lambda x: (-len(x[1]), x[0]))
+    levels = [(k, by_level[k]) for k in LEVELS if len(by_level.get(k, [])) >= GROUP_MIN]
     cities = [(c, v) for c, v in sorted(by_city.items(), key=lambda x: (-len(x[1]), x[0])) if len(v) >= GROUP_MIN]
     fields = [(f, v) for f, v in sorted(by_field.items(), key=lambda x: (-len(x[1]), x[0])) if len(v) >= GROUP_MIN]
     kinds = [(k, v) for k, v in sorted(by_kind.items(), key=lambda x: (-len(x[1]), x[0])) if len(v) >= GROUP_MIN]
@@ -193,8 +232,8 @@ def main():
     years = [(YEARS[y], by_year[y]) for y in YEARS if len(by_year.get(y, [])) >= GROUP_MIN]
 
     def says(job):
-        """What the posting states of who can apply and when, under its title."""
-        facts = " · ".join(text(f) for f in job.get("facts") or [])
+        """Which of the two kinds it is where the list holds both, and what the posting states of who can apply and when, under its title."""
+        facts = " · ".join(text(f) for f in [*LEVELS.get(job.get("level"), ())[:1], *(job.get("facts") or [])])
         return f"<br>{facts}" if facts else ""
 
     def rows(some):
@@ -217,13 +256,21 @@ def main():
         written[path] = "\n".join(head + lines + [""])
 
     back = f"[All {me['what']}](../README.md)"
-    for code, some in ranked:
-        state, who, n = STATES[code], employers_of(some), len(some)
-        page(f"states/{slug(state)}.md", f"{me['group']} in {state}{me['term']}",
-             f"{n} open {me['what']} in {state}, at {names(who, 3)}. Updated every day.",
+    for area, some in ranked:
+        who, n, named = employers_of(some), len(some), inside(area)
+        more = f"[Every sales job in {named}]({link(area_page.get(area) or me['page'])}) is on SalesJobs.Now." if me.get("area") else \
+            f"[{area} on SalesJobs.Now]({link(area_page.get(area) or me['page'] + '?state=' + slug(area))}) has the same jobs with filters."
+        page(f"{area_dir}/{slug(area)}.md", f"{me['group']} in {named}{me['term']}",
+             f"{n} open {me['what']} in {named}, at {names(who, 3)}. Updated every day.",
              [f"**{n} open at {len(who)} compan{'ies' if len(who) != 1 else 'y'}, newest first. Updated {updated}.**", "",
-              f"{OPEN} [{state} on SalesJobs.Now]({link(state_page.get(code) or me['page'] + '?state=' + slug(state))}) has the same jobs with filters.", "",
-              f"{back} · [Other states](../README.md#by-state)", ""] + rows(some), n)
+              f"{OPEN} {more}", "",
+              f"{back} · [Other {area_words}](../README.md#by-{area_word})", ""] + rows(some), n)
+    for key, some in levels:
+        who, n, plural = employers_of(some), len(some), LEVELS[key][1]
+        page(f"level/{slug(plural)}.md", f"{first_up(plural)} in Europe{me['term']}",
+             f"{n} open {plural} in Europe, at {names(who, 3)}. Updated every day.",
+             [f"**{n} open at {len(who)} compan{'ies' if len(who) != 1 else 'y'}, newest first. Updated {updated}.**", "",
+              OPEN, "", back, ""] + rows(some), n)
     for city, some in cities:
         who, n = employers_of(some), len(some)
         page(f"cities/{slug(city)}.md", f"{me['group']} in {city}{me['term']}",
@@ -270,10 +317,10 @@ def main():
               + (f" [{label} on SalesJobs.Now]({link(year_page[label])}) has the same jobs with filters." if label in year_page else ""), "",
               f"{back} · [Other years](../README.md#by-your-year-in-college)", ""] + rows(some), len(some))
 
-    states_only = len([c for c in by_state if c != "DC"])
-    places = f"{'all 50' if states_only == 50 else states_only} states{' and the District of Columbia' if 'DC' in by_state else ''}"
-    other_kind, other_words = me["other"]
-    other = LISTS[other_kind]
+    states_only = len([a for a in by_area if a != STATES["DC"]])
+    places = f"{'all 50' if states_only == 50 else states_only} states{' and the District of Columbia' if STATES['DC'] in by_area else ''}" if not me.get("area") else f"{len(by_area)} {area_words}"
+    compare = f"https://{OWNER}.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html"
+    wide, wide_url = me.get("permanent", ("Remote US sales development jobs", "/?work=sales-development&remote=1&sort=recent&country=US#live-roles"))
     with_pay = sum(1 for j in jobs if j.get("pay"))
     readme = [
         f"# {me['title']}", "", me["intro"], "",
@@ -282,9 +329,9 @@ def main():
         f"{OPEN} Pay is shown only where the posting states it ({with_pay:,} of them do).", "",
         *(["Under a title stands what its posting states: which students or graduates it takes, when it runs, the last day to apply and its visa rule.", ""] if told else []),
         me["before"], "",
-        f"- {other_words}: [{other['title']}](https://github.com/{OWNER}/{other['repo']})",
-        f"- Looking for a permanent role? [Remote US sales development jobs]({link('/?work=sales-development&remote=1&sort=recent&country=US#live-roles')})"
-        f" or [compare roles and countries](https://{OWNER}.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?role=sdr&country=US).",
+        *(f"- {words}: [{LISTS[k]['title']}](https://github.com/{OWNER}/{LISTS[k]['repo']})" for k, words in me["other"]),
+        f"- Looking for a permanent role? [{wide}]({link(wide_url)})"
+        f" or [compare roles and countries]({compare}{'' if me.get('area') else '?role=sdr&country=US'}).",
         f"- New sales jobs by email, free: [salesjobs.now]({link('/')})",
         "- The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0)", "",
     ]
@@ -294,12 +341,14 @@ def main():
     if years:
         readme += ["## By your year in college", "", ", ".join(f"[{label}](years/{slug(label)}.md) ({len(some)})" for label, some in years), "",
                    "Your year today. Only the jobs whose posting names one are counted here.", ""]
+    if levels:
+        readme += ["## Internships or graduate jobs", "", ", ".join(f"[{first_up(LEVELS[k][1])}](level/{slug(LEVELS[k][1])}.md) ({len(some)})" for k, some in levels), ""]
     if kinds:
         readme += ["## By kind of work", "", ", ".join(f"[{k}](work/{slug(k)}.md) ({len(some)})" for k, some in kinds), ""]
     if fields:
         readme += ["## By field", "", ", ".join(f"[{first_up(f)}](fields/{slug(f)}.md) ({len(some)})" for f, some in fields), "",
                    "The field is what the company sells.", ""]
-    readme += ["## By state", "", ", ".join(f"[{STATES[c]}](states/{slug(STATES[c])}.md) ({len(some)})" for c, some in ranked), "",
+    readme += [f"## By {area_word}", "", ", ".join(f"[{a}]({area_dir}/{slug(a)}.md) ({len(some)})" for a, some in ranked), "",
                *(["## By city", "", ", ".join(f"[{c}](cities/{slug(c)}.md) ({len(some)})" for c, some in cities), ""] if cities else []),
                "## By company", "", ", ".join(f"[{text(some[0]['employer'])}](employers/{key}.md) ({len(some)})" for key, some in big), "",
                "## Guides", ""] + [f"- [{label}]({link(path)})" for label, path in me["guides"]] + [""]
@@ -316,14 +365,14 @@ def main():
     table, shown = table[:fits], front[:fits - 2]
     readme += [f"## {'The newest jobs' if len(shown) < len(jobs) else 'All ' + str(len(jobs)) + ' jobs'}", ""]
     if len(shown) < len(jobs):
-        readme += [f"{len(shown)} jobs, at most {GROUP_MIN} of each company. The other {len(jobs) - len(shown)} are on the pages by state, city, field and company above.", ""]
+        readme += [f"{len(shown)} jobs, at most {GROUP_MIN} of each company. The other {len(jobs) - len(shown)} are on the pages by {area_word}, city, field and company above.", ""]
     readme += table + ["", "## Missing a company, or is a job closed?", "",
                              "Write to hello@salesjobs.now with the company or the job, and we look at it.", ""]
     written["README.md"] = "\n".join(readme)
 
     written["data/jobs.json"] = json.dumps({
         "source": "SalesJobs.Now (https://salesjobs.now)", "license": "CC BY 4.0", "updated": read,
-        "jobs": [{"company": j["employer"], "title": j["title"], "places": j["places"], "states": j["states"], "cities": j.get("cities") or [], "fields": j.get("fields") or [], "kind": j.get("kind"), "pay": j["pay"],
+        "jobs": [{"company": j["employer"], "title": j["title"], "places": j["places"], **({"countries": j["countries"], "level": j.get("level")} if j.get("countries") else {"states": j["states"]}), "cities": j.get("cities") or [], "fields": j.get("fields") or [], "kind": j.get("kind"), "pay": j["pay"],
                   "season": j["start"]["label"] if j.get("start") else None, "posted": j["posted"], "url": link(j["url"]),
                   **({"facts": j["facts"], "terms": j["terms"]} if j.get("facts") else {})} for j in jobs],
     }, indent=1, ensure_ascii=False) + "\n"
@@ -336,12 +385,12 @@ def main():
         with open(full, "w") as f:
             f.write(body)
     # A company or a season that no longer has enough jobs has no page: an old one would show closed jobs as open.
-    for folder in ("states", "cities", "fields", "work", "employers", "starts", "years"):
+    for folder in ("states", "countries", "level", "cities", "fields", "work", "employers", "starts", "years"):
         full = os.path.join(ROOT, folder)
         for name in os.listdir(full) if os.path.isdir(full) else []:
             if name.endswith(".md") and f"{folder}/{name}" not in written:
                 os.remove(os.path.join(full, name))
-    print(f"{len(jobs)} jobs, {len(by_employer)} companies, {len(ranked)} state pages, {len(cities)} city pages, {len(fields)} field pages, {len(kinds)} kinds of work, {len(years)} year pages, {len(big)} company pages, {len(starts)} season pages, "
+    print(f"{len(jobs)} jobs, {len(by_employer)} companies, {len(ranked)} {area_word} pages, {len(cities)} city pages, {len(fields)} field pages, {len(kinds)} kinds of work, {len(years)} year pages, {len(big)} company pages, {len(starts)} season pages, "
           f"README {len(written['README.md']) // 1024} KB")
 
 
