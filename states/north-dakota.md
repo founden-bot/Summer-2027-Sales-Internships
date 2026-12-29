@@ -1,13 +1,13 @@
 ---
-title: "Sales internships in North Dakota (2027)"
+title: "Sales internships in North Dakota: summer and spring 2027"
 description: "6 open sales internships in North Dakota, at CHS, Enterprise Mobility, United Rentals. Updated every day."
 ---
 
-# Sales internships in North Dakota (2027)
+# Sales internships in North Dakota: summer and spring 2027
 
 **6 open at 3 companies, newest first. Updated Dec 29, 2026.**
 
-Read from the companies' own careers pages. [North Dakota on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=north-dakota&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [North Dakota on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=north-dakota&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
 [All sales internships](../README.md) · [Other states](../README.md#by-state)
 

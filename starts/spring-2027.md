@@ -7,7 +7,7 @@ description: "26 open sales internships whose title names Spring 2027, at Enterp
 
 **26 open at 2 companies, newest first. Updated Dec 29, 2026.**
 
-Only jobs whose title names this season are here. Many postings leave it out of the title.
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. Only jobs whose title names this season are here. Many postings leave it out of the title.
 
 [All sales internships](../README.md) · [Other seasons](../README.md#by-season)
 

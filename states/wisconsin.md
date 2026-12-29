@@ -1,13 +1,13 @@
 ---
-title: "Sales internships in Wisconsin (2027)"
+title: "Sales internships in Wisconsin: summer and spring 2027"
 description: "26 open sales internships in Wisconsin, at Steinhafels, Uline, Aerotek and others. Updated every day."
 ---
 
-# Sales internships in Wisconsin (2027)
+# Sales internships in Wisconsin: summer and spring 2027
 
 **26 open at 14 companies, newest first. Updated Dec 29, 2026.**
 
-Read from the companies' own careers pages. [Wisconsin on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=wisconsin&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Wisconsin on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=wisconsin&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
 [All sales internships](../README.md) · [Other states](../README.md#by-state)
 

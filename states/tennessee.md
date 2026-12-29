@@ -1,13 +1,13 @@
 ---
-title: "Sales internships in Tennessee (2027)"
+title: "Sales internships in Tennessee: summer and spring 2027"
 description: "11 open sales internships in Tennessee, at Aerotek, Trane Technologies, ALKU and others. Updated every day."
 ---
 
-# Sales internships in Tennessee (2027)
+# Sales internships in Tennessee: summer and spring 2027
 
 **11 open at 8 companies, newest first. Updated Dec 29, 2026.**
 
-Read from the companies' own careers pages. [Tennessee on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=tennessee&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Tennessee on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=tennessee&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
 [All sales internships](../README.md) · [Other states](../README.md#by-state)
 

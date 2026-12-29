@@ -1,13 +1,13 @@
 ---
-title: "Sales internships in Iowa (2027)"
+title: "Sales internships in Iowa: summer and spring 2027"
 description: "22 open sales internships in Iowa, at Enterprise Mobility, Aerotek, United Rentals and others. Updated every day."
 ---
 
-# Sales internships in Iowa (2027)
+# Sales internships in Iowa: summer and spring 2027
 
 **22 open at 8 companies, newest first. Updated Dec 29, 2026.**
 
-Read from the companies' own careers pages. [Iowa on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=iowa&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Iowa on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=iowa&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
 [All sales internships](../README.md) · [Other states](../README.md#by-state)
 

@@ -1,13 +1,13 @@
 ---
-title: "Sales internships in Missouri (2027)"
+title: "Sales internships in Missouri: summer and spring 2027"
 description: "19 open sales internships in Missouri, at Grimco, United Rentals, Applied Industrial Technologies and others. Updated every day."
 ---
 
-# Sales internships in Missouri (2027)
+# Sales internships in Missouri: summer and spring 2027
 
 **19 open at 8 companies, newest first. Updated Dec 29, 2026.**
 
-Read from the companies' own careers pages. [Missouri on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=missouri&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Missouri on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=missouri&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
 [All sales internships](../README.md) · [Other states](../README.md#by-state)
 

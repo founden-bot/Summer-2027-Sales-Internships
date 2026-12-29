@@ -1,13 +1,13 @@
 ---
-title: "Sales internships in North Carolina (2027)"
+title: "Sales internships in North Carolina: summer and spring 2027"
 description: "21 open sales internships in North Carolina, at Pepsi Bottling Ventures, Aerotek, Trane Technologies and others. Updated every day."
 ---
 
-# Sales internships in North Carolina (2027)
+# Sales internships in North Carolina: summer and spring 2027
 
 **21 open at 17 companies, newest first. Updated Dec 29, 2026.**
 
-Read from the companies' own careers pages. [North Carolina on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=north-carolina&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [North Carolina on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=north-carolina&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
 [All sales internships](../README.md) · [Other states](../README.md#by-state)
 

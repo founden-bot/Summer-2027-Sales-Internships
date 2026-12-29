@@ -1,13 +1,13 @@
 ---
-title: "Sales internships in Minnesota (2027)"
+title: "Sales internships in Minnesota: summer and spring 2027"
 description: "22 open sales internships in Minnesota, at Aerotek, CHS, 3M and others. Updated every day."
 ---
 
-# Sales internships in Minnesota (2027)
+# Sales internships in Minnesota: summer and spring 2027
 
 **22 open at 10 companies, newest first. Updated Dec 29, 2026.**
 
-Read from the companies' own careers pages. [Minnesota on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=minnesota&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Minnesota on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=minnesota&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
 [All sales internships](../README.md) · [Other states](../README.md#by-state)
 

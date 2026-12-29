@@ -1,13 +1,13 @@
 ---
-title: "Sales internships in Massachusetts (2027)"
+title: "Sales internships in Massachusetts: summer and spring 2027"
 description: "15 open sales internships in Massachusetts, at ALKU, PTC, Aerotek and others. Updated every day."
 ---
 
-# Sales internships in Massachusetts (2027)
+# Sales internships in Massachusetts: summer and spring 2027
 
 **15 open at 13 companies, newest first. Updated Dec 29, 2026.**
 
-Read from the companies' own careers pages. [Massachusetts on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=massachusetts&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Massachusetts on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=massachusetts&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
 [All sales internships](../README.md) · [Other states](../README.md#by-state)
 

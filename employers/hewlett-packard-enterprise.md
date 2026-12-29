@@ -7,7 +7,7 @@ description: "6 open sales internships at Hewlett Packard Enterprise. Updated ev
 
 **6 open, newest first. Updated Dec 29, 2026.**
 
-Read from its own careers page. [Hewlett Packard Enterprise on SalesJobs.Now](https://salesjobs.now/platforms/hewlett-packard-enterprise?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Hewlett Packard Enterprise on SalesJobs.Now](https://salesjobs.now/platforms/hewlett-packard-enterprise?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 
 [All sales internships](../README.md) · [Other companies](../README.md#by-company)
 
