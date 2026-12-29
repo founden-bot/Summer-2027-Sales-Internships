@@ -1,8 +1,36 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "jobs": [
+  {
+   "company": "Hydrite",
+   "title": "Technical Sales Intern",
+   "places": [
+    "Cleveland, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-28",
+   "url": "https://salesjobs.now/jobs/technical-sales-intern-94fd4ecdb794?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "CrowdStrike",
+   "title": "Sales Tech Internship- Summer 2027",
+   "places": [
+    "Arlington, VA"
+   ],
+   "states": [
+    "VA"
+   ],
+   "pay": "$28–$32/hr",
+   "season": "Summer 2027",
+   "posted": "2026-12-28",
+   "url": "https://salesjobs.now/jobs/sales-tech-internship-summer-2027-6274ed712097?utm_source=github&utm_medium=sales-internship-list"
+  },
   {
    "company": "CLEAR",
    "title": "Revenue Operations Intern",
@@ -450,20 +478,6 @@
    "url": "https://salesjobs.now/jobs/sales-enablement-intern-04f6083a1aa5?utm_source=github&utm_medium=sales-internship-list"
   },
   {
-   "company": "Learfield",
-   "title": "Corporate Partnership Management Intern",
-   "places": [
-    "Dallas, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-18",
-   "url": "https://salesjobs.now/jobs/corporate-partnership-management-intern-3924e8628a77?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
    "company": "Johnson Controls",
    "title": "BEST Sales Intern - Security Systems",
    "places": [
@@ -518,20 +532,6 @@
    "season": null,
    "posted": "2026-12-17",
    "url": "https://salesjobs.now/jobs/sap-ixp-intern-sales-development-executive-511f9f7f61bf?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "SAP",
-   "title": "SAP Customer Success iXp Intern – SAP Innovation Experience Customer Engagement Support NYC",
-   "places": [
-    "Hudson Yards, NY"
-   ],
-   "states": [
-    "NY"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-17",
-   "url": "https://salesjobs.now/jobs/sap-customer-success-ixp-intern-sap-innovation-experience-customer-engagement-5168b595efde?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "InterSystems",
@@ -1763,20 +1763,6 @@
    "url": "https://salesjobs.now/jobs/sales-intern-paid-ee3a6978769b?utm_source=github&utm_medium=sales-internship-list"
   },
   {
-   "company": "SAP",
-   "title": "SAP Customer Success iXp Intern – SAP Innovation Experience Customer Engagement Support NYC",
-   "places": [
-    "New York, NY"
-   ],
-   "states": [
-    "NY"
-   ],
-   "pay": "$25–$44/hr",
-   "season": null,
-   "posted": "2026-12-07",
-   "url": "https://salesjobs.now/jobs/sap-customer-success-ixp-intern-sap-innovation-experience-customer-engagement-b7b6e00f5036?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
    "company": "Proofpoint",
    "title": "Services Sales Operations Intern",
    "places": [
@@ -2339,6 +2325,20 @@
    "url": "https://salesjobs.now/jobs/sales-intern-c19e10a62061?utm_source=github&utm_medium=sales-internship-list"
   },
   {
+   "company": "HSBC",
+   "title": "Markets - Sales and Trading - Internship",
+   "places": [
+    "New York, NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-01",
+   "url": "https://salesjobs.now/jobs/markets-sales-and-trading-internship-dbaea28d75f3?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
    "company": "Enterprise Mobility",
    "title": "Sales Management Trainee Intern - Spring 2027- Decatur, IL",
    "places": [
@@ -2507,20 +2507,6 @@
    "url": "https://salesjobs.now/jobs/sales-operations-analyst-intern-c93a8b0f96cf?utm_source=github&utm_medium=sales-internship-list"
   },
   {
-   "company": "HSBC",
-   "title": "Markets - Sales and Trading - Internship",
-   "places": [
-    "New York, NY"
-   ],
-   "states": [
-    "NY"
-   ],
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-30",
-   "url": "https://salesjobs.now/jobs/markets-sales-and-trading-internship-dbaea28d75f3?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
    "company": "Airgas",
    "title": "Sales Intern",
    "places": [
@@ -2561,6 +2547,20 @@
    "season": null,
    "posted": "2026-11-26",
    "url": "https://salesjobs.now/jobs/business-development-internship-37671a2e89c0?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "Heartland Business Systems (HBS)",
+   "title": "Sales Associate - Summer 2027 Internship Program",
+   "places": [
+    "Little Chute, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "pay": null,
+   "season": "Summer 2027",
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/sales-associate-summer-2027-internship-program-a504734352cc?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Watts Water Technologies",
@@ -8900,20 +8900,6 @@
    "url": "https://salesjobs.now/jobs/sales-instructional-design-internship-67d289067d03?utm_source=github&utm_medium=sales-internship-list"
   },
   {
-   "company": "Qualcomm",
-   "title": "Sales & Business Development Internship - Summer 2027",
-   "places": [
-    "San Diego, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "pay": "$17–$98/hr",
-   "season": "Summer 2027",
-   "posted": "2026-09-30",
-   "url": "https://salesjobs.now/jobs/sales-business-development-internship-summer-2027-f0a34a1a1cd4?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
    "company": "Keysight",
    "title": "Sales Development Engineer Intern",
    "places": [
@@ -10372,20 +10358,6 @@
    "season": "Summer 2027",
    "posted": "2026-08-25",
    "url": "https://salesjobs.now/jobs/hvac-sales-project-engineer-internship-summer-2027-dallas-80c71ad6b5a7?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Heartland Business Systems (HBS)",
-   "title": "Sales Associate - Summer 2027 Internship Program",
-   "places": [
-    "Little Chute, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "pay": null,
-   "season": "Summer 2027",
-   "posted": "2026-08-25",
-   "url": "https://salesjobs.now/jobs/sales-associate-summer-2027-internship-program-a504734352cc?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Johns Manville",

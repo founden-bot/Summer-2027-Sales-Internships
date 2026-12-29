@@ -5,7 +5,7 @@ description: "207 open sales internships whose title names Summer 2027, at Enter
 
 # Sales internships, Summer 2027
 
-**207 open at 78 companies, newest first. Updated Dec 28, 2026.**
+**207 open at 77 companies, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names this season are here. Many postings leave it out of the title.
 
@@ -13,6 +13,7 @@ Only jobs whose title names this season are here. Many postings leave it out of 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| CrowdStrike | [Sales Tech Internship- Summer 2027](https://salesjobs.now/jobs/sales-tech-internship-summer-2027-6274ed712097?utm_source=github&utm_medium=sales-internship-list) | Arlington, VA | $28–$32/hr | Dec 28 |
 | Guardian Life | [2027 Guardian Summer Intern, Sales Trainee - Atlanta, GA](https://salesjobs.now/jobs/2027-guardian-summer-intern-sales-trainee-atlanta-ga-15b5dab6cec2?utm_source=github&utm_medium=sales-internship-list) | Atlanta, GA | $20–$35/hr | Dec 25 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-f2d75b9338a5?utm_source=github&utm_medium=sales-internship-list) | Chicago, IL | $22/hr | Dec 23 |
 | Tarte Cosmetics | [Summer 2027 Key Accounts Internship](https://salesjobs.now/jobs/summer-2027-key-accounts-internship-06794d1b3c18?utm_source=github&utm_medium=sales-internship-list) | New York | $21/hr | Dec 23 |
@@ -64,6 +65,7 @@ Only jobs whose title names this season are here. Many postings leave it out of 
 | The Hershey Company | [Intern Sales Strategy & Planning (Summer 2027)](https://salesjobs.now/jobs/intern-sales-strategy-planning-summer-2027-b2e33aed6c11?utm_source=github&utm_medium=sales-internship-list) | Hershey, PA |  | Nov 30 |
 | Snowflake | [Sales Development Representative Intern (Summer 2027, Atlanta)](https://salesjobs.now/jobs/sales-development-representative-intern-summer-2027-atlanta-41f3a1dd49d2?utm_source=github&utm_medium=sales-internship-list) | Atlanta, GA | $21–$23/hr | Nov 30 |
 | Kunkel & Associates | [Summer 2027 Internship- Transportation Sales (Kansas City)](https://salesjobs.now/jobs/summer-2027-internship-transportation-sales-kansas-city-c565ae79ae85?utm_source=github&utm_medium=sales-internship-list) | Overland Park, KS |  | Nov 26 |
+| Heartland Business Systems (HBS) | [Sales Associate - Summer 2027 Internship Program](https://salesjobs.now/jobs/sales-associate-summer-2027-internship-program-a504734352cc?utm_source=github&utm_medium=sales-internship-list) | Little Chute, WI |  | Nov 26 |
 | Watts Water Technologies | [Sales Intern, Summer 2027](https://salesjobs.now/jobs/sales-intern-summer-2027-b45105c8047e?utm_source=github&utm_medium=sales-internship-list) | Blauvelt, NY |  | Nov 25 |
 | OpenSesame | [Sales Operations Internship - Summer 2027](https://salesjobs.now/jobs/sales-operations-internship-summer-2027-6045b3609b27?utm_source=github&utm_medium=sales-internship-list) |  | $20/hr | Nov 25 |
 | OpenSesame | [Sales Internship - Summer 2027](https://salesjobs.now/jobs/sales-internship-summer-2027-277cf7a07a99?utm_source=github&utm_medium=sales-internship-list) |  | $20/hr | Nov 25 |
@@ -182,7 +184,6 @@ Only jobs whose title names this season are here. Many postings leave it out of 
 | Sherwin-Williams | [2027 Management and Sales Summer Internship (Milwaukee)](https://salesjobs.now/jobs/2027-management-and-sales-summer-internship-milwaukee-47cfff45ec72?utm_source=github&utm_medium=sales-internship-list) | Milwaukee, WI and 24 more places |  | Oct 1 |
 | Procter & Gamble | [Procter & Gamble - Sales Internship - Summer 2027](https://salesjobs.now/jobs/procter-gamble-sales-internship-summer-2027-e52ab7cd167f?utm_source=github&utm_medium=sales-internship-list) | Cincinnati General, OH | $29.00–$50.00/hr | Oct 1 |
 | Clean Harbors | [Sales Intern IS / Summer 2027](https://salesjobs.now/jobs/sales-intern-is-summer-2027-f6635b5bd90e?utm_source=github&utm_medium=sales-internship-list) | Norwell, MA | $20/hr | Oct 1 |
-| Qualcomm | [Sales & Business Development Internship - Summer 2027](https://salesjobs.now/jobs/sales-business-development-internship-summer-2027-f0a34a1a1cd4?utm_source=github&utm_medium=sales-internship-list) | San Diego, CA | $17–$98/hr | Sep 30 |
 | GlobalFoundries | [Sales Account Manager Intern, Electrical Engineering & Business (Summer 2027)](https://salesjobs.now/jobs/sales-account-manager-intern-electrical-engineering-business-summer-2027-904f876a802e?utm_source=github&utm_medium=sales-internship-list) | Austin, TX | $20–$40/hr | Sep 29 |
 | UL Solutions | [2027 Summer Intern: Sales Intern](https://salesjobs.now/jobs/2027-summer-intern-sales-intern-ba69963f85f8?utm_source=github&utm_medium=sales-internship-list) | Northbrook, IL and 1 more place | $25/hr | Sep 28 |
 | Fox Corporation | [Summer 2027 FOX Corporation Internship Program - Ad Sales - Detroit](https://salesjobs.now/jobs/summer-2027-fox-corporation-internship-program-ad-sales-detroit-c10f69ec0542?utm_source=github&utm_medium=sales-internship-list) | Detroit, MI | $20.00/hr | Sep 28 |
@@ -211,7 +212,6 @@ Only jobs whose title names this season are here. Many postings leave it out of 
 | Mapei | [Concrete Admix Technical Sales Specialist, Intern (Summer 2027) MN](https://salesjobs.now/jobs/concrete-admix-technical-sales-specialist-intern-summer-2027-mn-078eaede572d?utm_source=github&utm_medium=sales-internship-list) | Eagan, MN | up to $23/hr | Sep 1 |
 | Vertiv | [Technical Sales Engineering Intern - IT Channel (Summer 2027)](https://salesjobs.now/jobs/technical-sales-engineering-intern-it-channel-summer-2027-1a788ab35e5d?utm_source=github&utm_medium=sales-internship-list) | Westerville, OH |  | Aug 31 |
 | Texas AirSystems | [HVAC Sales/Project Engineer Internship - Summer 2027 - Dallas](https://salesjobs.now/jobs/hvac-sales-project-engineer-internship-summer-2027-dallas-80c71ad6b5a7?utm_source=github&utm_medium=sales-internship-list) | Irving, TX |  | Aug 25 |
-| Heartland Business Systems (HBS) | [Sales Associate - Summer 2027 Internship Program](https://salesjobs.now/jobs/sales-associate-summer-2027-internship-program-a504734352cc?utm_source=github&utm_medium=sales-internship-list) | Little Chute, WI |  | Aug 25 |
 | Keurig Dr Pepper | [Summer 2027 Intern - Field Sales Management (Irving, TX)](https://salesjobs.now/jobs/summer-2027-intern-field-sales-management-irving-tx-8c796dabac02?utm_source=github&utm_medium=sales-internship-list) | Irving, TX | $28.00/hr | Aug 20 |
 | Keurig Dr Pepper | [Summer 2027 Intern - Field Sales Management (Indianapolis, IN)](https://salesjobs.now/jobs/summer-2027-intern-field-sales-management-indianapolis-in-04229341f2ae?utm_source=github&utm_medium=sales-internship-list) | Indianapolis, IN | $28.00/hr | Aug 20 |
 | Keurig Dr Pepper | [Summer 2027 Intern - Field Sales Management (Houston, TX)](https://salesjobs.now/jobs/summer-2027-intern-field-sales-management-houston-tx-11b4ea906a00?utm_source=github&utm_medium=sales-internship-list) | Houston, TX | $28.00/hr | Aug 20 |

@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in California (2027)"
-description: "57 open sales internships in California, at Aerotek, Keysight, Schindler and others. Updated every day."
+description: "56 open sales internships in California, at Aerotek, Keysight, Schindler and others. Updated every day."
 ---
 
 # Sales internships in California (2027)
 
-**57 open at 36 companies, newest first. Updated Dec 28, 2026.**
+**56 open at 35 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [California on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=california&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -61,7 +61,6 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 | Keysight | [Solutions Engineering Intern](https://salesjobs.now/jobs/solutions-engineering-intern-39459bc90e48?utm_source=github&utm_medium=sales-internship-list) | San Diego, CA and 2 more places |  | Oct 20 |
 | Novita AI | [Technical GTM Intern](https://salesjobs.now/jobs/technical-gtm-intern-0359bc62554e?utm_source=github&utm_medium=sales-internship-list) | San Mateo, CA |  | Oct 12 |
 | Keysight | [Quantum Application Engineering & Business Development Intern](https://salesjobs.now/jobs/quantum-application-engineering-business-development-intern-bf80443a81f4?utm_source=github&utm_medium=sales-internship-list) | Santa Rosa, CA | $34.39/hr | Oct 9 |
-| Qualcomm | [Sales & Business Development Internship - Summer 2027](https://salesjobs.now/jobs/sales-business-development-internship-summer-2027-f0a34a1a1cd4?utm_source=github&utm_medium=sales-internship-list) | San Diego, CA | $17–$98/hr | Sep 30 |
 | Keysight | [Sales Development Engineer Intern](https://salesjobs.now/jobs/sales-development-engineer-intern-263ec9a48488?utm_source=github&utm_medium=sales-internship-list) | Santa Rosa, CA | $27.93–$30.08/hr | Sep 29 |
 | Kickmaker | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-5b2f33b295ca?utm_source=github&utm_medium=sales-internship-list) | San Francisco, CA | $20–$25/hr | Sep 28 |
 | Astranis | [Network Planning Sales Engineer Intern (Winter 2027)](https://salesjobs.now/jobs/network-planning-sales-engineer-intern-winter-2027-4b589ce9d837?utm_source=github&utm_medium=sales-internship-list) | San Francisco, CA | $29.00/hr | Sep 18 |

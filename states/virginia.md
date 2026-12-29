@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Virginia (2027)"
-description: "22 open sales internships in Virginia, at Trane Technologies, Aerotek, ALKU and others. Updated every day."
+description: "23 open sales internships in Virginia, at Trane Technologies, Aerotek, ALKU and others. Updated every day."
 ---
 
 # Sales internships in Virginia (2027)
 
-**22 open at 15 companies, newest first. Updated Dec 28, 2026.**
+**23 open at 15 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Virginia on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=virginia&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Virginia on SalesJobs.Now](https://
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| CrowdStrike | [Sales Tech Internship- Summer 2027](https://salesjobs.now/jobs/sales-tech-internship-summer-2027-6274ed712097?utm_source=github&utm_medium=sales-internship-list) | Arlington, VA | $28–$32/hr | Dec 28 |
 | CrowdStrike | [Customer Success Launch Intern - TAM (Summer 2027)](https://salesjobs.now/jobs/customer-success-launch-intern-tam-summer-2027-2f5fbcd0729d?utm_source=github&utm_medium=sales-internship-list) | Arlington, VA | $22–$30/hr | Dec 8 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-9eff780b9c87?utm_source=github&utm_medium=sales-internship-list) | Herndon, VA | $20.45–$30.70/hr | Dec 4 |
 | Ecolab | [Mining Engineering Technical Sales Intern](https://salesjobs.now/jobs/mining-engineering-technical-sales-intern-6921f58003f6?utm_source=github&utm_medium=sales-internship-list) | Blacksburg, VA | $23.00–$25.00/hr | Dec 3 |

@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Texas (2027)"
-description: "81 open sales internships in Texas, at Sherwin-Williams, Texas AirSystems, Aerotek and others. Updated every day."
+description: "80 open sales internships in Texas, at Sherwin-Williams, Texas AirSystems, Aerotek and others. Updated every day."
 ---
 
 # Sales internships in Texas (2027)
 
-**81 open at 46 companies, newest first. Updated Dec 28, 2026.**
+**80 open at 46 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=texas&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -17,7 +17,6 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 | Samsung Electronics | [Sales Data Analyst Intern](https://salesjobs.now/jobs/sales-data-analyst-intern-f257a4ccf923?utm_source=github&utm_medium=sales-internship-list) | Plano, TX |  | Dec 21 |
 | Rubrik | [Sales Development Representative Internship, Summer 2027](https://salesjobs.now/jobs/sales-development-representative-internship-summer-2027-23ef74b22d21?utm_source=github&utm_medium=sales-internship-list) | Austin, TX | $30–$32/hr | Dec 18 |
 | Learfield | [Sales Enablement Intern](https://salesjobs.now/jobs/sales-enablement-intern-04f6083a1aa5?utm_source=github&utm_medium=sales-internship-list) | Dallas, TX |  | Dec 18 |
-| Learfield | [Corporate Partnership Management Intern](https://salesjobs.now/jobs/corporate-partnership-management-intern-3924e8628a77?utm_source=github&utm_medium=sales-internship-list) | Dallas, TX |  | Dec 18 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-043d93720951?utm_source=github&utm_medium=sales-internship-list) | Austin, TX |  | Dec 16 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-b1bc9e598734?utm_source=github&utm_medium=sales-internship-list) | Houston, TX | $17.75–$22.90/hr | Dec 16 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-eda3d7a16d85?utm_source=github&utm_medium=sales-internship-list) | Dallas, TX | $17.55–$22.60/hr | Dec 16 |

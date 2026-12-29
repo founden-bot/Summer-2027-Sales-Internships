@@ -5,7 +5,7 @@ description: "37 open sales internships in Michigan, at The Kendall Group, Enter
 
 # Sales internships in Michigan (2027)
 
-**37 open at 30 companies, newest first. Updated Dec 28, 2026.**
+**37 open at 30 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Michigan on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=michigan&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

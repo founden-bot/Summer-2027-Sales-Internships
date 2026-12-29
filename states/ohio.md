@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Ohio (2027)"
-description: "30 open sales internships in Ohio, at Aerotek, United Rentals, Vertiv and others. Updated every day."
+description: "31 open sales internships in Ohio, at Aerotek, United Rentals, Vertiv and others. Updated every day."
 ---
 
 # Sales internships in Ohio (2027)
 
-**30 open at 17 companies, newest first. Updated Dec 28, 2026.**
+**31 open at 18 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Ohio on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=ohio&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Ohio on SalesJobs.Now](https://sale
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Hydrite | [Technical Sales Intern](https://salesjobs.now/jobs/technical-sales-intern-94fd4ecdb794?utm_source=github&utm_medium=sales-internship-list) | Cleveland, OH |  | Dec 28 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-21e7266e5326?utm_source=github&utm_medium=sales-internship-list) | Hamilton, OH |  | Dec 22 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-9d3b3879f695?utm_source=github&utm_medium=sales-internship-list) | Dayton, OH |  | Dec 22 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-8edbe1bb300e?utm_source=github&utm_medium=sales-internship-list) | Cleveland, OH | $19.15–$27.55/hr | Dec 18 |

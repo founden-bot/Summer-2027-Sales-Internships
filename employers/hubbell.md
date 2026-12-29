@@ -5,7 +5,7 @@ description: "7 open sales internships at Hubbell. Updated every day."
 
 # Hubbell: sales internships (2027)
 
-**7 open, newest first. Updated Dec 28, 2026.**
+**7 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own careers page. [Hubbell on SalesJobs.Now](https://salesjobs.now/platforms/hubbell?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 
