@@ -5,7 +5,7 @@ page per state, per season and per employer, and the same rows as data. Standard
     LIST=internships python3 update.py     sales internships for students
     LIST=graduates python3 update.py       sales training programs, trainee jobs and new graduate seats
 
-Which jobs are on the list, the season a title names, the pay a posting states and every address come from that file
+Which jobs are on the list, the season a title names, the pay a posting states, who can apply and every address come from that file
 (https://salesjobs.now/feeds/student-sales-jobs.json). This script only lays them out, and it writes nothing when the file
 looks broken, so the last good list stays.
 """
@@ -36,6 +36,9 @@ STATES = {
     "WA": "Washington", "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming",
 }
 
+# The year of college someone can be in today and still qualify, as the posting says it.
+YEARS = {"freshman": "Freshmen", "sophomore": "Sophomores", "junior": "Juniors", "senior": "Seniors", "graduate": "Graduate students"}
+
 LISTS = {
     "internships": {
         "repo": "Summer-2027-Sales-Internships",
@@ -46,8 +49,8 @@ LISTS = {
         "page": "/intern-sales-jobs",
         "intro": "Open sales and business development internships at US companies, for students in any major. You work beside a "
                  "salesperson for a summer or a semester: finding companies that might buy, writing to them, joining calls and visits.",
-        "before": "Read the job page before you apply: which year of college it is for, whether you need a driver's license, and "
-                  "whether housing or travel is paid. Many companies close a posting once enough people have applied.",
+        "before": "Read the job page for what the title leaves out, such as whether you need a driver's license. Many companies close a "
+                  "posting once enough people have applied.",
         "guides": [
             ("Sales internships by season, state and company", "/intern-sales-jobs"),
             ("How to get into sales: the first seats and how people get them", "/learn/how-to-get-into-sales"),
@@ -137,22 +140,40 @@ def main():
 
     read = doc["read"]
     updated = day(read, year=True)
-    by_state, by_employer, by_start = {}, {}, {}
+    by_state, by_city, by_employer, by_start, by_year = {}, {}, {}, {}, {}
     for j in jobs:
         by_employer.setdefault(j["employer_slug"], []).append(j)
         for code in j["states"]:
             if code in STATES:
                 by_state.setdefault(code, []).append(j)
+        for city in j.get("cities") or []:
+            by_city.setdefault(city, []).append(j)
+        for y in (j.get("terms") or {}).get("years") or []:
+            if kind == "internships" and y in YEARS:
+                by_year.setdefault(y, []).append(j)
         if j.get("start"):
             by_start.setdefault((j["start"]["order"], j["start"]["label"]), []).append(j)
+    # The site's own page of a state, a city or a year of college, where it has one.
+    on_site = (doc.get("pages") or {}).get(kind) or []
+    state_page = {p["state"]: p["url"] for p in on_site if p.get("state")}
+    year_page = {YEARS[p["year"]]: p["url"] for p in on_site if p.get("year") in YEARS}
+    city_page = {p["name"]: p["url"] for p in on_site if p.get("city")}
+    told = any(j.get("facts") for j in jobs)
     big = [(k, v) for k, v in sorted(by_employer.items(), key=lambda x: (-len(x[1]), x[1][0]["employer"])) if len(v) >= GROUP_MIN]
     ranked = sorted(by_state.items(), key=lambda x: (-len(x[1]), STATES[x[0]]))
+    cities = [(c, v) for c, v in sorted(by_city.items(), key=lambda x: (-len(x[1]), x[0])) if len(v) >= GROUP_MIN]
     starts = [(label, v) for (_, label), v in sorted(by_start.items()) if len(v) >= GROUP_MIN]
+    years = [(YEARS[y], by_year[y]) for y in YEARS if len(by_year.get(y, [])) >= GROUP_MIN]
+
+    def says(job):
+        """What the posting states of who can apply and when, under its title."""
+        facts = " · ".join(text(f) for f in job.get("facts") or [])
+        return f"<br>{facts}" if facts else ""
 
     def rows(some):
         out = ["| Company | Job | Where | Pay in the posting | Posted |", "|---|---|---|---|---|"]
         for j in some:
-            out.append(f"| {text(j['employer'])} | [{text(j['title'])}]({link(j['url'])}) | {where(j)} | {text(j['pay'])} | {day(j['posted'])} |")
+            out.append(f"| {text(j['employer'])} | [{text(j['title'])}]({link(j['url'])}){says(j)} | {where(j)} | {text(j['pay'])} | {day(j['posted'])} |")
         return out
 
     def employers_of(some):
@@ -173,8 +194,15 @@ def main():
         page(f"states/{slug(state)}.md", f"{me['group']} in {state} (2027)",
              f"{n} open {me['what']} in {state}, at {names(who, 3)}. Updated every day.",
              [f"**{n} open at {len(who)} compan{'ies' if len(who) != 1 else 'y'}, newest first. Updated {updated}.**", "",
-              f"Read from the companies' own careers pages. [{state} on SalesJobs.Now]({link(me['page'] + '?state=' + slug(state))}) has the same jobs with filters.", "",
+              f"Read from the companies' own careers pages. [{state} on SalesJobs.Now]({link(state_page.get(code) or me['page'] + '?state=' + slug(state))}) has the same jobs with filters.", "",
               f"{back} · [Other states](../README.md#by-state)", ""] + rows(some))
+    for city, some in cities:
+        who, n = employers_of(some), len(some)
+        page(f"cities/{slug(city)}.md", f"{me['group']} in {city} (2027)",
+             f"{n} open {me['what']} in and around {city}, at {names(who, 3)}. Updated every day.",
+             [f"**{n} open at {len(who)} compan{'ies' if len(who) != 1 else 'y'}, newest first. Updated {updated}.**", "",
+              "Read from the companies' own careers pages." + (f" [{city} on SalesJobs.Now]({link(city_page[city])}) has the same jobs with filters." if city in city_page else ""), "",
+              f"{back} · [Other cities](../README.md#by-city)", ""] + rows(some))
     for key, some in big:
         name, n = some[0]["employer"], len(some)
         page(f"employers/{key}.md", f"{name}: {me['what']} (2027)",
@@ -190,6 +218,15 @@ def main():
               "Only jobs whose title names this season are here. Many postings leave it out of the title.", "",
               f"{back} · [Other seasons](../README.md#by-season)", ""] + rows(some))
 
+    for label, some in years:
+        who = employers_of(some)
+        page(f"years/{slug(label)}.md", f"{me['group']} for {label.lower()} (2027)",
+             f"{len(some)} open {me['what']} whose posting says {label.lower()} can apply, at {names(who, 3)}. Updated every day.",
+             [f"**{len(some)} open at {len(who)} compan{'ies' if len(who) != 1 else 'y'}, newest first. Updated {updated}.**", "",
+              "This is your year in college today: a posting for rising juniors is for this year's sophomores. Many postings name no year, so look through the whole list too."
+              + (f" [{label} on SalesJobs.Now]({link(year_page[label])}) has the same jobs with filters." if label in year_page else ""), "",
+              f"{back} · [Other years](../README.md#by-your-year-in-college)", ""] + rows(some))
+
     states_only = len([c for c in by_state if c != "DC"])
     places = f"{'all 50' if states_only == 50 else states_only} states{' and the District of Columbia' if 'DC' in by_state else ''}"
     other_kind, other_words = me["other"]
@@ -200,6 +237,7 @@ def main():
         f"**{len(jobs):,} open jobs at {len(by_employer)} companies in {places}. Updated {updated}.**", "",
         f"[SalesJobs.Now]({link(me['page'])}) reads the companies' own careers pages every day and this list follows once a day. A job is "
         f"added when the company posts it and taken off when the company takes it down. Pay is shown only where the posting states it ({with_pay:,} of them do).", "",
+        *(["Under a title stands what its posting states: which students or graduates it takes, when it runs, the last day to apply and its visa rule.", ""] if told else []),
         me["before"], "",
         f"- {other_words}: [{other['title']}](https://github.com/{OWNER}/{other['repo']})",
         f"- Looking for a permanent role? [Remote US sales development jobs]({link('/?work=sales-development&remote=1&sort=recent&country=US#live-roles')})"
@@ -210,7 +248,11 @@ def main():
     if starts:
         readme += ["## By season", "", ", ".join(f"[{label}](starts/{slug(label)}.md) ({len(some)})" for label, some in starts), "",
                    "Only the jobs whose title names a season are counted here.", ""]
+    if years:
+        readme += ["## By your year in college", "", ", ".join(f"[{label}](years/{slug(label)}.md) ({len(some)})" for label, some in years), "",
+                   "Your year today. Only the jobs whose posting names one are counted here.", ""]
     readme += ["## By state", "", ", ".join(f"[{STATES[c]}](states/{slug(STATES[c])}.md) ({len(some)})" for c, some in ranked), "",
+               *(["## By city", "", ", ".join(f"[{c}](cities/{slug(c)}.md) ({len(some)})" for c, some in cities), ""] if cities else []),
                "## By company", "", ", ".join(f"[{text(some[0]['employer'])}](employers/{key}.md) ({len(some)})" for key, some in big), "",
                "## Guides", ""] + [f"- [{label}]({link(path)})" for label, path in me["guides"]] + [""]
     shown = jobs[:README_ROWS]
@@ -223,8 +265,9 @@ def main():
 
     written["data/jobs.json"] = json.dumps({
         "source": "SalesJobs.Now (https://salesjobs.now)", "license": "CC BY 4.0", "updated": read,
-        "jobs": [{"company": j["employer"], "title": j["title"], "places": j["places"], "states": j["states"], "pay": j["pay"],
-                  "season": j["start"]["label"] if j.get("start") else None, "posted": j["posted"], "url": link(j["url"])} for j in jobs],
+        "jobs": [{"company": j["employer"], "title": j["title"], "places": j["places"], "states": j["states"], "cities": j.get("cities") or [], "pay": j["pay"],
+                  "season": j["start"]["label"] if j.get("start") else None, "posted": j["posted"], "url": link(j["url"]),
+                  **({"facts": j["facts"], "terms": j["terms"]} if j.get("facts") else {})} for j in jobs],
     }, indent=1, ensure_ascii=False) + "\n"
     pages = f"https://{OWNER}.github.io/{me['repo']}/"
     written["data/pages.txt"] = "\n".join([pages] + sorted(pages + p[:-3] + ".html" for p in written if p.endswith(".md") and p != "README.md")) + "\n"
@@ -235,12 +278,12 @@ def main():
         with open(full, "w") as f:
             f.write(body)
     # A company or a season that no longer has enough jobs has no page: an old one would show closed jobs as open.
-    for folder in ("states", "employers", "starts"):
+    for folder in ("states", "cities", "employers", "starts", "years"):
         full = os.path.join(ROOT, folder)
         for name in os.listdir(full) if os.path.isdir(full) else []:
             if name.endswith(".md") and f"{folder}/{name}" not in written:
                 os.remove(os.path.join(full, name))
-    print(f"{len(jobs)} jobs, {len(by_employer)} companies, {len(ranked)} state pages, {len(big)} company pages, {len(starts)} season pages, "
+    print(f"{len(jobs)} jobs, {len(by_employer)} companies, {len(ranked)} state pages, {len(cities)} city pages, {len(years)} year pages, {len(big)} company pages, {len(starts)} season pages, "
           f"README {len(written['README.md']) // 1024} KB")
 
 
