@@ -303,14 +303,20 @@ def main():
                *(["## By city", "", ", ".join(f"[{c}](cities/{slug(c)}.md) ({len(some)})" for c, some in cities), ""] if cities else []),
                "## By company", "", ", ".join(f"[{text(some[0]['employer'])}](employers/{key}.md) ({len(some)})" for key, some in big), "",
                "## Guides", ""] + [f"- [{label}]({link(path)})" for label, path in me["guides"]] + [""]
-    table, room = rows(jobs), README_SIZE - len("\n".join(readme))
+    # At most GROUP_MIN of a company here, its newest: one chain's hundred offices would fill the page, and its own page has them all.
+    seen, front = {}, []
+    for j in jobs:
+        seen[j["employer_slug"]] = seen.get(j["employer_slug"], 0) + 1
+        if seen[j["employer_slug"]] <= GROUP_MIN:
+            front.append(j)
+    table, room = rows(front), README_SIZE - len("\n".join(readme))
     fits = 2
     while fits < len(table) and (room := room - len(table[fits]) - 1) > 0:
         fits += 1
-    table, shown = table[:fits], jobs[:fits - 2]
-    readme += [f"## {'The newest ' + str(len(shown)) if len(shown) < len(jobs) else 'All ' + str(len(jobs))} jobs", ""]
+    table, shown = table[:fits], front[:fits - 2]
+    readme += [f"## {'The newest jobs' if len(shown) < len(jobs) else 'All ' + str(len(jobs)) + ' jobs'}", ""]
     if len(shown) < len(jobs):
-        readme += [f"The other {len(jobs) - len(shown)} are on the pages by state, city, field and company above.", ""]
+        readme += [f"{len(shown)} jobs, at most {GROUP_MIN} of each company. The other {len(jobs) - len(shown)} are on the pages by state, city, field and company above.", ""]
     readme += table + ["", "## Missing a company, or is a job closed?", "",
                              "Write to hello@salesjobs.now with the company or the job, and we look at it.", ""]
     written["README.md"] = "\n".join(readme)
