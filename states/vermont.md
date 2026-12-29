@@ -13,4 +13,4 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| National Life Group | [Distribution Sales Intern – Summer 2027](https://salesjobs.now/jobs/distribution-sales-intern-summer-2027-8f5d710df765?utm_source=github&utm_medium=sales-internship-list) | Montpelier, VT | $19–$28/hr | Sep 8 |
+| National Life Group | [Distribution Sales Intern – Summer 2027](https://salesjobs.now/jobs/distribution-sales-intern-summer-2027-8f5d710df765?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate students · June 1 to August 6, 10 weeks · No visa sponsorship | Montpelier, VT | $19–$28/hr | Sep 8 |

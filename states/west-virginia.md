@@ -13,4 +13,4 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-8ed7ce6a1d6c?utm_source=github&utm_medium=sales-internship-list) | Cross Lanes, WV |  | Dec 15 |
+| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-8ed7ce6a1d6c?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Cross Lanes, WV |  | Dec 15 |

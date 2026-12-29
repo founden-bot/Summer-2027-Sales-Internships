@@ -13,4 +13,4 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-df76d87ec861?utm_source=github&utm_medium=sales-internship-list) | Washington, DC |  | Dec 8 |
+| Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-df76d87ec861?utm_source=github&utm_medium=sales-internship-list)<br>Current undergraduate students | Washington, DC |  | Dec 8 |

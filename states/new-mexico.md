@@ -13,5 +13,5 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-edde94046a8e?utm_source=github&utm_medium=sales-internship-list) | Albuquerque, NM | $19.23/hr | Nov 10 |
-| Trane Technologies | [2027 Technical Sales Intern - Equipment](https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-0e2dc63f6492?utm_source=github&utm_medium=sales-internship-list) | Albuquerque, NM | $22.68–$32.40/hr | Aug 31 |
+| Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-edde94046a8e?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | Albuquerque, NM | $19.23/hr | Nov 10 |
+| Trane Technologies | [2027 Technical Sales Intern - Equipment](https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-0e2dc63f6492?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or master's students past sophomore year · 12 weeks · No visa sponsorship | Albuquerque, NM | $22.68–$32.40/hr | Aug 31 |

@@ -13,9 +13,9 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Palo Alto Networks | [Sales Intern](https://salesjobs.now/jobs/sales-intern-410728ab7515?utm_source=github&utm_medium=sales-internship-list) | Texas |  | Jan 29, 2026 |
-| Palo Alto Networks | [Sales Engineer - Intern](https://salesjobs.now/jobs/sales-engineer-intern-57f895a7dfae?utm_source=github&utm_medium=sales-internship-list) | Texas |  | Jan 29, 2026 |
-| Palo Alto Networks | [Intern Sales](https://salesjobs.now/jobs/intern-sales-3db3ae781fe0?utm_source=github&utm_medium=sales-internship-list) | Texas |  | Jan 29, 2026 |
-| Palo Alto Networks | [Intern Sales](https://salesjobs.now/jobs/intern-sales-41f2db240d47?utm_source=github&utm_medium=sales-internship-list) | California |  | Jan 29, 2026 |
-| Palo Alto Networks | [Intern - Corporate Sales](https://salesjobs.now/jobs/intern-corporate-sales-3397de5ce802?utm_source=github&utm_medium=sales-internship-list) | Texas |  | Jan 29, 2026 |
-| Palo Alto Networks | [Intern - Corporate Sales](https://salesjobs.now/jobs/intern-corporate-sales-30f2c99b6380?utm_source=github&utm_medium=sales-internship-list) | California |  | Jan 24, 2026 |
+| Palo Alto Networks | [Sales Intern](https://salesjobs.now/jobs/sales-intern-410728ab7515?utm_source=github&utm_medium=sales-internship-list)<br>Undergrad, master's or doctoral students returning to school · No visa sponsorship · GPA 3.0 or higher | Texas |  | Jan 29, 2026 |
+| Palo Alto Networks | [Sales Engineer - Intern](https://salesjobs.now/jobs/sales-engineer-intern-57f895a7dfae?utm_source=github&utm_medium=sales-internship-list)<br>Undergrad, master's or doctoral students returning in fall · No visa sponsorship | Texas |  | Jan 29, 2026 |
+| Palo Alto Networks | [Intern Sales](https://salesjobs.now/jobs/intern-sales-3db3ae781fe0?utm_source=github&utm_medium=sales-internship-list)<br>Students returning to school in the fall · No visa sponsorship · GPA 3.0 or higher | Texas |  | Jan 29, 2026 |
+| Palo Alto Networks | [Intern Sales](https://salesjobs.now/jobs/intern-sales-41f2db240d47?utm_source=github&utm_medium=sales-internship-list)<br>Students returning to school in the fall · No visa sponsorship · GPA 3.0 or higher | California |  | Jan 29, 2026 |
+| Palo Alto Networks | [Intern - Corporate Sales](https://salesjobs.now/jobs/intern-corporate-sales-3397de5ce802?utm_source=github&utm_medium=sales-internship-list)<br>Undergrad, master's or doctoral students returning in fall · No visa sponsorship · GPA 3.0 or higher | Texas |  | Jan 29, 2026 |
+| Palo Alto Networks | [Intern - Corporate Sales](https://salesjobs.now/jobs/intern-corporate-sales-30f2c99b6380?utm_source=github&utm_medium=sales-internship-list)<br>Degree students returning to school in fall · No visa sponsorship · GPA 3.0 or higher | California |  | Jan 24, 2026 |

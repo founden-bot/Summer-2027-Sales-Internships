@@ -13,4 +13,4 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Sherwin-Williams | [2027 Management and Sales Summer Internship (Hawaii)](https://salesjobs.now/jobs/2027-management-and-sales-summer-internship-hawaii-67cdb3971067?utm_source=github&utm_medium=sales-internship-list) | Honolulu, HI |  | Nov 7 |
+| Sherwin-Williams | [2027 Management and Sales Summer Internship (Hawaii)](https://salesjobs.now/jobs/2027-management-and-sales-summer-internship-hawaii-67cdb3971067?utm_source=github&utm_medium=sales-internship-list)<br>College students, juniors and seniors preferred · 10 weeks · No visa sponsorship | Honolulu, HI |  | Nov 7 |

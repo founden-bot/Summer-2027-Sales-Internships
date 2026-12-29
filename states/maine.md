@@ -13,5 +13,5 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-a3470d7b4511?utm_source=github&utm_medium=sales-internship-list) | Portland, ME | $19.23/hr | Nov 10 |
+| Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-a3470d7b4511?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | Portland, ME | $19.23/hr | Nov 10 |
 | Carlisle Companies | [Project Data & Specification Sales Intern](https://salesjobs.now/jobs/project-data-specification-sales-intern-4dd518c24256?utm_source=github&utm_medium=sales-internship-list) | Portland, ME |  | Oct 13 |

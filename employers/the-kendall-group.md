@@ -13,10 +13,10 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-1acc3c4c86a5?utm_source=github&utm_medium=sales-internship-list) | Knoxville, TN |  | Dec 18 |
-| The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-7da6f2fa2558?utm_source=github&utm_medium=sales-internship-list) | Conshohocken, PA |  | Nov 12 |
-| The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-9e661b9315a8?utm_source=github&utm_medium=sales-internship-list) | Grand Rapids, MI |  | Oct 21 |
-| The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-ba25a58d7591?utm_source=github&utm_medium=sales-internship-list) | Grand Rapids, MI |  | Oct 21 |
-| The Kendall Group | [Sales & Marketing Intern](https://salesjobs.now/jobs/sales-marketing-intern-8e1ce3c186c6?utm_source=github&utm_medium=sales-internship-list) | Clinton Twp, MI |  | Oct 6 |
-| The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-04aa8d1a8049?utm_source=github&utm_medium=sales-internship-list) | Clinton Twp, MI |  | Sep 24 |
-| The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-7186ad63722a?utm_source=github&utm_medium=sales-internship-list) | Clinton Twp, MI |  | Sep 24 |
+| The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-1acc3c4c86a5?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · GPA 3.0 or higher | Knoxville, TN |  | Dec 18 |
+| The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-7da6f2fa2558?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · GPA 3.0 or higher | Conshohocken, PA |  | Nov 12 |
+| The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-9e661b9315a8?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · GPA 3.0 or higher | Grand Rapids, MI |  | Oct 21 |
+| The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-ba25a58d7591?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · GPA 3.0 or higher | Grand Rapids, MI |  | Oct 21 |
+| The Kendall Group | [Sales & Marketing Intern](https://salesjobs.now/jobs/sales-marketing-intern-8e1ce3c186c6?utm_source=github&utm_medium=sales-internship-list)<br>Associate, bachelor's or graduate students · 10 weeks · GPA 3.0 or higher | Clinton Twp, MI |  | Oct 6 |
+| The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-04aa8d1a8049?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · GPA 3.0 or higher | Clinton Twp, MI |  | Sep 24 |
+| The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-7186ad63722a?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · GPA 3.0 or higher | Clinton Twp, MI |  | Sep 24 |

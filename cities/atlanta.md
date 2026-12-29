@@ -1,0 +1,27 @@
+---
+title: "Sales internships in Atlanta: summer and spring 2027"
+description: "12 open sales internships in and around Atlanta, at Barracuda Networks, Aerotek, Guardian Life and others. Updated every day."
+---
+
+# Sales internships in Atlanta: summer and spring 2027
+
+**12 open at 11 companies, newest first. Updated Dec 29, 2026.**
+
+Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Atlanta on SalesJobs.Now](https://salesjobs.now/atlanta-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
+
+[All sales internships](../README.md) · [Other cities](../README.md#by-city)
+
+| Company | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Guardian Life | [2027 Guardian Summer Intern, Sales Trainee - Atlanta, GA](https://salesjobs.now/jobs/2027-guardian-summer-intern-sales-trainee-atlanta-ga-15b5dab6cec2?utm_source=github&utm_medium=sales-internship-list)<br>Current juniors graduating May 2028 · May 27 to August 6, 10 weeks · No visa sponsorship | Atlanta, GA | $20–$35/hr | Dec 25 |
+| SAP | [SAP iXp Intern - Sales Development Executive](https://salesjobs.now/jobs/sap-ixp-intern-sales-development-executive-511f9f7f61bf?utm_source=github&utm_medium=sales-internship-list)<br>Students or recent graduates | Alpharetta, GA | $20–$40/hr | Dec 17 |
+| Trane Technologies | [2027 Technical Sales Intern - Equipment](https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-7eb42dfff6f4?utm_source=github&utm_medium=sales-internship-list)<br>Engineering students past sophomore year by summer · 12 weeks · No visa sponsorship | Atlanta, GA | $21–$30/hr | Dec 9 |
+| Jackson Healthcare | [Sales Operations Intern](https://salesjobs.now/jobs/sales-operations-intern-82747ed9d27d?utm_source=github&utm_medium=sales-internship-list)<br>Third- or fourth-year college students | Alpharetta-Georgia, GA |  | Dec 1 |
+| Snowflake | [Sales Development Representative Intern (Summer 2027, Atlanta)](https://salesjobs.now/jobs/sales-development-representative-intern-summer-2027-atlanta-41f3a1dd49d2?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate juniors and seniors preferred | Atlanta, GA | $21–$23/hr | Nov 30 |
+| Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-be8c0cc65a49?utm_source=github&utm_medium=sales-internship-list)<br>Current college students · June to August | Alpharetta, GA |  | Nov 23 |
+| Barracuda Networks | [Sales Enablement Intern](https://salesjobs.now/jobs/sales-enablement-intern-a33dd2a7dc15?utm_source=github&utm_medium=sales-internship-list)<br>June to August · No visa sponsorship | Alpharetta, GA |  | Nov 23 |
+| Aerotek | [Sales Internship (Dunwoody, GA)](https://salesjobs.now/jobs/sales-internship-dunwoody-ga-e99c9610277e?utm_source=github&utm_medium=sales-internship-list)<br>College students, rising seniors preferred · 10 weeks | Sandy Springs, GA |  | Nov 23 |
+| White Cap | [Corporate Intern - Sales Strategy & Analytics](https://salesjobs.now/jobs/corporate-intern-sales-strategy-analytics-ece7e570af9f?utm_source=github&utm_medium=sales-internship-list) | Atlanta, GA |  | Nov 2 |
+| Hewlett Packard Enterprise | [Customer Success Manager Intern](https://salesjobs.now/jobs/customer-success-manager-intern-9119b87ac462?utm_source=github&utm_medium=sales-internship-list) | Alpharetta, GA | $35–$41/hr | Oct 27 |
+| RR Donnelley | [Sales Intern](https://salesjobs.now/jobs/sales-intern-27fb5aca3e7c?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors | Atlanta, GA | $18/hr | Oct 21 |
+| JFrog | [Sales Development Representative (SDR - SkillBridge Internship)](https://salesjobs.now/jobs/sales-development-representative-sdr-skillbridge-internship-083981ec060b?utm_source=github&utm_medium=sales-internship-list)<br>Active-duty service members only | Sunnyvale, CA and 1 more place |  | Aug 6 |
