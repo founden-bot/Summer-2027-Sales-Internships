@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Rebuilds a public list of sales jobs for students or new graduates from the file SalesJobs.Now publishes: README.md, one
-page per state, city, field, season and employer, and the same rows as data. Standard library only.
+page per state, city, field, kind of work, season and employer, and the same rows as data. Standard library only.
 
     LIST=internships python3 update.py     sales internships for students
     LIST=graduates python3 update.py       sales training programs, trainee jobs and new graduate seats
@@ -35,6 +35,10 @@ STATES = {
     "SC": "South Carolina", "SD": "South Dakota", "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia",
     "WA": "Washington", "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming",
 }
+
+# The kinds of work people name when they look, by the board's own key for each; the other kinds are the lists as a whole.
+KINDS = {"sales-development": "Sales development (SDR and BDR)", "sales-engineering": "Sales engineering", "revenue-operations": "Revenue operations",
+         "account-management": "Account management", "partner-sales": "Partner sales", "customer-success": "Customer success", "retail-sales": "Retail sales"}
 
 # The year of college someone can be in today and still qualify, as the posting says it.
 YEARS = {"freshman": "Freshmen", "sophomore": "Sophomores", "junior": "Juniors", "senior": "Seniors", "graduate": "Graduate students"}
@@ -155,7 +159,7 @@ def main():
 
     read = doc["read"]
     updated = day(read, year=True)
-    by_state, by_city, by_field, by_employer, by_start, by_year = {}, {}, {}, {}, {}, {}
+    by_state, by_city, by_field, by_kind, by_employer, by_start, by_year = {}, {}, {}, {}, {}, {}, {}
     for j in jobs:
         by_employer.setdefault(j["employer_slug"], []).append(j)
         for code in j["states"]:
@@ -165,6 +169,8 @@ def main():
             by_city.setdefault(city, []).append(j)
         for field in j.get("fields") or []:
             by_field.setdefault(field, []).append(j)
+        if j.get("kind") in KINDS:
+            by_kind.setdefault(KINDS[j["kind"]], []).append(j)
         for y in (j.get("terms") or {}).get("years") or []:
             if kind == "internships" and y in YEARS:
                 by_year.setdefault(y, []).append(j)
@@ -180,6 +186,7 @@ def main():
     ranked = sorted(by_state.items(), key=lambda x: (-len(x[1]), STATES[x[0]]))
     cities = [(c, v) for c, v in sorted(by_city.items(), key=lambda x: (-len(x[1]), x[0])) if len(v) >= GROUP_MIN]
     fields = [(f, v) for f, v in sorted(by_field.items(), key=lambda x: (-len(x[1]), x[0])) if len(v) >= GROUP_MIN]
+    kinds = [(k, v) for k, v in sorted(by_kind.items(), key=lambda x: (-len(x[1]), x[0])) if len(v) >= GROUP_MIN]
     starts = [(label, v) for (_, label), v in sorted(by_start.items()) if len(v) >= GROUP_MIN]
     years = [(YEARS[y], by_year[y]) for y in YEARS if len(by_year.get(y, [])) >= GROUP_MIN]
 
@@ -229,6 +236,13 @@ def main():
              [f"**{n} open at {len(who)} compan{'ies' if len(who) != 1 else 'y'}, newest first. Updated {updated}.**", "",
               f"{OPEN} The field is what the company sells, so one company can be in two.", "",
               f"{back} · [Other fields](../README.md#by-field)", ""] + rows(some), n)
+    for work, some in kinds:
+        who, n = employers_of(some), len(some)
+        page(f"work/{slug(work)}.md", f"{work} {me['of']}{me['term']}",
+             f"{n} open {work[0].lower() + work[1:]} {me['of']}, at {names(who, 3)}. Updated every day.",
+             [f"**{n} open at {len(who)} compan{'ies' if len(who) != 1 else 'y'}, newest first. Updated {updated}.**", "",
+              OPEN, "",
+              f"{back} · [Other kinds of work](../README.md#by-kind-of-work)", ""] + rows(some), n)
     for key, some in big:
         name, n = some[0]["employer"], len(some)
         page(f"employers/{key}.md", f"{name}: {me['what']} (2027)",
@@ -278,6 +292,8 @@ def main():
     if years:
         readme += ["## By your year in college", "", ", ".join(f"[{label}](years/{slug(label)}.md) ({len(some)})" for label, some in years), "",
                    "Your year today. Only the jobs whose posting names one are counted here.", ""]
+    if kinds:
+        readme += ["## By kind of work", "", ", ".join(f"[{k}](work/{slug(k)}.md) ({len(some)})" for k, some in kinds), ""]
     if fields:
         readme += ["## By field", "", ", ".join(f"[{first_up(f)}](fields/{slug(f)}.md) ({len(some)})" for f, some in fields), "",
                    "The field is what the company sells.", ""]
@@ -295,7 +311,7 @@ def main():
 
     written["data/jobs.json"] = json.dumps({
         "source": "SalesJobs.Now (https://salesjobs.now)", "license": "CC BY 4.0", "updated": read,
-        "jobs": [{"company": j["employer"], "title": j["title"], "places": j["places"], "states": j["states"], "cities": j.get("cities") or [], "fields": j.get("fields") or [], "pay": j["pay"],
+        "jobs": [{"company": j["employer"], "title": j["title"], "places": j["places"], "states": j["states"], "cities": j.get("cities") or [], "fields": j.get("fields") or [], "kind": j.get("kind"), "pay": j["pay"],
                   "season": j["start"]["label"] if j.get("start") else None, "posted": j["posted"], "url": link(j["url"]),
                   **({"facts": j["facts"], "terms": j["terms"]} if j.get("facts") else {})} for j in jobs],
     }, indent=1, ensure_ascii=False) + "\n"
@@ -308,12 +324,12 @@ def main():
         with open(full, "w") as f:
             f.write(body)
     # A company or a season that no longer has enough jobs has no page: an old one would show closed jobs as open.
-    for folder in ("states", "cities", "fields", "employers", "starts", "years"):
+    for folder in ("states", "cities", "fields", "work", "employers", "starts", "years"):
         full = os.path.join(ROOT, folder)
         for name in os.listdir(full) if os.path.isdir(full) else []:
             if name.endswith(".md") and f"{folder}/{name}" not in written:
                 os.remove(os.path.join(full, name))
-    print(f"{len(jobs)} jobs, {len(by_employer)} companies, {len(ranked)} state pages, {len(cities)} city pages, {len(fields)} field pages, {len(years)} year pages, {len(big)} company pages, {len(starts)} season pages, "
+    print(f"{len(jobs)} jobs, {len(by_employer)} companies, {len(ranked)} state pages, {len(cities)} city pages, {len(fields)} field pages, {len(kinds)} kinds of work, {len(years)} year pages, {len(big)} company pages, {len(starts)} season pages, "
           f"README {len(written['README.md']) // 1024} KB")
 
 
