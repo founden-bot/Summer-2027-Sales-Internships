@@ -22,7 +22,9 @@ OWNER = "founden-bot"
 ROOT = os.environ.get("ROOT", os.path.dirname(os.path.abspath(__file__)))
 
 FEWEST = 100        # fewer rows than this is a broken file, not a list
-README_ROWS = 400   # GitHub stops drawing a README past about 500 KB; the state pages hold every row
+# An assistant reads the first 100,000 characters of a page and no more (Claude, 29 Dec 2026, on a README of 111,203): the README
+# ends before that, and the state, city and field pages hold every row.
+README_SIZE = 90_000
 GROUP_MIN = 5       # an employer or a season has its own page from this many jobs
 
 STATES = {
@@ -301,11 +303,15 @@ def main():
                *(["## By city", "", ", ".join(f"[{c}](cities/{slug(c)}.md) ({len(some)})" for c, some in cities), ""] if cities else []),
                "## By company", "", ", ".join(f"[{text(some[0]['employer'])}](employers/{key}.md) ({len(some)})" for key, some in big), "",
                "## Guides", ""] + [f"- [{label}]({link(path)})" for label, path in me["guides"]] + [""]
-    shown = jobs[:README_ROWS]
+    table, room = rows(jobs), README_SIZE - len("\n".join(readme))
+    fits = 2
+    while fits < len(table) and (room := room - len(table[fits]) - 1) > 0:
+        fits += 1
+    table, shown = table[:fits], jobs[:fits - 2]
     readme += [f"## {'The newest ' + str(len(shown)) if len(shown) < len(jobs) else 'All ' + str(len(jobs))} jobs", ""]
     if len(shown) < len(jobs):
-        readme += ["The state pages above hold the rest.", ""]
-    readme += rows(shown) + ["", "## Missing a company, or is a job closed?", "",
+        readme += [f"The other {len(jobs) - len(shown)} are on the pages by state, city, field and company above.", ""]
+    readme += table + ["", "## Missing a company, or is a job closed?", "",
                              "Write to hello@salesjobs.now with the company or the job, and we look at it.", ""]
     written["README.md"] = "\n".join(readme)
 
