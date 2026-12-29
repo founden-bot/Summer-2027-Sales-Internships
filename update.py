@@ -58,6 +58,8 @@ LISTS = {
         "group": "Sales internships",
         "of": "internships",
         "term": ": summer and spring 2027",
+        "visa": "On an F-1 visa your school can approve a paid internship that is part of your studies (CPT), and the company files nothing for it. "
+                "Ask your international office first.",
         "page": "/intern-sales-jobs",
         "intro": "Open sales and business development internships at US companies, for students in any major. You work beside a "
                  "salesperson for a summer or a semester: finding companies that might buy, writing to them, joining calls and visits.",
@@ -80,6 +82,8 @@ LISTS = {
         "group": "New grad sales jobs and training programs",
         "of": "jobs for new graduates and training programs",
         "term": " (2027)",
+        "visa": "After graduating on an F-1 visa you can usually work for 12 months on OPT without the company filing anything. Tell the company when "
+                "that ends, and ask your international office first.",
         "page": "/programs",
         "intro": "Open US jobs whose company trains you to sell: sales development programs, rotational programs, trainee jobs and "
                  "seats kept for new graduates. These are normal paid jobs whose first months are training.",
@@ -148,6 +152,16 @@ def where(job):
         return ", ".join(job.get("states") or job.get("countries") or [])
     more = len(places) - 1
     return text(places[0]) + (f" and {more} more place{'s' if more > 1 else ''}" if more else "")
+
+
+def few_each(jobs):
+    """The jobs with at most GROUP_MIN of a company, its newest: one chain's hundred offices would fill a page, and its own page has them all."""
+    seen, out = {}, []
+    for j in jobs:
+        seen[j["employer_slug"]] = seen.get(j["employer_slug"], 0) + 1
+        if seen[j["employer_slug"]] <= GROUP_MIN:
+            out.append(j)
+    return out
 
 
 def inside(area):
@@ -317,6 +331,23 @@ def main():
               + (f" [{label} on SalesJobs.Now]({link(year_page[label])}) has the same jobs with filters." if label in year_page else ""), "",
               f"{back} · [Other years](../README.md#by-your-year-in-college)", ""] + rows(some), len(some))
 
+    # International students: the postings that state no visa rule, without the ones that turn them away (29 Dec 2026: 288 of 789
+    # internships did, and none said it sponsors). Nothing here says a company sponsors unless its posting does.
+    ruled = [j for j in jobs if (j.get("terms") or {}).get("visa")]
+    sponsors = [j for j in ruled if j["terms"]["visa"] == "yes"]
+    open_to = few_each(sponsors + [j for j in jobs if not (j.get("terms") or {}).get("visa")]) if ruled and me.get("visa") else []
+    if open_to:
+        n, who = len(ruled) - len(sponsors), "The jobs below"
+        if sponsors:
+            who = ("The first says it sponsors" if len(sponsors) == 1 else f"The first {len(sponsors)} say they sponsor") + " a visa. The others"
+        page("visa/international-students.md", f"{me['group']} for international students (2027)",
+             f"{me['group']} whose posting does not rule out a student who needs a visa, at {names(employers_of(open_to), 3)}. Updated every day.",
+             [f"**{n:,} of the {len(jobs):,} open jobs say they sponsor no visa or take only citizens or permanent residents. They are left out here. Updated {updated}.**", "",
+              f"{who} do not say, so ask before you spend an evening on the application. {me['visa']}", "",
+              f"{OPEN} At most {GROUP_MIN} jobs of each company are here.", "",
+              f"[Sales jobs at companies that filed for work visas]({link('/sales-jobs-with-visa-sponsorship')}), from the government's own records, are on SalesJobs.Now.", "",
+              back, ""] + rows(open_to), len(open_to))
+
     states_only = len([a for a in by_area if a != STATES["DC"]])
     places = f"{'all 50' if states_only == 50 else states_only} states{' and the District of Columbia' if STATES['DC'] in by_area else ''}" if not me.get("area") else f"{len(by_area)} {area_words}"
     compare = f"https://{OWNER}.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html"
@@ -341,6 +372,8 @@ def main():
     if years:
         readme += ["## By your year in college", "", ", ".join(f"[{label}](years/{slug(label)}.md) ({len(some)})" for label, some in years), "",
                    "Your year today. Only the jobs whose posting names one are counted here.", ""]
+    if open_to:
+        readme += ["## International students", "", f"[Jobs whose posting does not rule out a visa](visa/international-students.md). {len(ruled) - len(sponsors):,} of the {len(jobs):,} say no.", ""]
     if levels:
         readme += ["## Internships or graduate jobs", "", ", ".join(f"[{first_up(LEVELS[k][1])}](level/{slug(LEVELS[k][1])}.md) ({len(some)})" for k, some in levels), ""]
     if kinds:
@@ -352,12 +385,7 @@ def main():
                *(["## By city", "", ", ".join(f"[{c}](cities/{slug(c)}.md) ({len(some)})" for c, some in cities), ""] if cities else []),
                "## By company", "", ", ".join(f"[{text(some[0]['employer'])}](employers/{key}.md) ({len(some)})" for key, some in big), "",
                "## Guides", ""] + [f"- [{label}]({link(path)})" for label, path in me["guides"]] + [""]
-    # At most GROUP_MIN of a company here, its newest: one chain's hundred offices would fill the page, and its own page has them all.
-    seen, front = {}, []
-    for j in jobs:
-        seen[j["employer_slug"]] = seen.get(j["employer_slug"], 0) + 1
-        if seen[j["employer_slug"]] <= GROUP_MIN:
-            front.append(j)
+    front = few_each(jobs)
     table, room = rows(front), README_SIZE - len("\n".join(readme))
     fits = 2
     while fits < len(table) and (room := room - len(table[fits]) - 1) > 0:
@@ -385,7 +413,7 @@ def main():
         with open(full, "w") as f:
             f.write(body)
     # A company or a season that no longer has enough jobs has no page: an old one would show closed jobs as open.
-    for folder in ("states", "countries", "level", "cities", "fields", "work", "employers", "starts", "years"):
+    for folder in ("states", "countries", "level", "visa", "cities", "fields", "work", "employers", "starts", "years"):
         full = os.path.join(ROOT, folder)
         for name in os.listdir(full) if os.path.isdir(full) else []:
             if name.endswith(".md") and f"{folder}/{name}" not in written:
