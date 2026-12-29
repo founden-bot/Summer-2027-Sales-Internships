@@ -33,9 +33,9 @@ Read from its own careers page. [United Rentals on SalesJobs.Now](https://salesj
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-232e80adfce4?utm_source=github&utm_medium=sales-internship-list) | South Salt Lake, UT |  | Dec 9 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-c78cabb871e1?utm_source=github&utm_medium=sales-internship-list) | Denver, CO | $19.05–$27.45/hr | Dec 9 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-d74f4ba8fab1?utm_source=github&utm_medium=sales-internship-list) | Minot, ND |  | Dec 9 |
-| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-7575e1b26fb3?utm_source=github&utm_medium=sales-internship-list) | Deforest, WI |  | Dec 9 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-14dfb5431e55?utm_source=github&utm_medium=sales-internship-list) | South St Paul, MN | $19.05–$27.45/hr | Dec 9 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-867a4ad5b1dd?utm_source=github&utm_medium=sales-internship-list) | Cheyenne, WY |  | Dec 9 |
+| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-7575e1b26fb3?utm_source=github&utm_medium=sales-internship-list) | Deforest, WI |  | Dec 9 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-7e7ee3461afc?utm_source=github&utm_medium=sales-internship-list) | Omaha, NE |  | Dec 8 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-b1cd696fac00?utm_source=github&utm_medium=sales-internship-list) | Olathe, KS |  | Dec 8 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-e6aefdb93b5b?utm_source=github&utm_medium=sales-internship-list) | Valley Cottage, NY | $20.45–$30.70/hr | Dec 7 |

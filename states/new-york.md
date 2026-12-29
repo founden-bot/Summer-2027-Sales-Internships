@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in New York (2027)"
-description: "43 open sales internships in New York, at iHeartMedia, CLEAR, Coca-Cola Beverages Northeast and others. Updated every day."
+description: "42 open sales internships in New York, at iHeartMedia, CLEAR, Coca-Cola Beverages Northeast and others. Updated every day."
 ---
 
 # Sales internships in New York (2027)
 
-**43 open at 29 companies, newest first. Updated Dec 29, 2026.**
+**42 open at 28 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [New York on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=new-york&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -52,7 +52,6 @@ Read from the companies' own careers pages. [New York on SalesJobs.Now](https://
 | Fox Corporation | [Summer 2027 FOX Corporation Internship Program - Ad Sales](https://salesjobs.now/jobs/summer-2027-fox-corporation-internship-program-ad-sales-bd5ee2bab449?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $20.00/hr | Sep 28 |
 | Adobe | [2027 Intern - Sales Velocity Analyst](https://salesjobs.now/jobs/2027-intern-sales-velocity-analyst-b465d9dd9faa?utm_source=github&utm_medium=sales-internship-list) | New York | $25.00–$30.00/hr | Sep 18 |
 | L3Harris | [Intern, Central Sales](https://salesjobs.now/jobs/intern-central-sales-53eaad803cc1?utm_source=github&utm_medium=sales-internship-list) | Rochester, NY | $18.50–$36.50/hr | Sep 10 |
-| Coinbase | [Sales Intern](https://salesjobs.now/jobs/sales-intern-372484483194?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $40/hr | Sep 9 |
 | Symphony | [Intern, Customer Success](https://salesjobs.now/jobs/intern-customer-success-7c6f1bd3b4c8?utm_source=github&utm_medium=sales-internship-list) | New York | $30/hr | Sep 3 |
 | Agentio | [Creator Partnerships Intern](https://salesjobs.now/jobs/creator-partnerships-intern-c6fbdc7c1c44?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $20/hr | Dec 22, 2025 |
 | TransPerfect | [Sales Intern](https://salesjobs.now/?job=923bc8cb-b640-46dc-9396-a20a5dd8454b&utm_source=github&utm_medium=sales-internship-list) | New York |  | Apr 29, 2025 |

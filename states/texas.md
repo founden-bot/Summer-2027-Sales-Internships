@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Texas (2027)"
-description: "80 open sales internships in Texas, at Sherwin-Williams, Texas AirSystems, Aerotek and others. Updated every day."
+description: "79 open sales internships in Texas, at Aerotek, Sherwin-Williams, Texas AirSystems and others. Updated every day."
 ---
 
 # Sales internships in Texas (2027)
 
-**80 open at 46 companies, newest first. Updated Dec 29, 2026.**
+**79 open at 47 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=texas&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Celsius | [Field Sales Internship - Dallas](https://salesjobs.now/jobs/field-sales-internship-dallas-b8c3e66677b4?utm_source=github&utm_medium=sales-internship-list) | Dallas, TX | $22/hr | Dec 28 |
 | MongoDB | [2027 - Sales Intern, US](https://salesjobs.now/jobs/2027-sales-intern-us-768255f14e03?utm_source=github&utm_medium=sales-internship-list) | Austin, TX and 1 more place | $56,160/yr | Dec 22 |
 | Samsung Electronics | [Sales Data Analyst Intern](https://salesjobs.now/jobs/sales-data-analyst-intern-f257a4ccf923?utm_source=github&utm_medium=sales-internship-list) | Plano, TX |  | Dec 21 |
 | Rubrik | [Sales Development Representative Internship, Summer 2027](https://salesjobs.now/jobs/sales-development-representative-internship-summer-2027-23ef74b22d21?utm_source=github&utm_medium=sales-internship-list) | Austin, TX | $30–$32/hr | Dec 18 |
@@ -63,7 +64,6 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 | Bimbo Bakeries USA | [Foodservice Sales Intern](https://salesjobs.now/jobs/foodservice-sales-intern-e775353ded25?utm_source=github&utm_medium=sales-internship-list) | Irving, TX | $19–$21/hr | Oct 8 |
 | NXP | [Technical Sales Engineer (TSE) Intern - Summer 2027](https://salesjobs.now/jobs/technical-sales-engineer-tse-intern-summer-2027-510919cebb18?utm_source=github&utm_medium=sales-internship-list) | Austin, TX |  | Oct 6 |
 | Motorola Solutions | [Junior Presales Business Manager (Ecosystem) - Internship 2027](https://salesjobs.now/jobs/junior-presales-business-manager-ecosystem-internship-2027-7a97c1c0e3f0?utm_source=github&utm_medium=sales-internship-list) | Allen, TX |  | Oct 6 |
-| Sherwin-Williams | [2027 Management & Sales Summer Intern - West Texas](https://salesjobs.now/jobs/2027-management-sales-summer-intern-west-texas-8b6c1f417f90?utm_source=github&utm_medium=sales-internship-list) | Lubbock, TX |  | Oct 2 |
 | Partly | [Solutions Engineer Intern, US](https://salesjobs.now/jobs/solutions-engineer-intern-us-3f8c959b03b4?utm_source=github&utm_medium=sales-internship-list) | Austin, TX |  | Oct 1 |
 | GlobalFoundries | [Sales Account Manager Intern, Electrical Engineering & Business (Summer 2027)](https://salesjobs.now/jobs/sales-account-manager-intern-electrical-engineering-business-summer-2027-904f876a802e?utm_source=github&utm_medium=sales-internship-list) | Austin, TX | $20–$40/hr | Sep 29 |
 | SWBC | [Sales Intern](https://salesjobs.now/jobs/sales-intern-bf31be32d18d?utm_source=github&utm_medium=sales-internship-list) | San Antonio, TX |  | Sep 24 |
@@ -77,7 +77,6 @@ Read from the companies' own careers pages. [Texas on SalesJobs.Now](https://sal
 | Sherwin-Williams | [2027 Management & Sales Summer Intern - Dallas Fort Worth](https://salesjobs.now/jobs/2027-management-sales-summer-intern-dallas-fort-worth-188172185639?utm_source=github&utm_medium=sales-internship-list) | Irving, TX and 12 more places |  | Sep 8 |
 | National Life Group | [Distribution Sales Intern – Summer 2027](https://salesjobs.now/jobs/distribution-sales-intern-summer-2027-15bfd2da1145?utm_source=github&utm_medium=sales-internship-list) | Addison, TX | $19–$28/hr | Sep 8 |
 | Texas AirSystems | [HVAC Sales/Project Engineer Internship - Summer 2027 - Lubbock](https://salesjobs.now/jobs/hvac-sales-project-engineer-internship-summer-2027-lubbock-780cad6ecb7f?utm_source=github&utm_medium=sales-internship-list) | Lubbock, TX |  | Sep 2 |
-| Texas AirSystems | [HVAC Sales/Project Engineer Internship - Summer 2027 - Houston](https://salesjobs.now/jobs/hvac-sales-project-engineer-internship-summer-2027-houston-679be3a95c81?utm_source=github&utm_medium=sales-internship-list) | Houston, TX |  | Sep 2 |
 | Texas AirSystems | [HVAC Sales/Project Engineer Internship - Summer 2027 - Fort Worth](https://salesjobs.now/jobs/hvac-sales-project-engineer-internship-summer-2027-fort-worth-0336c4f75327?utm_source=github&utm_medium=sales-internship-list) | Fort Worth, TX |  | Sep 2 |
 | Texas AirSystems | [HVAC Sales/Project Engineer Internship - Summer 2027 - Austin](https://salesjobs.now/jobs/hvac-sales-project-engineer-internship-summer-2027-austin-7e109c714340?utm_source=github&utm_medium=sales-internship-list) | Austin, TX |  | Sep 2 |
 | Mapei | [Concrete Admix Technical Sales Specialist, Intern (Summer 2027) TX](https://salesjobs.now/jobs/concrete-admix-technical-sales-specialist-intern-summer-2027-tx-b4324a8389ea?utm_source=github&utm_medium=sales-internship-list) | Garland, TX | up to $23/hr | Sep 1 |

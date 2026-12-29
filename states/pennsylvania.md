@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Pennsylvania (2027)"
-description: "40 open sales internships in Pennsylvania, at Enterprise Mobility, Aerotek, Trane Technologies and others. Updated every day."
+description: "41 open sales internships in Pennsylvania, at Enterprise Mobility, Aerotek, Trane Technologies and others. Updated every day."
 ---
 
 # Sales internships in Pennsylvania (2027)
 
-**40 open at 18 companies, newest first. Updated Dec 29, 2026.**
+**41 open at 19 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Pennsylvania on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=pennsylvania&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Pennsylvania on SalesJobs.Now](http
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Celsius | [Field Sales Internship - Philadelphia](https://salesjobs.now/jobs/field-sales-internship-philadelphia-73be4d570432?utm_source=github&utm_medium=sales-internship-list) | Philadelphia, PA | $22/hr | Dec 28 |
 | Synopsys | [Summer 2027 Technical Sales Internship](https://salesjobs.now/jobs/summer-2027-technical-sales-internship-6725b51c6d6c?utm_source=github&utm_medium=sales-internship-list) | Canonsburg, PA |  | Dec 18 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-85bbcd561fcd?utm_source=github&utm_medium=sales-internship-list) | Pennsylvania |  | Dec 15 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-ac6cffa6ece6?utm_source=github&utm_medium=sales-internship-list) | Pittsburgh, PA |  | Dec 10 |

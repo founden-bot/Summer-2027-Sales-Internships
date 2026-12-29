@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Arizona (2027)"
-description: "15 open sales internships in Arizona, at Grainger, Aerotek, Arrive Logistics and others. Updated every day."
+description: "14 open sales internships in Arizona, at Grainger, Aerotek, Arrive Logistics and others. Updated every day."
 ---
 
 # Sales internships in Arizona (2027)
 
-**15 open at 14 companies, newest first. Updated Dec 29, 2026.**
+**14 open at 13 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Arizona on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=arizona&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -22,7 +22,6 @@ Read from the companies' own careers pages. [Arizona on SalesJobs.Now](https://s
 | Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-0138b6eb8942?utm_source=github&utm_medium=sales-internship-list) | Tempe, AZ |  | Nov 10 |
 | Grainger | [On-Campus Sales Intern - Univeristy of Arizona](https://salesjobs.now/jobs/on-campus-sales-intern-univeristy-of-arizona-22fdec646dde?utm_source=github&utm_medium=sales-internship-list) | Tucson, AZ | $19.00/hr | Nov 7 |
 | Grainger | [Inside Sales Intern - Tempe](https://salesjobs.now/jobs/inside-sales-intern-tempe-59381853b993?utm_source=github&utm_medium=sales-internship-list) | Tempe, AZ | $20/hr | Nov 7 |
-| CDW | [2027 Sales Internship - Tempe](https://salesjobs.now/jobs/2027-sales-internship-tempe-0eb651afe03e?utm_source=github&utm_medium=sales-internship-list) | Tempe, AZ | $19/hr | Nov 5 |
 | Insight Enterprises | [Sales Intern](https://salesjobs.now/jobs/sales-intern-7fb99866dae7?utm_source=github&utm_medium=sales-internship-list) | Chandler, AZ |  | Oct 16 |
 | Manitowoc | [Summer 2027 Intern - Sales/MGX Equipment Services](https://salesjobs.now/jobs/summer-2027-intern-sales-mgx-equipment-services-b03ec39c8cd3?utm_source=github&utm_medium=sales-internship-list) | Phoenix, AZ |  | Oct 6 |
 | UnitedHealth Group | [Sales Intern - Phoenix, AZ](https://salesjobs.now/jobs/sales-intern-phoenix-az-3402f1fd6c50?utm_source=github&utm_medium=sales-internship-list) | Tempe, AZ | $18.00–$32.00/hr | Sep 23 |

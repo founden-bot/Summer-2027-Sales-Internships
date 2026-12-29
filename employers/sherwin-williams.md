@@ -1,11 +1,11 @@
 ---
 title: "Sherwin-Williams: sales internships (2027)"
-description: "26 open sales internships at Sherwin-Williams. Updated every day."
+description: "25 open sales internships at Sherwin-Williams. Updated every day."
 ---
 
 # Sherwin-Williams: sales internships (2027)
 
-**26 open, newest first. Updated Dec 29, 2026.**
+**25 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own careers page. [Sherwin-Williams on SalesJobs.Now](https://salesjobs.now/platforms/sherwin-williams?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 
@@ -27,7 +27,6 @@ Read from its own careers page. [Sherwin-Williams on SalesJobs.Now](https://sale
 | Sherwin-Williams | [2027 Management and Sales Intern (Chicago Metro - City of Chicago)](https://salesjobs.now/jobs/2027-management-and-sales-intern-chicago-metro-city-of-chicago-d0d4ad67b0ff?utm_source=github&utm_medium=sales-internship-list) | Schaumburg, IL and 9 more places |  | Oct 15 |
 | Sherwin-Williams | [Management and Sales Summer Internship 2027 (Columbus)](https://salesjobs.now/jobs/management-and-sales-summer-internship-2027-columbus-510e7ef5ada5?utm_source=github&utm_medium=sales-internship-list) | Columbus, OH and 25 more places |  | Oct 6 |
 | Sherwin-Williams | [2027 Management and Sales Summer Internship (Detroit)](https://salesjobs.now/jobs/2027-management-and-sales-summer-internship-detroit-4a795f0037f0?utm_source=github&utm_medium=sales-internship-list) | Detroit, MI and 24 more places |  | Oct 5 |
-| Sherwin-Williams | [2027 Management & Sales Summer Intern - West Texas](https://salesjobs.now/jobs/2027-management-sales-summer-intern-west-texas-8b6c1f417f90?utm_source=github&utm_medium=sales-internship-list) | Lubbock, TX |  | Oct 2 |
 | Sherwin-Williams | [Management and Sales Summer Internship 2027 (Seattle)](https://salesjobs.now/jobs/management-and-sales-summer-internship-2027-seattle-99e53365324e?utm_source=github&utm_medium=sales-internship-list) | Seattle, WA and 8 more places |  | Oct 1 |
 | Sherwin-Williams | [Management and Sales Summer Internship 2027 (Portland)](https://salesjobs.now/jobs/management-and-sales-summer-internship-2027-portland-b750e8969a7f?utm_source=github&utm_medium=sales-internship-list) | Portland, OR and 8 more places |  | Oct 1 |
 | Sherwin-Williams | [2027 Management and Sales Summer Internship (Milwaukee)](https://salesjobs.now/jobs/2027-management-and-sales-summer-internship-milwaukee-47cfff45ec72?utm_source=github&utm_medium=sales-internship-list) | Milwaukee, WI and 24 more places |  | Oct 1 |

@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in California (2027)"
-description: "56 open sales internships in California, at Aerotek, Keysight, Schindler and others. Updated every day."
+description: "57 open sales internships in California, at Aerotek, Keysight, Schindler and others. Updated every day."
 ---
 
 # Sales internships in California (2027)
 
-**56 open at 35 companies, newest first. Updated Dec 29, 2026.**
+**57 open at 36 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [California on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=california&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [California on SalesJobs.Now](https:
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Celsius | [Field Sales Intern - Los Angeles](https://salesjobs.now/jobs/field-sales-intern-los-angeles-8a57f4a0ae86?utm_source=github&utm_medium=sales-internship-list) | Los Angeles, CA | $22/hr | Dec 28 |
 | Guardant Health | [Sales Planning Intern](https://salesjobs.now/jobs/sales-planning-intern-fc5037aec6fc?utm_source=github&utm_medium=sales-internship-list) | Palo Alto, CA |  | Dec 24 |
 | Cushman & Wakefield | [EIC CM Investment Sales Intern](https://salesjobs.now/jobs/eic-cm-investment-sales-intern-e04210793496?utm_source=github&utm_medium=sales-internship-list) | Los Angeles, CA | $19.55–$23/hr | Dec 23 |
 | Marriott Vacations Worldwide | [Sales Front Desk - Intern](https://salesjobs.now/jobs/sales-front-desk-intern-fce3d968ab27?utm_source=github&utm_medium=sales-internship-list) | Palm Desert, CA |  | Dec 18 |

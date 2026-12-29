@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Illinois (2027)"
-description: "54 open sales internships in Illinois, at Enterprise Mobility, Aerotek, Steinhafels and others. Updated every day."
+description: "55 open sales internships in Illinois, at Enterprise Mobility, Aerotek, Steinhafels and others. Updated every day."
 ---
 
 # Sales internships in Illinois (2027)
 
-**54 open at 26 companies, newest first. Updated Dec 29, 2026.**
+**55 open at 27 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Illinois on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=illinois&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Read from the companies' own careers pages. [Illinois on SalesJobs.Now](https://
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Codal | [Sales Intern - Summer 2027 Internship](https://salesjobs.now/jobs/sales-intern-summer-2027-internship-db369316723e?utm_source=github&utm_medium=sales-internship-list) | Chicago, IL | $27–$34/hr | Dec 28 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-f2d75b9338a5?utm_source=github&utm_medium=sales-internship-list) | Chicago, IL | $22/hr | Dec 23 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-e9411c0005de?utm_source=github&utm_medium=sales-internship-list) | East Peoria, IL | $18.20–$26.25/hr | Dec 18 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-09a2c3dd28b8?utm_source=github&utm_medium=sales-internship-list) | Dekalb, IL | $20.45–$30.70/hr | Dec 15 |

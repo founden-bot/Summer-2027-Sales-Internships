@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Florida (2027)"
-description: "29 open sales internships in Florida, at Trane Technologies, Aerotek, United Rentals and others. Updated every day."
+description: "31 open sales internships in Florida, at Trane Technologies, Aerotek, United Rentals and others. Updated every day."
 ---
 
 # Sales internships in Florida (2027)
 
-**29 open at 18 companies, newest first. Updated Dec 29, 2026.**
+**31 open at 19 companies, newest first. Updated Dec 29, 2026.**
 
 Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=florida&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,6 +13,8 @@ Read from the companies' own careers pages. [Florida on SalesJobs.Now](https://s
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Celsius | [Field Sales Internship - Tampa](https://salesjobs.now/jobs/field-sales-internship-tampa-ae637d189ce7?utm_source=github&utm_medium=sales-internship-list) | Tampa, FL |  | Dec 28 |
+| Celsius | [Field Sales Internship - Boca Raton](https://salesjobs.now/jobs/field-sales-internship-boca-raton-c8829ec6ca6f?utm_source=github&utm_medium=sales-internship-list) | Boca Raton, FL | $22/hr | Dec 28 |
 | CDW | [2027 Sales Internship - Tampa](https://salesjobs.now/jobs/2027-sales-internship-tampa-a11ae56e3de8?utm_source=github&utm_medium=sales-internship-list) | Tampa, FL | $19/hr | Dec 17 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-e576805e9285?utm_source=github&utm_medium=sales-internship-list) | Tallahassee, FL | $15.35–$19.75/hr | Dec 16 |
 | Arrive Logistics | [Business Development Internship (Summer 2027)](https://salesjobs.now/jobs/business-development-internship-summer-2027-729911114da5?utm_source=github&utm_medium=sales-internship-list) | Tampa, FL |  | Dec 14 |
