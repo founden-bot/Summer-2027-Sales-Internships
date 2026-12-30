@@ -1,8 +1,28 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "jobs": [
+  {
+   "company": "United Rentals",
+   "title": "Sales Intern - Paid",
+   "places": [
+    "Westlake, LA"
+   ],
+   "states": [
+    "LA"
+   ],
+   "cities": [],
+   "fields": [
+    "construction sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/sales-intern-paid-189d336246e9?utm_source=github&utm_medium=sales-internship-list"
+  },
   {
    "company": "Schindler",
    "title": "Account Manager Support Intern",
@@ -22,6 +42,21 @@
    "season": null,
    "posted": "2026-12-29",
    "url": "https://salesjobs.now/jobs/account-manager-support-intern-acef337d0c4e?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "CDW",
+   "title": "2027 Sales Internship - Holmdel",
+   "places": [
+    "Bell Works"
+   ],
+   "states": [],
+   "cities": [],
+   "fields": [],
+   "kind": "account-executive",
+   "pay": "$19/hr",
+   "season": null,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/2027-sales-internship-holmdel-d69a3d9143cd?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Hydrite",
@@ -99,7 +134,7 @@
     "Chicago"
    ],
    "fields": [],
-   "kind": "account-executive",
+   "kind": "sales-development",
    "pay": "$27–$34/hr",
    "season": "Summer 2027",
    "posted": "2026-12-28",
@@ -116,28 +151,6 @@
      "junior"
     ]
    }
-  },
-  {
-   "company": "Celsius",
-   "title": "Field Sales Internship - Tampa",
-   "places": [
-    "Tampa, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [
-    "Tampa"
-   ],
-   "fields": [
-    "food and beverage sales",
-    "CPG sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-28",
-   "url": "https://salesjobs.now/jobs/field-sales-internship-tampa-ae637d189ce7?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Celsius",
@@ -182,72 +195,6 @@
    "season": null,
    "posted": "2026-12-28",
    "url": "https://salesjobs.now/jobs/field-sales-internship-dallas-b8c3e66677b4?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Celsius",
-   "title": "Field Sales Internship - Boca Raton",
-   "places": [
-    "Boca Raton, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [
-    "Miami"
-   ],
-   "fields": [
-    "food and beverage sales",
-    "CPG sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$22/hr",
-   "season": null,
-   "posted": "2026-12-28",
-   "url": "https://salesjobs.now/jobs/field-sales-internship-boca-raton-c8829ec6ca6f?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Celsius",
-   "title": "Field Sales Intern - Los Angeles",
-   "places": [
-    "Los Angeles, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "cities": [
-    "Los Angeles"
-   ],
-   "fields": [
-    "food and beverage sales",
-    "CPG sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$22/hr",
-   "season": null,
-   "posted": "2026-12-28",
-   "url": "https://salesjobs.now/jobs/field-sales-intern-los-angeles-8a57f4a0ae86?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Celsius",
-   "title": "Field Sales Intern - Boston",
-   "places": [
-    "Boston, MA"
-   ],
-   "states": [
-    "MA"
-   ],
-   "cities": [
-    "Boston"
-   ],
-   "fields": [
-    "food and beverage sales",
-    "CPG sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$22/hr",
-   "season": null,
-   "posted": "2026-12-28",
-   "url": "https://salesjobs.now/jobs/field-sales-intern-boston-9cf6a6126d4a?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "CLEAR",
@@ -1774,44 +1721,6 @@
    "company": "Daktronics",
    "title": "Sales Intern",
    "places": [
-    "Houston, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "cities": [
-    "Houston"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$17.75–$22.90/hr",
-   "season": "Summer 2027",
-   "posted": "2026-12-16",
-   "url": "https://salesjobs.now/jobs/sales-intern-b1bc9e598734?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Juniors, seniors, or December 2026 graduates",
-    "May 17 to December 10",
-    "No visa sponsorship",
-    "Money for moving"
-   ],
-   "terms": {
-    "end": "2027-12-10",
-    "who": "Juniors, seniors, or December 2026 graduates",
-    "visa": "no",
-    "start": "2027-05-17",
-    "years": [
-     "junior",
-     "senior"
-    ],
-    "housing": "Money for moving"
-   }
-  },
-  {
-   "company": "Daktronics",
-   "title": "Sales Intern",
-   "places": [
     "Dallas, TX"
    ],
    "states": [
@@ -1913,6 +1822,44 @@
     "start": "2027-05-17",
     "years": [
      "sophomore",
+     "junior",
+     "senior"
+    ],
+    "housing": "Money for moving"
+   }
+  },
+  {
+   "company": "Daktronics",
+   "title": "Sales Intern",
+   "places": [
+    "Houston, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "cities": [
+    "Houston"
+   ],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": "$17.75–$22.90/hr",
+   "season": "Summer 2027",
+   "posted": "2026-12-16",
+   "url": "https://salesjobs.now/jobs/sales-intern-b1bc9e598734?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Juniors, seniors, or December 2026 graduates",
+    "May 17 to December 10",
+    "No visa sponsorship",
+    "Money for moving"
+   ],
+   "terms": {
+    "end": "2027-12-10",
+    "who": "Juniors, seniors, or December 2026 graduates",
+    "visa": "no",
+    "start": "2027-05-17",
+    "years": [
      "junior",
      "senior"
     ],
@@ -4263,6 +4210,28 @@
    "url": "https://salesjobs.now/jobs/sales-intern-paid-11f98dbc7828?utm_source=github&utm_medium=sales-internship-list"
   },
   {
+   "company": "Proofpoint",
+   "title": "Technical Account Manager Intern",
+   "places": [
+    "Pittsburgh, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "cities": [
+    "Pittsburgh"
+   ],
+   "fields": [
+    "tech sales",
+    "cybersecurity sales"
+   ],
+   "kind": "customer-success",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-04",
+   "url": "https://salesjobs.now/jobs/technical-account-manager-intern-7e500ce53a99?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
    "company": "Graybar",
    "title": "Summer 2027 Intern - Sales",
    "places": [
@@ -4966,6 +4935,43 @@
    }
   },
   {
+   "company": "The Hershey Company",
+   "title": "Intern Sales Strategy & Planning (Summer 2027)",
+   "places": [
+    "Hershey, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "cities": [
+    "Harrisburg"
+   ],
+   "fields": [
+    "food and beverage sales",
+    "CPG sales"
+   ],
+   "kind": "revenue-operations",
+   "pay": null,
+   "season": "Summer 2027",
+   "posted": "2026-12-01",
+   "url": "https://salesjobs.now/jobs/intern-sales-strategy-planning-summer-2027-b2e33aed6c11?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Students done with sophomore year before starting",
+    "No visa sponsorship",
+    "GPA 3.0 or higher"
+   ],
+   "terms": {
+    "gpa": 3,
+    "who": "Students done with sophomore year before starting",
+    "visa": "no",
+    "years": [
+     "sophomore",
+     "junior",
+     "senior"
+    ]
+   }
+  },
+  {
    "company": "Swank Motion Pictures",
    "title": "Sales Development Intern - Summer 2027",
    "places": [
@@ -5276,43 +5282,6 @@
    }
   },
   {
-   "company": "The Hershey Company",
-   "title": "Intern Sales Strategy & Planning (Summer 2027)",
-   "places": [
-    "Hershey, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "cities": [
-    "Harrisburg"
-   ],
-   "fields": [
-    "food and beverage sales",
-    "CPG sales"
-   ],
-   "kind": "revenue-operations",
-   "pay": null,
-   "season": "Summer 2027",
-   "posted": "2026-11-30",
-   "url": "https://salesjobs.now/jobs/intern-sales-strategy-planning-summer-2027-b2e33aed6c11?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Students done with sophomore year before starting",
-    "No visa sponsorship",
-    "GPA 3.0 or higher"
-   ],
-   "terms": {
-    "gpa": 3,
-    "who": "Students done with sophomore year before starting",
-    "visa": "no",
-    "years": [
-     "sophomore",
-     "junior",
-     "senior"
-    ]
-   }
-  },
-  {
    "company": "Snowflake",
    "title": "Sales Development Representative Intern (Summer 2027, Atlanta)",
    "places": [
@@ -5555,6 +5524,34 @@
      "junior",
      "senior"
     ]
+   }
+  },
+  {
+   "company": "Kunkel & Associates",
+   "title": "Summer 2027 Internship- Transportation Sales (Kansas City)",
+   "places": [
+    "Overland Park, KS"
+   ],
+   "states": [
+    "KS"
+   ],
+   "cities": [
+    "Kansas City"
+   ],
+   "fields": [
+    "insurance sales",
+    "industrial sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": "Summer 2027",
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/summer-2027-internship-transportation-sales-kansas-city-c565ae79ae85?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Housing paid for"
+   ],
+   "terms": {
+    "housing": "Housing paid for"
    }
   },
   {
@@ -5840,38 +5837,6 @@
    "season": "Summer 2027",
    "posted": "2026-11-25",
    "url": "https://salesjobs.now/jobs/sales-operations-intern-5556af11bb91?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Undergrads or recent grads; juniors, seniors preferred",
-    "Starts May 18, 12 weeks"
-   ],
-   "terms": {
-    "who": "Undergrads or recent grads; juniors, seniors preferred",
-    "start": "2027-05-18",
-    "weeks": 12,
-    "years": [
-     "junior",
-     "senior"
-    ]
-   }
-  },
-  {
-   "company": "Coca-Cola Beverages Northeast",
-   "title": "Sales & Operations Intern",
-   "places": [
-    "Londonderry, NH"
-   ],
-   "states": [
-    "NH"
-   ],
-   "cities": [],
-   "fields": [
-    "CPG sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$20.00/hr",
-   "season": "Summer 2027",
-   "posted": "2026-11-25",
-   "url": "https://salesjobs.now/jobs/sales-operations-intern-77b7cbb88e85?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Undergrads or recent grads; juniors, seniors preferred",
     "Starts May 18, 12 weeks"
@@ -18129,7 +18094,7 @@
    "company": "Pepsi Bottling Ventures",
    "title": "Sales Intern",
    "places": [
-    "North Carolina"
+    "Winston-Salem, NC"
    ],
    "states": [
     "NC"
@@ -19559,7 +19524,7 @@
    "fields": [
     "industrial and distribution sales"
    ],
-   "kind": "account-executive",
+   "kind": "sales-development",
    "pay": "$18–$25/hr",
    "season": "Summer 2027",
    "posted": "2026-09-16",
@@ -20023,34 +19988,6 @@
    "season": null,
    "posted": "2026-09-10",
    "url": "https://salesjobs.now/jobs/intern-central-sales-53eaad803cc1?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Kunkel & Associates",
-   "title": "Summer 2027 Internship- Transportation Sales (Kansas City)",
-   "places": [
-    "Overland Park, KS"
-   ],
-   "states": [
-    "KS"
-   ],
-   "cities": [
-    "Kansas City"
-   ],
-   "fields": [
-    "insurance sales",
-    "industrial sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": "Summer 2027",
-   "posted": "2026-09-10",
-   "url": "https://salesjobs.now/jobs/summer-2027-internship-transportation-sales-kansas-city-c565ae79ae85?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Housing paid for"
-   ],
-   "terms": {
-    "housing": "Housing paid for"
-   }
   },
   {
    "company": "Kunkel & Associates",

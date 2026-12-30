@@ -5,7 +5,7 @@ description: "79 open sales internships in Texas, at Aerotek, Sherwin-Williams, 
 
 # Sales internships in Texas: summer and spring 2027
 
-**79 open at 47 companies, newest first. Updated Dec 29, 2026.**
+**79 open at 47 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Texas on SalesJobs.Now](https://salesjobs.now/texas-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -19,8 +19,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Rubrik | [Sales Development Representative Internship, Summer 2027](https://salesjobs.now/jobs/sales-development-representative-internship-summer-2027-23ef74b22d21?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2027 or Spring 2028 · June 7 to August 27, 12 weeks | Austin, TX | $30–$32/hr | Dec 18 |
 | Learfield | [Sales Enablement Intern](https://salesjobs.now/jobs/sales-enablement-intern-04f6083a1aa5?utm_source=github&utm_medium=sales-internship-list)<br>Juniors or seniors graduating by August 2028 · June 1 to July 30, 9 weeks | Dallas, TX |  | Dec 18 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-043d93720951?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Austin, TX |  | Dec 16 |
-| Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-b1bc9e598734?utm_source=github&utm_medium=sales-internship-list)<br>Juniors, seniors, or December 2026 graduates · May 17 to December 10 · No visa sponsorship · Money for moving | Houston, TX | $17.75–$22.90/hr | Dec 16 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-eda3d7a16d85?utm_source=github&utm_medium=sales-internship-list)<br>Done with sophomore year, or December 2026 graduates · May 17 to December 10 · No visa sponsorship · Money for moving, some positions | Dallas, TX | $17.55–$22.60/hr | Dec 16 |
+| Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-b1bc9e598734?utm_source=github&utm_medium=sales-internship-list)<br>Juniors, seniors, or December 2026 graduates · May 17 to December 10 · No visa sponsorship · Money for moving | Houston, TX | $17.75–$22.90/hr | Dec 16 |
 | Prysmian | [Sales Intern](https://salesjobs.now/jobs/sales-intern-72cff2a5b7f3?utm_source=github&utm_medium=sales-internship-list)<br>College students, sophomore level or higher · GPA 3.0 or higher | McKinney, TX |  | Dec 15 |
 | Marsh McLennan | [Houston Sales Intern - Summer 2027](https://salesjobs.now/jobs/houston-sales-intern-summer-2027-ab78e5e78ac5?utm_source=github&utm_medium=sales-internship-list)<br>Students entering their senior year | Houston, TX |  | Dec 14 |
 | Marsh McLennan | [Dallas Sales Intern - Summer 2027](https://salesjobs.now/jobs/dallas-sales-intern-summer-2027-3979c6d2c5ce?utm_source=github&utm_medium=sales-internship-list)<br>Students entering their senior year | Dallas, TX |  | Dec 14 |

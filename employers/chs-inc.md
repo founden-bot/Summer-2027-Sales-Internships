@@ -5,7 +5,7 @@ description: "22 open sales internships at CHS. Updated every day."
 
 # CHS: sales internships (2027)
 
-**22 open, newest first. Updated Dec 29, 2026.**
+**22 open, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [CHS on SalesJobs.Now](https://salesjobs.now/platforms/chs-inc?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

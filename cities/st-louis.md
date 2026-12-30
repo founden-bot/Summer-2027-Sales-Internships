@@ -5,7 +5,7 @@ description: "14 open sales internships in and around St. Louis, at Grimco, Ecol
 
 # Sales internships in St. Louis: summer and spring 2027
 
-**14 open at 5 companies, newest first. Updated Dec 29, 2026.**
+**14 open at 5 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [St. Louis on SalesJobs.Now](https://salesjobs.now/st-louis-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

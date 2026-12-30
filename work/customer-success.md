@@ -1,11 +1,11 @@
 ---
 title: "Customer success internships: summer and spring 2027"
-description: "8 open customer success internships, at AbbVie, Bask Health, C.H. Robinson and others. Updated every day."
+description: "9 open customer success internships, at Proofpoint, AbbVie, Bask Health and others. Updated every day."
 ---
 
 # Customer success internships: summer and spring 2027
 
-**8 open at 8 companies, newest first. Updated Dec 29, 2026.**
+**9 open at 8 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -16,6 +16,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | CrowdStrike | [Customer Success Launch Intern - TAM (Summer 2027)](https://salesjobs.now/jobs/customer-success-launch-intern-tam-summer-2027-2f5fbcd0729d?utm_source=github&utm_medium=sales-internship-list)<br>Freshmen and sophomores graduating 2029, 2030 · June 2 to September 3 | Arlington, VA | $22–$30/hr | Dec 8 |
 | Proofpoint | [Customer Success Manager Intern](https://salesjobs.now/jobs/customer-success-manager-intern-bee80b93581d?utm_source=github&utm_medium=sales-internship-list)<br>12 weeks | Draper, UT |  | Dec 7 |
 | AbbVie | [2027 Customer Solutions Specialist (CSS) Intern](https://salesjobs.now/jobs/2027-customer-solutions-specialist-css-intern-068ee244bea5?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 to July 2028 · Money for moving | Mettawa, IL | $21–$37.80/hr | Dec 7 |
+| Proofpoint | [Technical Account Manager Intern](https://salesjobs.now/jobs/technical-account-manager-intern-7e500ce53a99?utm_source=github&utm_medium=sales-internship-list) | Pittsburgh, PA |  | Dec 4 |
 | C.H. Robinson | [Customer Success Intern (Summer 2027)](https://salesjobs.now/jobs/customer-success-intern-summer-2027-a9886cc09c10?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors preferred | Chicago, IL | $15–$30/hr | Dec 3 |
 | Bask Health | [Customer Success Intern](https://salesjobs.now/jobs/customer-success-intern-ee439e84a1fe?utm_source=github&utm_medium=sales-internship-list)<br>Students, recent graduates, or early-career people |  | $50,000–$75,000/yr | Nov 13 |
 | Hewlett Packard Enterprise | [Customer Success Manager Intern](https://salesjobs.now/jobs/customer-success-manager-intern-9119b87ac462?utm_source=github&utm_medium=sales-internship-list) | Alpharetta, GA | $35–$41/hr | Oct 27 |

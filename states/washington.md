@@ -5,7 +5,7 @@ description: "43 open sales internships in Washington, at Enterprise Mobility, A
 
 # Sales internships in Washington: summer and spring 2027
 
-**43 open at 13 companies, newest first. Updated Dec 29, 2026.**
+**43 open at 13 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Washington on SalesJobs.Now](https://salesjobs.now/washington-state-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

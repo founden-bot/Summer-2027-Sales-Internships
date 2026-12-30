@@ -1,11 +1,11 @@
 ---
 title: "United Rentals: sales internships (2027)"
-description: "54 open sales internships at United Rentals. Updated every day."
+description: "55 open sales internships at United Rentals. Updated every day."
 ---
 
 # United Rentals: sales internships (2027)
 
-**54 open, newest first. Updated Dec 29, 2026.**
+**55 open, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [United Rentals on SalesJobs.Now](https://salesjobs.now/platforms/united-rentals?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| United Rentals | [Sales Intern - Paid](https://salesjobs.now/jobs/sales-intern-paid-189d336246e9?utm_source=github&utm_medium=sales-internship-list) | Westlake, LA |  | Dec 29 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-21e7266e5326?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Hamilton, OH |  | Dec 22 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-9d3b3879f695?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Dayton, OH |  | Dec 22 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-18ffc5abc6e7?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Cedar Rapids, IA |  | Dec 18 |

@@ -5,7 +5,7 @@ description: "21 open sales internships in North Carolina, at Pepsi Bottling Ven
 
 # Sales internships in North Carolina: summer and spring 2027
 
-**21 open at 17 companies, newest first. Updated Dec 29, 2026.**
+**21 open at 17 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [North Carolina on SalesJobs.Now](https://salesjobs.now/north-carolina-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -28,7 +28,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Crane | [Inside Sales Engineer Intern](https://salesjobs.now/jobs/inside-sales-engineer-intern-c2816e594615?utm_source=github&utm_medium=sales-internship-list) | Marion, NC |  | Nov 7 |
 | NetApp | [Intern - Sales](https://salesjobs.now/jobs/intern-sales-70399e8bb994?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating 12, 24 months after internship · Starts May, 10 weeks | Rtp, NC and 3 more places |  | Nov 6 |
 | Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-c0ed86295bde?utm_source=github&utm_medium=sales-internship-list)<br>Students done with sophomore year by summer · 12 weeks · No visa sponsorship | Charlotte, NC | $21–$30/hr | Oct 20 |
-| Pepsi Bottling Ventures | [Sales Intern](https://salesjobs.now/jobs/sales-intern-997dd1dd9984?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship | North Carolina |  | Oct 6 |
+| Pepsi Bottling Ventures | [Sales Intern](https://salesjobs.now/jobs/sales-intern-997dd1dd9984?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship | Winston-Salem, NC |  | Oct 6 |
 | Inmar Intelligence | [Sales Internships, Summer 2027](https://salesjobs.now/jobs/sales-internships-summer-2027-254ce6c5b809?utm_source=github&utm_medium=sales-internship-list) | Winston Salem, NC |  | Sep 15 |
 | Packaging Corporation of America | [Sales Summer Intern - Mooresville, NC](https://salesjobs.now/jobs/sales-summer-intern-mooresville-nc-4b3e2ba4e092?utm_source=github&utm_medium=sales-internship-list)<br>Students who have completed freshman year · May to August, 13 weeks · GPA 3.0 or higher | Mooresville, NC |  | Sep 14 |
 | Trane Technologies | [2027 Technical Sales Intern - Equipment](https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-6e74828f90b2?utm_source=github&utm_medium=sales-internship-list)<br>Engineering students who've finished sophomore year · 12 weeks · No visa sponsorship | Charlotte, NC | $21–$30/hr | Aug 31 |

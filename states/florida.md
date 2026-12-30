@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Florida: summer and spring 2027"
-description: "31 open sales internships in Florida, at Trane Technologies, Aerotek, United Rentals and others. Updated every day."
+description: "29 open sales internships in Florida, at Trane Technologies, Aerotek, United Rentals and others. Updated every day."
 ---
 
 # Sales internships in Florida: summer and spring 2027
 
-**31 open at 19 companies, newest first. Updated Dec 29, 2026.**
+**29 open at 18 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Florida on SalesJobs.Now](https://salesjobs.now/florida-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,8 +13,6 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Celsius | [Field Sales Internship - Tampa](https://salesjobs.now/jobs/field-sales-internship-tampa-ae637d189ce7?utm_source=github&utm_medium=sales-internship-list) | Tampa, FL |  | Dec 28 |
-| Celsius | [Field Sales Internship - Boca Raton](https://salesjobs.now/jobs/field-sales-internship-boca-raton-c8829ec6ca6f?utm_source=github&utm_medium=sales-internship-list) | Boca Raton, FL | $22/hr | Dec 28 |
 | CDW | [2027 Sales Internship - Tampa](https://salesjobs.now/jobs/2027-sales-internship-tampa-a11ae56e3de8?utm_source=github&utm_medium=sales-internship-list)<br>Undergrads graduating December 2027 or May 2028 · June 2 to August 6, 10 weeks · No visa sponsorship | Tampa, FL | $19/hr | Dec 17 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-e576805e9285?utm_source=github&utm_medium=sales-internship-list)<br>December 2026 grads, students past sophomore year · May 17 to December 10 · No visa sponsorship · Money for moving | Tallahassee, FL | $15.35–$19.75/hr | Dec 16 |
 | Arrive Logistics | [Business Development Internship (Summer 2027)](https://salesjobs.now/jobs/business-development-internship-summer-2027-729911114da5?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors · May 24 to July 30, 10 weeks | Tampa, FL |  | Dec 14 |

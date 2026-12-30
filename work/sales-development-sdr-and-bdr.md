@@ -1,11 +1,11 @@
 ---
 title: "Sales development (SDR and BDR) internships: summer and spring 2027"
-description: "183 open sales development (SDR and BDR) internships, at Aerotek, United Rentals, ALKU and others. Updated every day."
+description: "185 open sales development (SDR and BDR) internships, at Aerotek, United Rentals, ALKU and others. Updated every day."
 ---
 
 # Sales development (SDR and BDR) internships: summer and spring 2027
 
-**183 open at 92 companies, newest first. Updated Dec 29, 2026.**
+**185 open at 94 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Codal | [Sales Intern - Summer 2027 Internship](https://salesjobs.now/jobs/sales-intern-summer-2027-internship-db369316723e?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2027 or May 2028 · Starts June 1, 10 weeks | Chicago, IL | $27–$34/hr | Dec 28 |
 | MongoDB | [2027 - Sales Intern, US](https://salesjobs.now/jobs/2027-sales-intern-us-768255f14e03?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating Fall 2027 to Summer 2028 · May 24 to August 13, 12 weeks · No visa sponsorship | Austin, TX and 1 more place | $56,160/yr | Dec 22 |
 | UKG | [Sales Internship - Summer 2027](https://salesjobs.now/jobs/sales-internship-summer-2027-588ece6b1ce6?utm_source=github&utm_medium=sales-internship-list)<br>College students, rising seniors preferred · May 17 to August 6, 12 weeks · No visa sponsorship |  |  | Dec 21 |
 | Veradigm | [Sales Development Intern - VPI Operations](https://salesjobs.now/jobs/sales-development-intern-vpi-operations-001097ca7e33?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2026 or May 2027 · Starts February · No visa sponsorship | Raleigh, NC |  | Dec 18 |
@@ -158,6 +159,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-7186ad63722a?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · GPA 3.0 or higher | Clinton Twp, MI |  | Sep 24 |
 | UnitedHealth Group | [Sales Intern - Phoenix, AZ](https://salesjobs.now/jobs/sales-intern-phoenix-az-3402f1fd6c50?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors in summer 2027 · Starts June 1, 10 weeks · No visa sponsorship | Tempe, AZ | $18.00–$32.00/hr | Sep 23 |
 | Avery Dennison | [Sales Intern - Summer 2027](https://salesjobs.now/jobs/sales-intern-summer-2027-a8baecfb6498?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship | Mentor, OH | $22–$27/hr | Sep 17 |
+| Rust Automation & Controls | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-9cd83cd4a227?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks | Irvine, CA | $18–$25/hr | Sep 16 |
 | Genuine Parts Company | [Sales Intern](https://salesjobs.now/jobs/sales-intern-598773e7295f?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · 10 weeks | Houston, TX |  | Sep 16 |
 | Gartner | [North America Summer 2027 Sales Internship](https://salesjobs.now/jobs/north-america-summer-2027-sales-internship-018fdc5b166b?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2027 or May 2028 · May 26 to July 30, 10 weeks | Fort Myers, FL | $17–$25/hr | Sep 16 |
 | Inmar Intelligence | [Sales Internships, Summer 2027](https://salesjobs.now/jobs/sales-internships-summer-2027-254ce6c5b809?utm_source=github&utm_medium=sales-internship-list) | Winston Salem, NC |  | Sep 15 |

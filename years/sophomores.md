@@ -5,7 +5,7 @@ description: "141 open sales internships whose posting says sophomores can apply
 
 # Sales internships for sophomores (2027)
 
-**141 open at 50 companies, newest first. Updated Dec 29, 2026.**
+**141 open at 50 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -50,9 +50,9 @@ This is your year in college today: a posting for rising juniors is for this yea
 | GlobalFoundries | [Commercial Onboarding & Enablement Intern (Summer 2027)](https://salesjobs.now/jobs/commercial-onboarding-enablement-intern-summer-2027-0d23e7ef57b6?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students, at least sophomores · GPA 3.0 or higher | Austin, TX | $20–$40/hr | Dec 3 |
 | Trane Technologies | [2027 Technical Sales Intern - Equipment](https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-01797dddaa80?utm_source=github&utm_medium=sales-internship-list)<br>Engineering students who've completed sophomore year · 12 weeks · No visa sponsorship | Willowbrook, IL | $22.68–$32.40/hr | Dec 2 |
 | Micron | [Intern - Sales Operations AI](https://salesjobs.now/jobs/intern-sales-operations-ai-5f184de9b535?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or master's students graduating September 2027+ | Boise, ID |  | Dec 2 |
+| The Hershey Company | [Intern Sales Strategy & Planning (Summer 2027)](https://salesjobs.now/jobs/intern-sales-strategy-planning-summer-2027-b2e33aed6c11?utm_source=github&utm_medium=sales-internship-list)<br>Students done with sophomore year before starting · No visa sponsorship · GPA 3.0 or higher | Hershey, PA |  | Dec 1 |
 | Oshkosh Corporation | [Sales Intern](https://salesjobs.now/jobs/sales-intern-6017115314c0?utm_source=github&utm_medium=sales-internship-list)<br>Sophomores and above · GPA 3.0 or higher | Hagerstown, MD | $18–$37/hr | Dec 1 |
 | HSBC | [Markets - Sales and Trading - Internship](https://salesjobs.now/jobs/markets-sales-and-trading-internship-dbaea28d75f3?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2028 to June 2029 · June 5 to August 13, 10 weeks · No visa sponsorship · GPA 3.2 or higher | New York, NY |  | Dec 1 |
-| The Hershey Company | [Intern Sales Strategy & Planning (Summer 2027)](https://salesjobs.now/jobs/intern-sales-strategy-planning-summer-2027-b2e33aed6c11?utm_source=github&utm_medium=sales-internship-list)<br>Students done with sophomore year before starting · No visa sponsorship · GPA 3.0 or higher | Hershey, PA |  | Nov 30 |
 | Schindler | [Construction Sales Intern](https://salesjobs.now/jobs/construction-sales-intern-3b44e580d0ec?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduates, rising juniors or seniors preferred | Seattle, WA |  | Nov 30 |
 | Schindler | [Construction Sales Intern](https://salesjobs.now/jobs/construction-sales-intern-af9ada975889?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduates, rising juniors or seniors preferred | Sacramento, CA |  | Nov 30 |
 | IDEMIA Public Security | [Business Development Internship](https://salesjobs.now/jobs/business-development-internship-37671a2e89c0?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors, seniors, master's, recent grads · May 17 to August 6 · GPA 3.0 or higher | Reston, VA | $20/hr | Nov 26 |

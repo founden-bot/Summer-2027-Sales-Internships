@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Boston: summer and spring 2027"
-description: "11 open sales internships in and around Boston, at PTC, ALKU, Aerotek and others. Updated every day."
+description: "10 open sales internships in and around Boston, at PTC, ALKU, Aerotek and others. Updated every day."
 ---
 
 # Sales internships in Boston: summer and spring 2027
 
-**11 open at 10 companies, newest first. Updated Dec 29, 2026.**
+**10 open at 9 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Boston on SalesJobs.Now](https://salesjobs.now/boston-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,7 +13,6 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Celsius | [Field Sales Intern - Boston](https://salesjobs.now/jobs/field-sales-intern-boston-9cf6a6126d4a?utm_source=github&utm_medium=sales-internship-list) | Boston, MA | $22/hr | Dec 28 |
 | Johnson Controls | [BEST Sales Intern - Fire](https://salesjobs.now/jobs/best-sales-intern-fire-9672f73258f6?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate or graduate students | Canton, MA | $20.00–$23.50/hr | Dec 21 |
 | State Street | [Sales Enablement- Summer internship - CRD](https://salesjobs.now/jobs/sales-enablement-summer-internship-crd-c188d36658f8?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or Master's students | Burlington, MA | $41,600–$65,000/yr | Dec 17 |
 | Sage Hospitality Group | [Sales & Marketing Intern](https://salesjobs.now/jobs/sales-marketing-intern-75746554ee28?utm_source=github&utm_medium=sales-internship-list)<br>High school graduates with some college classes | Boston, MA | $25.00/hr | Dec 17 |

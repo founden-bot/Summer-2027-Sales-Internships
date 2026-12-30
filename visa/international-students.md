@@ -1,11 +1,11 @@
 ---
 title: "Sales internships for international students (2027)"
-description: "Sales internships whose posting does not rule out a student who needs a visa, at Aerotek, CHS, Celsius and others. Updated every day."
+description: "Sales internships whose posting does not rule out a student who needs a visa, at Aerotek, CHS, Grimco and others. Updated every day."
 ---
 
 # Sales internships for international students (2027)
 
-**287 of the 789 open jobs say they sponsor no visa or take only citizens or permanent residents. They are left out here. Updated Dec 29, 2026.**
+**287 of the 787 open jobs say they sponsor no visa or take only citizens or permanent residents. They are left out here. Updated Dec 30, 2026.**
 
 The jobs below do not say, so ask before you spend an evening on the application. On an F-1 visa your school can approve a paid internship that is part of your studies (CPT), and the company files nothing for it. Ask your international office first.
 
@@ -17,15 +17,14 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| United Rentals | [Sales Intern - Paid](https://salesjobs.now/jobs/sales-intern-paid-189d336246e9?utm_source=github&utm_medium=sales-internship-list) | Westlake, LA |  | Dec 29 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-acef337d0c4e?utm_source=github&utm_medium=sales-internship-list) | Santa Barbara, CA |  | Dec 29 |
+| CDW | [2027 Sales Internship - Holmdel](https://salesjobs.now/jobs/2027-sales-internship-holmdel-d69a3d9143cd?utm_source=github&utm_medium=sales-internship-list) | Bell Works | $19/hr | Dec 29 |
 | Hydrite | [Technical Sales Intern](https://salesjobs.now/jobs/technical-sales-intern-94fd4ecdb794?utm_source=github&utm_medium=sales-internship-list)<br>June to August | Cleveland, OH |  | Dec 28 |
 | CrowdStrike | [Sales Tech Internship- Summer 2027](https://salesjobs.now/jobs/sales-tech-internship-summer-2027-6274ed712097?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors graduating December 2027-May 2028 · June 2 to July 23, 8 weeks | Arlington, VA | $28–$32/hr | Dec 28 |
 | Codal | [Sales Intern - Summer 2027 Internship](https://salesjobs.now/jobs/sales-intern-summer-2027-internship-db369316723e?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2027 or May 2028 · Starts June 1, 10 weeks | Chicago, IL | $27–$34/hr | Dec 28 |
-| Celsius | [Field Sales Internship - Tampa](https://salesjobs.now/jobs/field-sales-internship-tampa-ae637d189ce7?utm_source=github&utm_medium=sales-internship-list) | Tampa, FL |  | Dec 28 |
 | Celsius | [Field Sales Internship - Philadelphia](https://salesjobs.now/jobs/field-sales-internship-philadelphia-73be4d570432?utm_source=github&utm_medium=sales-internship-list) | Philadelphia, PA | $22/hr | Dec 28 |
 | Celsius | [Field Sales Internship - Dallas](https://salesjobs.now/jobs/field-sales-internship-dallas-b8c3e66677b4?utm_source=github&utm_medium=sales-internship-list) | Dallas, TX | $22/hr | Dec 28 |
-| Celsius | [Field Sales Internship - Boca Raton](https://salesjobs.now/jobs/field-sales-internship-boca-raton-c8829ec6ca6f?utm_source=github&utm_medium=sales-internship-list) | Boca Raton, FL | $22/hr | Dec 28 |
-| Celsius | [Field Sales Intern - Los Angeles](https://salesjobs.now/jobs/field-sales-intern-los-angeles-8a57f4a0ae86?utm_source=github&utm_medium=sales-internship-list) | Los Angeles, CA | $22/hr | Dec 28 |
 | CLEAR | [Revenue Operations Intern](https://salesjobs.now/jobs/revenue-operations-intern-e2a59249194e?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating spring 2027 to spring 2028 · June to August, 10 weeks | New York, NY | $26/hr | Dec 27 |
 | CLEAR | [Revenue Enablement Intern](https://salesjobs.now/jobs/revenue-enablement-intern-c5fafefa940a?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or master's students graduating 2027, 2028 · June to August, 10 weeks | New York, NY | $26/hr | Dec 27 |
 | CLEAR | [Channel Partnerships MBA Intern](https://salesjobs.now/jobs/channel-partnerships-mba-intern-e6d6848b4a85?utm_source=github&utm_medium=sales-internship-list)<br>MBA students graduating Spring 2027, Spring 2028 · June to August, 10 weeks | New York, NY | $30/hr | Dec 27 |
@@ -40,7 +39,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Johnson Controls | [BEST Sales Intern - Fire](https://salesjobs.now/jobs/best-sales-intern-fire-9672f73258f6?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate or graduate students | Canton, MA | $20.00–$23.50/hr | Dec 21 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-18ffc5abc6e7?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Cedar Rapids, IA |  | Dec 18 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-8edbe1bb300e?utm_source=github&utm_medium=sales-internship-list) | Cleveland, OH | $19.15–$27.55/hr | Dec 18 |
-| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-a037c8fb24e9?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Waterloo, IA |  | Dec 18 |
 | The Leading Hotels of the World | [Sales Intern](https://salesjobs.now/jobs/sales-intern-79ebf2ebda6a?utm_source=github&utm_medium=sales-internship-list)<br>Current students or recent bachelor's graduates · February to July | New York | $19.00/hr | Dec 18 |
 | The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-1acc3c4c86a5?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · GPA 3.0 or higher | Knoxville, TN |  | Dec 18 |
 | Synopsys | [Summer 2027 Technical Sales Internship](https://salesjobs.now/jobs/summer-2027-technical-sales-internship-6725b51c6d6c?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors, seniors preferred · Starts May, 12 weeks | Canonsburg, PA |  | Dec 18 |
@@ -93,6 +91,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Attain Sports | [Sales Intern, Chesapeake Baysox](https://salesjobs.now/jobs/sales-intern-chesapeake-baysox-531bef15d3b9?utm_source=github&utm_medium=sales-internship-list)<br>Sophomores through grad students, for credit · April to September | Bowie, MD |  | Dec 7 |
 | AbbVie | [2027 Customer Solutions Specialist (CSS) Intern](https://salesjobs.now/jobs/2027-customer-solutions-specialist-css-intern-068ee244bea5?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 to July 2028 · Money for moving | Mettawa, IL | $21–$37.80/hr | Dec 7 |
 | Live Nation Entertainment | [Media & Sponsorship National Sales Internship](https://salesjobs.now/jobs/media-sponsorship-national-sales-internship-a95747c69577?utm_source=github&utm_medium=sales-internship-list) | Hollywood, CA | $20/hr | Dec 5 |
+| Proofpoint | [Technical Account Manager Intern](https://salesjobs.now/jobs/technical-account-manager-intern-7e500ce53a99?utm_source=github&utm_medium=sales-internship-list) | Pittsburgh, PA |  | Dec 4 |
 | Graybar | [Summer 2027 Intern - Sales](https://salesjobs.now/jobs/summer-2027-intern-sales-b3498c48b252?utm_source=github&utm_medium=sales-internship-list)<br>Juniors graduating December 2027 to May 2028 | Albany, NY | $20.00/hr | Dec 4 |
 | Cumulus Media | [Promotions & Sales Intern](https://salesjobs.now/jobs/promotions-sales-intern-9927e65f2fbd?utm_source=github&utm_medium=sales-internship-list)<br>Current college students or recent graduates | Allentown, PA | $15.00/hr | Dec 4 |
 | GlobalFoundries | [Commercial Onboarding & Enablement Intern (Summer 2027)](https://salesjobs.now/jobs/commercial-onboarding-enablement-intern-summer-2027-0d23e7ef57b6?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students, at least sophomores · GPA 3.0 or higher | Austin, TX | $20–$40/hr | Dec 3 |
@@ -117,6 +116,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Snowflake | [Sales Development Representative Intern (Summer 2027, Atlanta)](https://salesjobs.now/jobs/sales-development-representative-intern-summer-2027-atlanta-41f3a1dd49d2?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate juniors and seniors preferred | Atlanta, GA | $21–$23/hr | Nov 30 |
 | Hewlett Packard Enterprise | [Sales Operations Analyst Intern](https://salesjobs.now/jobs/sales-operations-analyst-intern-c93a8b0f96cf?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students in non-technical majors | Spring, TX | $26–$30/hr | Nov 30 |
 | Airgas | [Sales Intern](https://salesjobs.now/jobs/sales-intern-10334deee785?utm_source=github&utm_medium=sales-internship-list)<br>Third or fourth year students preferred · Starts June · GPA 3.0 or higher | Little Rock, AR |  | Nov 30 |
+| Kunkel & Associates | [Summer 2027 Internship- Transportation Sales (Kansas City)](https://salesjobs.now/jobs/summer-2027-internship-transportation-sales-kansas-city-c565ae79ae85?utm_source=github&utm_medium=sales-internship-list)<br>Housing paid for | Overland Park, KS |  | Nov 26 |
 | IDEMIA Public Security | [Business Development Internship](https://salesjobs.now/jobs/business-development-internship-37671a2e89c0?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors, seniors, master's, recent grads · May 17 to August 6 · GPA 3.0 or higher | Reston, VA | $20/hr | Nov 26 |
 | Heartland Business Systems (HBS) | [Sales Associate - Summer 2027 Internship Program](https://salesjobs.now/jobs/sales-associate-summer-2027-internship-program-a504734352cc?utm_source=github&utm_medium=sales-internship-list)<br>GPA 3.5 or higher | Little Chute, WI |  | Nov 26 |
 | OpenSesame | [Sales Operations Internship - Summer 2027](https://salesjobs.now/jobs/sales-operations-internship-summer-2027-6045b3609b27?utm_source=github&utm_medium=sales-internship-list)<br>Current students or graduates within 12 months · June 17 to August 28 · Apply by February 14 |  | $20/hr | Nov 25 |
@@ -125,7 +125,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Coca-Cola Beverages Northeast | [Sales & Operations Intern - Halfmoon, NY](https://salesjobs.now/jobs/sales-operations-intern-halfmoon-ny-ed3e3636f5fc?utm_source=github&utm_medium=sales-internship-list)<br>UAlbany students; juniors and seniors preferred · Starts May 18, 12 weeks | Albany, NY | $20.00/hr | Nov 25 |
 | Coca-Cola Beverages Northeast | [Sales & Operations Intern - Greenfield, MA](https://salesjobs.now/jobs/sales-operations-intern-greenfield-ma-ad4a800e9dfd?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduates or recent graduates · Starts May 18, 12 weeks | Greenfield, MA | $20.00/hr | Nov 25 |
 | Coca-Cola Beverages Northeast | [Sales & Operations Intern](https://salesjobs.now/jobs/sales-operations-intern-5556af11bb91?utm_source=github&utm_medium=sales-internship-list)<br>Undergrads or recent grads; juniors, seniors preferred · Starts May 18, 12 weeks | Waterford, CT | $20.00/hr | Nov 25 |
-| Coca-Cola Beverages Northeast | [Sales & Operations Intern](https://salesjobs.now/jobs/sales-operations-intern-77b7cbb88e85?utm_source=github&utm_medium=sales-internship-list)<br>Undergrads or recent grads; juniors, seniors preferred · Starts May 18, 12 weeks | Londonderry, NH | $20.00/hr | Nov 25 |
 | Valeo | [Sales Intern (Year-Round)](https://salesjobs.now/jobs/sales-intern-year-round-ff0851b04cf8?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students or recent graduates | Auburn Hills, MI |  | Nov 24 |
 | Hubbell | [2027 Summer Intern: Sales - Columbus, OH](https://salesjobs.now/jobs/2027-summer-intern-sales-columbus-oh-73ee25c0d751?utm_source=github&utm_medium=sales-internship-list)<br>Full-time bachelor's or master's students · May to August, 10 weeks · GPA 3.0 or higher |  | $22.50–$29.00/hr | Nov 24 |
 | Grimco | [Field Sales Intern - Summer 2027](https://salesjobs.now/jobs/field-sales-intern-summer-2027-d404d5f416b1?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors in professional sales · 10 weeks · Housing stipend if relocating | Fenton, MO | $21–$23/hr | Nov 24 |
@@ -273,7 +272,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Shaw Industries | [Commercial Sales Intern](https://salesjobs.now/jobs/commercial-sales-intern-abaef3286627?utm_source=github&utm_medium=sales-internship-list)<br>Rising college seniors · 8 weeks · Housing provided | Cartersville, GA |  | Sep 10 |
 | Packaging Corporation of America | [Sales Summer Intern - Dallas, TX](https://salesjobs.now/jobs/sales-summer-intern-dallas-tx-1e84c464ea80?utm_source=github&utm_medium=sales-internship-list)<br>Students who have completed freshman year · May to August, 13 weeks · GPA 3.0 or higher | Plano, TX |  | Sep 10 |
 | L3Harris | [Intern, Central Sales](https://salesjobs.now/jobs/intern-central-sales-53eaad803cc1?utm_source=github&utm_medium=sales-internship-list) | Rochester, NY | $18.50–$36.50/hr | Sep 10 |
-| Kunkel & Associates | [Summer 2027 Internship- Transportation Sales (Kansas City)](https://salesjobs.now/jobs/summer-2027-internship-transportation-sales-kansas-city-c565ae79ae85?utm_source=github&utm_medium=sales-internship-list)<br>Housing paid for | Overland Park, KS |  | Sep 10 |
 | Kunkel & Associates | [Summer 2027 Internship - Sales Internship](https://salesjobs.now/jobs/summer-2027-internship-sales-internship-f2feffa41d4a?utm_source=github&utm_medium=sales-internship-list)<br>Housing paid for | Dubuque, IA |  | Sep 10 |
 | Hutchinson | [Sales Intern](https://salesjobs.now/jobs/sales-intern-1760f1ceb352?utm_source=github&utm_medium=sales-internship-list)<br>Current students or recent graduates | Auburn Hills, MI |  | Sep 9 |
 | Equipment & Controls (ECI) | [Inside Sales Engineer Intern](https://salesjobs.now/jobs/inside-sales-engineer-intern-bc5f8710a1f3?utm_source=github&utm_medium=sales-internship-list)<br>Engineering bachelor's students · GPA 2.8 or higher | Lawrence, PA |  | Sep 9 |

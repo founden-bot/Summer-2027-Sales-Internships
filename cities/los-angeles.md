@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Los Angeles: summer and spring 2027"
-description: "15 open sales internships in and around Los Angeles, at Aerotek, Keysight, Celsius and others. Updated every day."
+description: "14 open sales internships in and around Los Angeles, at Aerotek, Keysight, Cushman & Wakefield and others. Updated every day."
 ---
 
 # Sales internships in Los Angeles: summer and spring 2027
 
-**15 open at 10 companies, newest first. Updated Dec 29, 2026.**
+**14 open at 9 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Los Angeles on SalesJobs.Now](https://salesjobs.now/los-angeles-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,7 +13,6 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Celsius | [Field Sales Intern - Los Angeles](https://salesjobs.now/jobs/field-sales-intern-los-angeles-8a57f4a0ae86?utm_source=github&utm_medium=sales-internship-list) | Los Angeles, CA | $22/hr | Dec 28 |
 | Cushman & Wakefield | [EIC CM Investment Sales Intern](https://salesjobs.now/jobs/eic-cm-investment-sales-intern-e04210793496?utm_source=github&utm_medium=sales-internship-list) | Los Angeles, CA | $19.55–$23/hr | Dec 23 |
 | Live Nation Entertainment | [Brand Partnerships Intern](https://salesjobs.now/jobs/brand-partnerships-intern-19b70c8f50d3?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors, seniors, or master's students/grads | Beverly Hills, CA | $18.47–$20.00/hr | Dec 15 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-c5f102faaa45?utm_source=github&utm_medium=sales-internship-list)<br>Current undergraduate students | Irvine, CA |  | Nov 30 |

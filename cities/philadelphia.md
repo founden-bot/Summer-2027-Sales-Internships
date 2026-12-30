@@ -5,7 +5,7 @@ description: "10 open sales internships in and around Philadelphia, at Campbell'
 
 # Sales internships in Philadelphia: summer and spring 2027
 
-**10 open at 8 companies, newest first. Updated Dec 29, 2026.**
+**10 open at 8 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Philadelphia on SalesJobs.Now](https://salesjobs.now/philadelphia-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

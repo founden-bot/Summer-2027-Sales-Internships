@@ -5,7 +5,7 @@ description: "53 open revenue operations internships, at CHS, 3M, CLEAR and othe
 
 # Revenue operations internships: summer and spring 2027
 
-**53 open at 45 companies, newest first. Updated Dec 29, 2026.**
+**53 open at 45 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -30,8 +30,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Micron | [Intern - Sales Operations AI](https://salesjobs.now/jobs/intern-sales-operations-ai-5f184de9b535?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or master's students graduating September 2027+ | Boise, ID |  | Dec 2 |
 | iHeartMedia | [Sales Research Insights Intern](https://salesjobs.now/jobs/sales-research-insights-intern-d369166bd5ef?utm_source=github&utm_medium=sales-internship-list)<br>June 8 to July 30 | New York, NY | $17.00/hr | Dec 1 |
 | iHeartMedia | [Go-To-Market Strategy Summer Intern](https://salesjobs.now/jobs/go-to-market-strategy-summer-intern-c84ccd445259?utm_source=github&utm_medium=sales-internship-list)<br>June 8 to July 30 | New York, NY | $17.00/hr | Dec 1 |
+| The Hershey Company | [Intern Sales Strategy & Planning (Summer 2027)](https://salesjobs.now/jobs/intern-sales-strategy-planning-summer-2027-b2e33aed6c11?utm_source=github&utm_medium=sales-internship-list)<br>Students done with sophomore year before starting · No visa sponsorship · GPA 3.0 or higher | Hershey, PA |  | Dec 1 |
 | Jackson Healthcare | [Sales Operations Intern](https://salesjobs.now/jobs/sales-operations-intern-82747ed9d27d?utm_source=github&utm_medium=sales-internship-list)<br>Third- or fourth-year college students | Alpharetta-Georgia, GA |  | Dec 1 |
-| The Hershey Company | [Intern Sales Strategy & Planning (Summer 2027)](https://salesjobs.now/jobs/intern-sales-strategy-planning-summer-2027-b2e33aed6c11?utm_source=github&utm_medium=sales-internship-list)<br>Students done with sophomore year before starting · No visa sponsorship · GPA 3.0 or higher | Hershey, PA |  | Nov 30 |
 | Hewlett Packard Enterprise | [Sales Operations Analyst Intern](https://salesjobs.now/jobs/sales-operations-analyst-intern-c93a8b0f96cf?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students in non-technical majors | Spring, TX | $26–$30/hr | Nov 30 |
 | OpenSesame | [Sales Operations Internship - Summer 2027](https://salesjobs.now/jobs/sales-operations-internship-summer-2027-6045b3609b27?utm_source=github&utm_medium=sales-internship-list)<br>Current students or graduates within 12 months · June 17 to August 28 · Apply by February 14 |  | $20/hr | Nov 25 |
 | Barracuda Networks | [Sales Enablement Intern](https://salesjobs.now/jobs/sales-enablement-intern-a33dd2a7dc15?utm_source=github&utm_medium=sales-internship-list)<br>June to August · No visa sponsorship | Alpharetta, GA |  | Nov 23 |

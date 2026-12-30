@@ -1,11 +1,11 @@
 ---
 title: "Industrial and distribution sales internships: summer and spring 2027"
-description: "341 open industrial and distribution sales internships, at United Rentals, Trane Technologies, Sherwin-Williams and others. Updated every day."
+description: "342 open industrial and distribution sales internships, at United Rentals, Trane Technologies, Sherwin-Williams and others. Updated every day."
 ---
 
 # Industrial and distribution sales internships: summer and spring 2027
 
-**341 open at 83 companies, newest first. Updated Dec 29, 2026.**
+**342 open at 83 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| United Rentals | [Sales Intern - Paid](https://salesjobs.now/jobs/sales-intern-paid-189d336246e9?utm_source=github&utm_medium=sales-internship-list) | Westlake, LA |  | Dec 29 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-acef337d0c4e?utm_source=github&utm_medium=sales-internship-list) | Santa Barbara, CA |  | Dec 29 |
 | Hydrite | [Technical Sales Intern](https://salesjobs.now/jobs/technical-sales-intern-94fd4ecdb794?utm_source=github&utm_medium=sales-internship-list)<br>June to August | Cleveland, OH |  | Dec 28 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-f2d75b9338a5?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | Chicago, IL | $22/hr | Dec 23 |
@@ -35,10 +36,10 @@ Every job here was still on its company's own careers page at our last reading, 
 | Honeywell | [Sales- Summer 2027 Intern](https://salesjobs.now/jobs/sales-summer-2027-intern-b75ce825a57c?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 or later · Apply by March 31 · No visa sponsorship · GPA 3.0 or higher · Relocation help and short-term housing |  | $20.00–$41.50/hr | Dec 16 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-0721a43a7607?utm_source=github&utm_medium=sales-internship-list)<br>Completed sophomore year, or December 2026 graduates · May 17 to December 10 · No visa sponsorship · Money for moving | Phoenix, AZ | $17.45–$22.50/hr | Dec 16 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-96c91bba05d4?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and up, or December 2026 graduates · May 17 to December 10 · No visa sponsorship · Money for moving | Charleston, SC | $16.10–$20.75/hr | Dec 16 |
-| Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-b1bc9e598734?utm_source=github&utm_medium=sales-internship-list)<br>Juniors, seniors, or December 2026 graduates · May 17 to December 10 · No visa sponsorship · Money for moving | Houston, TX | $17.75–$22.90/hr | Dec 16 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-eda3d7a16d85?utm_source=github&utm_medium=sales-internship-list)<br>Done with sophomore year, or December 2026 graduates · May 17 to December 10 · No visa sponsorship · Money for moving, some positions | Dallas, TX | $17.55–$22.60/hr | Dec 16 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-6bb8c1182869?utm_source=github&utm_medium=sales-internship-list)<br>Completed sophomore year, or December 2026 graduates · May 17 to December 10 · No visa sponsorship · Money for moving | Brookings, SD | $15.50–$20.00/hr | Dec 16 |
 | Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-e576805e9285?utm_source=github&utm_medium=sales-internship-list)<br>December 2026 grads, students past sophomore year · May 17 to December 10 · No visa sponsorship · Money for moving | Tallahassee, FL | $15.35–$19.75/hr | Dec 16 |
+| Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-b1bc9e598734?utm_source=github&utm_medium=sales-internship-list)<br>Juniors, seniors, or December 2026 graduates · May 17 to December 10 · No visa sponsorship · Money for moving | Houston, TX | $17.75–$22.90/hr | Dec 16 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-09a2c3dd28b8?utm_source=github&utm_medium=sales-internship-list)<br>Students in sales or related majors | Dekalb, IL | $20.45–$30.70/hr | Dec 15 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-567a753fa208?utm_source=github&utm_medium=sales-internship-list)<br>Students in sales or related majors | Elk Grove Vlg, IL | $20.45–$30.70/hr | Dec 15 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-623f86a00155?utm_source=github&utm_medium=sales-internship-list)<br>Students in sales or related majors | New Jersey | $20.45–$30.70/hr | Dec 15 |

@@ -5,7 +5,7 @@ description: "39 open sales internships at Trane Technologies. Updated every day
 
 # Trane Technologies: sales internships (2027)
 
-**39 open, newest first. Updated Dec 29, 2026.**
+**39 open, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Trane Technologies on SalesJobs.Now](https://salesjobs.now/platforms/trane-technologies?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

@@ -1,11 +1,11 @@
 ---
 title: "Tech sales internships: summer and spring 2027"
-description: "94 open tech sales internships, at Hewlett Packard Enterprise, Palo Alto Networks, Barracuda Networks and others. Updated every day."
+description: "95 open tech sales internships, at Hewlett Packard Enterprise, Palo Alto Networks, Barracuda Networks and others. Updated every day."
 ---
 
 # Tech sales internships: summer and spring 2027
 
-**94 open at 59 companies, newest first. Updated Dec 29, 2026.**
+**95 open at 59 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -36,6 +36,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | CrowdStrike | [Customer Success Launch Intern - TAM (Summer 2027)](https://salesjobs.now/jobs/customer-success-launch-intern-tam-summer-2027-2f5fbcd0729d?utm_source=github&utm_medium=sales-internship-list)<br>Freshmen and sophomores graduating 2029, 2030 · June 2 to September 3 | Arlington, VA | $22–$30/hr | Dec 8 |
 | Proofpoint | [Services Sales Operations Intern](https://salesjobs.now/jobs/services-sales-operations-intern-009d79680f06?utm_source=github&utm_medium=sales-internship-list)<br>12 weeks | Sunnyvale, CA |  | Dec 7 |
 | Proofpoint | [Customer Success Manager Intern](https://salesjobs.now/jobs/customer-success-manager-intern-bee80b93581d?utm_source=github&utm_medium=sales-internship-list)<br>12 weeks | Draper, UT |  | Dec 7 |
+| Proofpoint | [Technical Account Manager Intern](https://salesjobs.now/jobs/technical-account-manager-intern-7e500ce53a99?utm_source=github&utm_medium=sales-internship-list) | Pittsburgh, PA |  | Dec 4 |
 | GlobalFoundries | [Commercial Onboarding & Enablement Intern (Summer 2027)](https://salesjobs.now/jobs/commercial-onboarding-enablement-intern-summer-2027-0d23e7ef57b6?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students, at least sophomores · GPA 3.0 or higher | Austin, TX | $20–$40/hr | Dec 3 |
 | Docusign | [Sales Compensation Intern - Business Process Agentification & Reporting Analytics](https://salesjobs.now/jobs/sales-compensation-intern-business-process-agentification-reporting-analytics-485d619f65ac?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2027 or May/June 2028 · No visa sponsorship | San Francisco, CA | $22–$28/hr | Dec 3 |
 | Micron | [Intern - Sales Operations AI](https://salesjobs.now/jobs/intern-sales-operations-ai-5f184de9b535?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or master's students graduating September 2027+ | Boise, ID |  | Dec 2 |

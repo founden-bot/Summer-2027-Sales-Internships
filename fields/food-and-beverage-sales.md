@@ -1,11 +1,11 @@
 ---
 title: "Food and beverage sales internships: summer and spring 2027"
-description: "19 open food and beverage sales internships, at Celsius, Keurig Dr Pepper, Campbell's and others. Updated every day."
+description: "15 open food and beverage sales internships, at Keurig Dr Pepper, Campbell's, Celsius and others. Updated every day."
 ---
 
 # Food and beverage sales internships: summer and spring 2027
 
-**19 open at 10 companies, newest first. Updated Dec 29, 2026.**
+**15 open at 10 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,15 +13,11 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Celsius | [Field Sales Internship - Tampa](https://salesjobs.now/jobs/field-sales-internship-tampa-ae637d189ce7?utm_source=github&utm_medium=sales-internship-list) | Tampa, FL |  | Dec 28 |
 | Celsius | [Field Sales Internship - Philadelphia](https://salesjobs.now/jobs/field-sales-internship-philadelphia-73be4d570432?utm_source=github&utm_medium=sales-internship-list) | Philadelphia, PA | $22/hr | Dec 28 |
 | Celsius | [Field Sales Internship - Dallas](https://salesjobs.now/jobs/field-sales-internship-dallas-b8c3e66677b4?utm_source=github&utm_medium=sales-internship-list) | Dallas, TX | $22/hr | Dec 28 |
-| Celsius | [Field Sales Internship - Boca Raton](https://salesjobs.now/jobs/field-sales-internship-boca-raton-c8829ec6ca6f?utm_source=github&utm_medium=sales-internship-list) | Boca Raton, FL | $22/hr | Dec 28 |
-| Celsius | [Field Sales Intern - Los Angeles](https://salesjobs.now/jobs/field-sales-intern-los-angeles-8a57f4a0ae86?utm_source=github&utm_medium=sales-internship-list) | Los Angeles, CA | $22/hr | Dec 28 |
-| Celsius | [Field Sales Intern - Boston](https://salesjobs.now/jobs/field-sales-intern-boston-9cf6a6126d4a?utm_source=github&utm_medium=sales-internship-list) | Boston, MA | $22/hr | Dec 28 |
 | Red Bull | [2027 Internship, Summer - Sales and Service](https://salesjobs.now/jobs/2027-internship-summer-sales-and-service-4cb126b44387?utm_source=github&utm_medium=sales-internship-list)<br>College students who can receive credit | Harrison, NJ |  | Dec 15 |
 | Mars | [Summer 2027 Mars Snacking Sales Internship](https://salesjobs.now/jobs/summer-2027-mars-snacking-sales-internship-6d1f69bf3ad0?utm_source=github&utm_medium=sales-internship-list)<br>Students in their last summer before graduating · 10 weeks · No visa sponsorship | Chicago, IL |  | Dec 9 |
-| The Hershey Company | [Intern Sales Strategy & Planning (Summer 2027)](https://salesjobs.now/jobs/intern-sales-strategy-planning-summer-2027-b2e33aed6c11?utm_source=github&utm_medium=sales-internship-list)<br>Students done with sophomore year before starting · No visa sponsorship · GPA 3.0 or higher | Hershey, PA |  | Nov 30 |
+| The Hershey Company | [Intern Sales Strategy & Planning (Summer 2027)](https://salesjobs.now/jobs/intern-sales-strategy-planning-summer-2027-b2e33aed6c11?utm_source=github&utm_medium=sales-internship-list)<br>Students done with sophomore year before starting · No visa sponsorship · GPA 3.0 or higher | Hershey, PA |  | Dec 1 |
 | Gordon Food Service | [Sales Intern](https://salesjobs.now/jobs/sales-intern-8fe2c7d394ca?utm_source=github&utm_medium=sales-internship-list)<br>Louisville or Spalding students, seniors preferred · 10 weeks | Shepherdsville, KY | $20.22/hr | Nov 11 |
 | J.M. Smucker | [Field Sales Intern (Sacramento, CA) - Summer 2027](https://salesjobs.now/jobs/field-sales-intern-sacramento-ca-summer-2027-26591b1665e8?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors | Sacramento, CA | $19–$23/hr | Nov 9 |
 | Campbell's | [Field Sales Intern](https://salesjobs.now/jobs/field-sales-intern-ed1f64512c66?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors and final-year MBA/graduate students · No visa sponsorship | Camden, NJ |  | Nov 4 |
