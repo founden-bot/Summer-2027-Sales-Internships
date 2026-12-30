@@ -73,7 +73,7 @@
    "fields": [
     "industrial and distribution sales"
    ],
-   "kind": "sales-engineering",
+   "kind": "sales-development",
    "pay": null,
    "season": "Summer 2027",
    "posted": "2026-12-28",
@@ -778,6 +778,34 @@
    "company": "United Rentals",
    "title": "Sales Intern (Paid)",
    "places": [
+    "Ohio"
+   ],
+   "states": [
+    "OH"
+   ],
+   "cities": [
+    "Columbus"
+   ],
+   "fields": [
+    "construction sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-18",
+   "url": "https://salesjobs.now/jobs/sales-intern-paid-53b68e0a68f6?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Sales or related majors"
+   ],
+   "terms": {
+    "who": "Sales or related majors"
+   }
+  },
+  {
+   "company": "United Rentals",
+   "title": "Sales Intern (Paid)",
+   "places": [
     "Cedar Rapids, IA"
    ],
    "states": [
@@ -872,34 +900,6 @@
    ],
    "terms": {
     "who": "Students in sales or related majors"
-   }
-  },
-  {
-   "company": "United Rentals",
-   "title": "Sales Intern (Paid)",
-   "places": [
-    "Ohio"
-   ],
-   "states": [
-    "OH"
-   ],
-   "cities": [
-    "Columbus"
-   ],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-18",
-   "url": "https://salesjobs.now/jobs/sales-intern-paid-53b68e0a68f6?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Sales or related majors"
-   ],
-   "terms": {
-    "who": "Sales or related majors"
    }
   },
   {
@@ -1605,81 +1605,6 @@
    }
   },
   {
-   "company": "Disney",
-   "title": "Ad Sales Internships, Summer 2027",
-   "places": [
-    "New York, NY"
-   ],
-   "states": [
-    "NY"
-   ],
-   "cities": [
-    "New York"
-   ],
-   "fields": [
-    "advertising sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$23/hr",
-   "season": "Summer 2027",
-   "posted": "2026-12-16",
-   "url": "https://salesjobs.now/jobs/ad-sales-internships-summer-2027-7d659a1db960?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "College students; juniors and seniors preferred",
-    "June 7 to August 13",
-    "No visa sponsorship"
-   ],
-   "terms": {
-    "end": "2027-08-13",
-    "who": "College students; juniors and seniors preferred",
-    "visa": "no",
-    "start": "2027-06-07",
-    "years": [
-     "junior",
-     "senior"
-    ]
-   }
-  },
-  {
-   "company": "Daktronics",
-   "title": "Sales Intern",
-   "places": [
-    "Phoenix, AZ"
-   ],
-   "states": [
-    "AZ"
-   ],
-   "cities": [
-    "Phoenix"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$17.45–$22.50/hr",
-   "season": "Summer 2027",
-   "posted": "2026-12-16",
-   "url": "https://salesjobs.now/jobs/sales-intern-0721a43a7607?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Completed sophomore year, or December 2026 graduates",
-    "May 17 to December 10",
-    "No visa sponsorship",
-    "Money for moving"
-   ],
-   "terms": {
-    "end": "2027-12-10",
-    "who": "Completed sophomore year, or December 2026 graduates",
-    "visa": "no",
-    "start": "2027-05-17",
-    "years": [
-     "sophomore",
-     "junior",
-     "senior"
-    ],
-    "housing": "Money for moving"
-   }
-  },
-  {
    "company": "Daktronics",
    "title": "Sales Intern",
    "places": [
@@ -1867,6 +1792,45 @@
    }
   },
   {
+   "company": "Daktronics",
+   "title": "Sales Intern",
+   "places": [
+    "Phoenix, AZ"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "cities": [
+    "Phoenix"
+   ],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": "$17.45–$22.50/hr",
+   "season": "Summer 2027",
+   "posted": "2026-12-16",
+   "url": "https://salesjobs.now/jobs/sales-intern-0721a43a7607?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Completed sophomore year, or December 2026 graduates",
+    "May 17 to December 10",
+    "No visa sponsorship",
+    "Money for moving"
+   ],
+   "terms": {
+    "end": "2027-12-10",
+    "who": "Completed sophomore year, or December 2026 graduates",
+    "visa": "no",
+    "start": "2027-05-17",
+    "years": [
+     "sophomore",
+     "junior",
+     "senior"
+    ],
+    "housing": "Money for moving"
+   }
+  },
+  {
    "company": "Centric Brands",
    "title": "Sales Intern - Summer 2027 Internship Program",
    "places": [
@@ -1902,6 +1866,58 @@
      "senior"
     ],
     "deadline": "2027-01-08"
+   }
+  },
+  {
+   "company": "United Rentals",
+   "title": "Sales Intern (Paid)",
+   "places": [
+    "Crown Point, IN"
+   ],
+   "states": [
+    "IN"
+   ],
+   "cities": [],
+   "fields": [
+    "construction sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-15",
+   "url": "https://salesjobs.now/jobs/sales-intern-paid-2975300c9db2?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Sales or related majors"
+   ],
+   "terms": {
+    "who": "Sales or related majors"
+   }
+  },
+  {
+   "company": "United Rentals",
+   "title": "Sales Intern (Paid)",
+   "places": [
+    "Channahon, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "cities": [],
+   "fields": [
+    "construction sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": "$20.45–$30.70/hr",
+   "season": null,
+   "posted": "2026-12-15",
+   "url": "https://salesjobs.now/jobs/sales-intern-paid-ab4ccc33b112?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Students in sales or related majors"
+   ],
+   "terms": {
+    "who": "Students in sales or related majors"
    }
   },
   {
@@ -2083,58 +2099,6 @@
    "season": null,
    "posted": "2026-12-15",
    "url": "https://salesjobs.now/jobs/sales-intern-paid-8e832f84aba7?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Students in sales or related majors"
-   ],
-   "terms": {
-    "who": "Students in sales or related majors"
-   }
-  },
-  {
-   "company": "United Rentals",
-   "title": "Sales Intern (Paid)",
-   "places": [
-    "Crown Point, IN"
-   ],
-   "states": [
-    "IN"
-   ],
-   "cities": [],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-15",
-   "url": "https://salesjobs.now/jobs/sales-intern-paid-2975300c9db2?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Sales or related majors"
-   ],
-   "terms": {
-    "who": "Sales or related majors"
-   }
-  },
-  {
-   "company": "United Rentals",
-   "title": "Sales Intern (Paid)",
-   "places": [
-    "Channahon, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "cities": [],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": "$20.45–$30.70/hr",
-   "season": null,
-   "posted": "2026-12-15",
-   "url": "https://salesjobs.now/jobs/sales-intern-paid-ab4ccc33b112?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Students in sales or related majors"
    ],
@@ -2428,42 +2392,6 @@
    "company": "Arrive Logistics",
    "title": "Business Development Internship (Summer 2027)",
    "places": [
-    "Tampa, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [
-    "Tampa"
-   ],
-   "fields": [
-    "logistics sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": "Summer 2027",
-   "posted": "2026-12-14",
-   "url": "https://salesjobs.now/jobs/business-development-internship-summer-2027-729911114da5?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Rising seniors",
-    "May 24 to July 30, 10 weeks"
-   ],
-   "terms": {
-    "end": "2027-07-30",
-    "who": "Rising seniors",
-    "start": "2027-05-24",
-    "weeks": 10,
-    "years": [
-     "junior"
-    ],
-    "deadline": "2026-01-06"
-   }
-  },
-  {
-   "company": "Arrive Logistics",
-   "title": "Business Development Internship (Summer 2027)",
-   "places": [
     "Phoenix, AZ"
    ],
    "states": [
@@ -2495,6 +2423,42 @@
      "junior"
     ],
     "deadline": "2027-01-06"
+   }
+  },
+  {
+   "company": "Arrive Logistics",
+   "title": "Business Development Internship (Summer 2027)",
+   "places": [
+    "Tampa, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "cities": [
+    "Tampa"
+   ],
+   "fields": [
+    "logistics sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": "Summer 2027",
+   "posted": "2026-12-14",
+   "url": "https://salesjobs.now/jobs/business-development-internship-summer-2027-729911114da5?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Rising seniors",
+    "May 24 to July 30, 10 weeks"
+   ],
+   "terms": {
+    "end": "2027-07-30",
+    "who": "Rising seniors",
+    "start": "2027-05-24",
+    "weeks": 10,
+    "years": [
+     "junior"
+    ],
+    "deadline": "2026-01-06"
    }
   },
   {
@@ -2833,6 +2797,36 @@
    "company": "Uline",
    "title": "Outside Sales Internship - Summer 2027",
    "places": [
+    "Youngstown, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "cities": [],
+   "fields": [
+    "logistics sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": "Summer 2027",
+   "posted": "2026-12-10",
+   "url": "https://salesjobs.now/jobs/outside-sales-internship-summer-2027-1b030068ef3f?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "College sophomores and juniors"
+   ],
+   "terms": {
+    "who": "College sophomores and juniors",
+    "years": [
+     "sophomore",
+     "junior"
+    ]
+   }
+  },
+  {
+   "company": "Uline",
+   "title": "Outside Sales Internship - Summer 2027",
+   "places": [
     "Columbus, OH"
    ],
    "states": [
@@ -2882,36 +2876,6 @@
    "season": "Summer 2027",
    "posted": "2026-12-10",
    "url": "https://salesjobs.now/jobs/outside-sales-internship-summer-2027-4aefc86a379b?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "College sophomores and juniors"
-   ],
-   "terms": {
-    "who": "College sophomores and juniors",
-    "years": [
-     "sophomore",
-     "junior"
-    ]
-   }
-  },
-  {
-   "company": "Uline",
-   "title": "Outside Sales Internship - Summer 2027",
-   "places": [
-    "Youngstown, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "cities": [],
-   "fields": [
-    "logistics sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": "Summer 2027",
-   "posted": "2026-12-10",
-   "url": "https://salesjobs.now/jobs/outside-sales-internship-summer-2027-1b030068ef3f?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "College sophomores and juniors"
    ],
@@ -4085,34 +4049,6 @@
    "company": "United Rentals",
    "title": "Sales Intern (Paid)",
    "places": [
-    "Wichita, KS"
-   ],
-   "states": [
-    "KS"
-   ],
-   "cities": [
-    "Wichita"
-   ],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-04",
-   "url": "https://salesjobs.now/jobs/sales-intern-paid-6b00970f1ed4?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Sales or related majors"
-   ],
-   "terms": {
-    "who": "Sales or related majors"
-   }
-  },
-  {
-   "company": "United Rentals",
-   "title": "Sales Intern (Paid)",
-   "places": [
     "Bladensburg, MD"
    ],
    "states": [
@@ -4208,6 +4144,34 @@
    "season": null,
    "posted": "2026-12-04",
    "url": "https://salesjobs.now/jobs/sales-intern-paid-11f98dbc7828?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "United Rentals",
+   "title": "Sales Intern (Paid)",
+   "places": [
+    "Wichita, KS"
+   ],
+   "states": [
+    "KS"
+   ],
+   "cities": [
+    "Wichita"
+   ],
+   "fields": [
+    "construction sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-04",
+   "url": "https://salesjobs.now/jobs/sales-intern-paid-6b00970f1ed4?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Sales or related majors"
+   ],
+   "terms": {
+    "who": "Sales or related majors"
+   }
   },
   {
    "company": "Proofpoint",
@@ -4472,34 +4436,6 @@
    "company": "United Rentals",
    "title": "Sales Intern (Paid)",
    "places": [
-    "Perrysburg, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "cities": [
-    "Toledo"
-   ],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-02",
-   "url": "https://salesjobs.now/jobs/sales-intern-paid-403e88f05840?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Sales or related majors"
-   ],
-   "terms": {
-    "who": "Sales or related majors"
-   }
-  },
-  {
-   "company": "United Rentals",
-   "title": "Sales Intern (Paid)",
-   "places": [
     "Grand Rapids, MI"
    ],
    "states": [
@@ -4625,6 +4561,34 @@
    "season": null,
    "posted": "2026-12-02",
    "url": "https://salesjobs.now/jobs/sales-intern-paid-bd91189d23bb?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Sales or related majors"
+   ],
+   "terms": {
+    "who": "Sales or related majors"
+   }
+  },
+  {
+   "company": "United Rentals",
+   "title": "Sales Intern (Paid)",
+   "places": [
+    "Perrysburg, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "cities": [
+    "Toledo"
+   ],
+   "fields": [
+    "construction sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-02",
+   "url": "https://salesjobs.now/jobs/sales-intern-paid-403e88f05840?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Sales or related majors"
    ],
@@ -5555,6 +5519,31 @@
    }
   },
   {
+   "company": "Kunkel & Associates",
+   "title": "Summer 2027 Internship - Sales Internship",
+   "places": [
+    "Dubuque, IA"
+   ],
+   "states": [
+    "IA"
+   ],
+   "cities": [],
+   "fields": [
+    "insurance sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": "Summer 2027",
+   "posted": "2026-11-26",
+   "url": "https://salesjobs.now/jobs/summer-2027-internship-sales-internship-f2feffa41d4a?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Housing paid for"
+   ],
+   "terms": {
+    "housing": "Housing paid for"
+   }
+  },
+  {
    "company": "IDEMIA Public Security",
    "title": "Business Development Internship",
    "places": [
@@ -6066,6 +6055,41 @@
    "pay": "$21–$23/hr",
    "season": "Summer 2027",
    "posted": "2026-11-24",
+   "url": "https://salesjobs.now/jobs/field-sales-intern-summer-2027-fa147a94f7a4?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Rising juniors and seniors in professional sales",
+    "10 weeks",
+    "Housing stipend if relocating"
+   ],
+   "terms": {
+    "who": "Rising juniors and seniors in professional sales",
+    "weeks": 10,
+    "years": [
+     "sophomore",
+     "junior"
+    ],
+    "housing": "Housing stipend if relocating"
+   }
+  },
+  {
+   "company": "Grimco",
+   "title": "Field Sales Intern - Summer 2027",
+   "places": [
+    "Fenton, MO"
+   ],
+   "states": [
+    "MO"
+   ],
+   "cities": [
+    "St. Louis"
+   ],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": "$21–$23/hr",
+   "season": "Summer 2027",
+   "posted": "2026-11-24",
    "url": "https://salesjobs.now/jobs/field-sales-intern-summer-2027-aad4e8e25da9?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Rising juniors and seniors in professional sales",
@@ -6223,41 +6247,6 @@
    }
   },
   {
-   "company": "Grimco",
-   "title": "Field Sales Intern - Summer 2027",
-   "places": [
-    "Fenton, MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "cities": [
-    "St. Louis"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$21–$23/hr",
-   "season": "Summer 2027",
-   "posted": "2026-11-24",
-   "url": "https://salesjobs.now/jobs/field-sales-intern-summer-2027-fa147a94f7a4?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Rising juniors and seniors in professional sales",
-    "10 weeks",
-    "Housing stipend if relocating"
-   ],
-   "terms": {
-    "who": "Rising juniors and seniors in professional sales",
-    "weeks": 10,
-    "years": [
-     "sophomore",
-     "junior"
-    ],
-    "housing": "Housing stipend if relocating"
-   }
-  },
-  {
    "company": "Fortive",
    "title": "Channel Sales Intern",
    "places": [
@@ -6368,37 +6357,6 @@
    "company": "Barracuda Networks",
    "title": "Sales Renewals Intern",
    "places": [
-    "Alpharetta, GA"
-   ],
-   "states": [
-    "GA"
-   ],
-   "cities": [
-    "Atlanta"
-   ],
-   "fields": [
-    "tech sales",
-    "cybersecurity sales"
-   ],
-   "kind": "account-management",
-   "pay": null,
-   "season": "Summer 2027",
-   "posted": "2026-11-23",
-   "url": "https://salesjobs.now/jobs/sales-renewals-intern-be8c0cc65a49?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Current college students",
-    "June to August"
-   ],
-   "terms": {
-    "end": "2027-08",
-    "who": "Current college students",
-    "start": "2027-06"
-   }
-  },
-  {
-   "company": "Barracuda Networks",
-   "title": "Sales Renewals Intern",
-   "places": [
     "Campbell, CA"
    ],
    "states": [
@@ -6423,6 +6381,37 @@
    "terms": {
     "end": "2027-08",
     "visa": "no",
+    "start": "2027-06"
+   }
+  },
+  {
+   "company": "Barracuda Networks",
+   "title": "Sales Renewals Intern",
+   "places": [
+    "Alpharetta, GA"
+   ],
+   "states": [
+    "GA"
+   ],
+   "cities": [
+    "Atlanta"
+   ],
+   "fields": [
+    "tech sales",
+    "cybersecurity sales"
+   ],
+   "kind": "account-management",
+   "pay": null,
+   "season": "Summer 2027",
+   "posted": "2026-11-23",
+   "url": "https://salesjobs.now/jobs/sales-renewals-intern-be8c0cc65a49?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Current college students",
+    "June to August"
+   ],
+   "terms": {
+    "end": "2027-08",
+    "who": "Current college students",
     "start": "2027-06"
    }
   },
@@ -7783,20 +7772,20 @@
    "company": "Xometry",
    "title": "Sales Intern",
    "places": [
-    "Lexington, KY"
+    "North Bethesda, MD"
    ],
    "states": [
-    "KY"
+    "MD"
    ],
    "cities": [
-    "Lexington"
+    "Washington DC"
    ],
    "fields": [],
    "kind": "sales-development",
    "pay": "$22.00/hr",
    "season": "Summer 2027",
    "posted": "2026-11-16",
-   "url": "https://salesjobs.now/jobs/sales-intern-2355ade72bb7?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/sales-intern-853f6cbdb275?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Graduating December 2027 or May 2028",
     "June 7 to August 13",
@@ -7816,20 +7805,20 @@
    "company": "Xometry",
    "title": "Sales Intern",
    "places": [
-    "North Bethesda, MD"
+    "Lexington, KY"
    ],
    "states": [
-    "MD"
+    "KY"
    ],
    "cities": [
-    "Washington DC"
+    "Lexington"
    ],
    "fields": [],
    "kind": "sales-development",
    "pay": "$22.00/hr",
    "season": "Summer 2027",
    "posted": "2026-11-16",
-   "url": "https://salesjobs.now/jobs/sales-intern-853f6cbdb275?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/sales-intern-2355ade72bb7?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Graduating December 2027 or May 2028",
     "June 7 to August 13",
@@ -8092,6 +8081,34 @@
    "company": "United Rentals",
    "title": "Sales Intern (Paid)",
    "places": [
+    "New Orleans, LA"
+   ],
+   "states": [
+    "LA"
+   ],
+   "cities": [
+    "New Orleans"
+   ],
+   "fields": [
+    "construction sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-13",
+   "url": "https://salesjobs.now/jobs/sales-intern-paid-d7202a1c6e9b?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Sales or related majors"
+   ],
+   "terms": {
+    "who": "Sales or related majors"
+   }
+  },
+  {
+   "company": "United Rentals",
+   "title": "Sales Intern (Paid)",
+   "places": [
     "San Antonio, TX"
    ],
    "states": [
@@ -8163,34 +8180,6 @@
    "season": null,
    "posted": "2026-11-13",
    "url": "https://salesjobs.now/jobs/sales-intern-paid-b28111b4ad5e?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Sales or related majors"
-   ],
-   "terms": {
-    "who": "Sales or related majors"
-   }
-  },
-  {
-   "company": "United Rentals",
-   "title": "Sales Intern (Paid)",
-   "places": [
-    "New Orleans, LA"
-   ],
-   "states": [
-    "LA"
-   ],
-   "cities": [
-    "New Orleans"
-   ],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-13",
-   "url": "https://salesjobs.now/jobs/sales-intern-paid-d7202a1c6e9b?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Sales or related majors"
    ],
@@ -12735,6 +12724,432 @@
    "company": "Aerotek",
    "title": "Sales Internship",
    "places": [
+    "Farmington, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "cities": [
+    "Hartford"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": "$19.23/hr",
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-802544ccfb0c?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "College students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "College students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
+    "Columbia, MD"
+   ],
+   "states": [
+    "MD"
+   ],
+   "cities": [
+    "Baltimore"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": "$19.23/hr",
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-5d48fd83ee85?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "College students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "College students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
+    "San Antonio, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "cities": [
+    "San Antonio"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": "$19.23/hr",
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-82d263fb022c?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "College students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "College students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
+    "Rochester, NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "cities": [
+    "Rochester"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": "$19.23/hr",
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-f9c0dab9e938?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Current students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "Current students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
+    "Everett, WA"
+   ],
+   "states": [
+    "WA"
+   ],
+   "cities": [
+    "Seattle"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": "$24.04/hr",
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-1d7835330ec1?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Current students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "Current students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
+    "Austin, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "cities": [
+    "Austin"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": "$19.23/hr",
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-20d52227d757?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "College students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "College students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
+    "Vancouver, WA"
+   ],
+   "states": [
+    "WA"
+   ],
+   "cities": [
+    "Portland"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": "$19.23/hr",
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-37e33a677b8f?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "College students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "College students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
+    "Plains, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "cities": [],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-4b1de1be6671?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "College students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "College students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
+    "Beaverton, OR"
+   ],
+   "states": [
+    "OR"
+   ],
+   "cities": [
+    "Portland"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": "$19.23/hr",
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-6065716d80b3?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Current students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "Current students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
+    "Bethlehem, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "cities": [
+    "Allentown"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-8514b4f289fc?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Current students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "Current students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
+    "Woburn, MA"
+   ],
+   "states": [
+    "MA"
+   ],
+   "cities": [
+    "Boston"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": "$24.04/hr",
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-9753d9d401ad?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Current students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "Current students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
+    "Spokane Valley, WA"
+   ],
+   "states": [
+    "WA"
+   ],
+   "cities": [
+    "Spokane"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": "$19.23/hr",
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-a332c7fc9c88?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "College students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "College students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
+    "Wichita, KS"
+   ],
+   "states": [
+    "KS"
+   ],
+   "cities": [
+    "Wichita"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-bc41916a0ba2?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Current students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "Current students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
+    "York, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "cities": [],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-cec291fc14ee?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "College students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "College students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
+    "Pittsburgh, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "cities": [
+    "Pittsburgh"
+   ],
+   "fields": [],
+   "kind": "sales-development",
+   "pay": "$19.23/hr",
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-de498c77fbff?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "College students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "College students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
+    "Portland, ME"
+   ],
+   "states": [
+    "ME"
+   ],
+   "cities": [],
+   "fields": [],
+   "kind": "account-executive",
+   "pay": "$19.23/hr",
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-a3470d7b4511?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Current students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "Current students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
     "Tempe, AZ"
    ],
    "states": [
@@ -13013,58 +13428,6 @@
    "season": null,
    "posted": "2026-11-10",
    "url": "https://salesjobs.now/jobs/sales-internship-dc2656d9cf56?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Current students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "Current students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "Portland, ME"
-   ],
-   "states": [
-    "ME"
-   ],
-   "cities": [],
-   "fields": [],
-   "kind": "account-executive",
-   "pay": "$19.23/hr",
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-a3470d7b4511?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Current students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "Current students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "San Diego, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "cities": [
-    "San Diego"
-   ],
-   "fields": [],
-   "kind": "account-executive",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-1b0e29747a6d?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Current students, rising seniors preferred",
     "10 weeks"
@@ -13367,6 +13730,33 @@
    "company": "Aerotek",
    "title": "Sales Internship",
    "places": [
+    "San Diego, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "cities": [
+    "San Diego"
+   ],
+   "fields": [],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/sales-internship-1b0e29747a6d?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Current students, rising seniors preferred",
+    "10 weeks"
+   ],
+   "terms": {
+    "who": "Current students, rising seniors preferred",
+    "weeks": 10
+   }
+  },
+  {
+   "company": "Aerotek",
+   "title": "Sales Internship",
+   "places": [
     "Albuquerque, NM"
    ],
    "states": [
@@ -13497,407 +13887,6 @@
    }
   },
   {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "Farmington, CT"
-   ],
-   "states": [
-    "CT"
-   ],
-   "cities": [
-    "Hartford"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": "$19.23/hr",
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-802544ccfb0c?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "College students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "College students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "Columbia, MD"
-   ],
-   "states": [
-    "MD"
-   ],
-   "cities": [
-    "Baltimore"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": "$19.23/hr",
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-5d48fd83ee85?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "College students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "College students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "San Antonio, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "cities": [
-    "San Antonio"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": "$19.23/hr",
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-82d263fb022c?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "College students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "College students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "Everett, WA"
-   ],
-   "states": [
-    "WA"
-   ],
-   "cities": [
-    "Seattle"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": "$24.04/hr",
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-1d7835330ec1?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Current students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "Current students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "Austin, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "cities": [
-    "Austin"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": "$19.23/hr",
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-20d52227d757?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "College students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "College students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "Vancouver, WA"
-   ],
-   "states": [
-    "WA"
-   ],
-   "cities": [
-    "Portland"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": "$19.23/hr",
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-37e33a677b8f?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "College students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "College students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "Plains, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "cities": [],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-4b1de1be6671?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "College students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "College students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "Beaverton, OR"
-   ],
-   "states": [
-    "OR"
-   ],
-   "cities": [
-    "Portland"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": "$19.23/hr",
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-6065716d80b3?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Current students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "Current students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "Bethlehem, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "cities": [
-    "Allentown"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-8514b4f289fc?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Current students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "Current students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "Woburn, MA"
-   ],
-   "states": [
-    "MA"
-   ],
-   "cities": [
-    "Boston"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": "$24.04/hr",
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-9753d9d401ad?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Current students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "Current students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "Spokane Valley, WA"
-   ],
-   "states": [
-    "WA"
-   ],
-   "cities": [
-    "Spokane"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": "$19.23/hr",
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-a332c7fc9c88?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "College students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "College students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "Wichita, KS"
-   ],
-   "states": [
-    "KS"
-   ],
-   "cities": [
-    "Wichita"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-bc41916a0ba2?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Current students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "Current students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "York, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "cities": [],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-cec291fc14ee?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "College students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "College students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "Pittsburgh, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "cities": [
-    "Pittsburgh"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": "$19.23/hr",
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-de498c77fbff?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "College students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "College students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
-   "company": "Aerotek",
-   "title": "Sales Internship",
-   "places": [
-    "Rochester, NY"
-   ],
-   "states": [
-    "NY"
-   ],
-   "cities": [
-    "Rochester"
-   ],
-   "fields": [],
-   "kind": "sales-development",
-   "pay": "$19.23/hr",
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/sales-internship-f9c0dab9e938?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Current students, rising seniors preferred",
-    "10 weeks"
-   ],
-   "terms": {
-    "who": "Current students, rising seniors preferred",
-    "weeks": 10
-   }
-  },
-  {
    "company": "Vizient",
    "title": "2027 Summer Internship – Data & Digital Sales Operations",
    "places": [
@@ -13976,6 +13965,140 @@
    "company": "United Rentals",
    "title": "Sales Intern (Paid)",
    "places": [
+    "Starkville, MS"
+   ],
+   "states": [
+    "MS"
+   ],
+   "cities": [],
+   "fields": [
+    "construction sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-09",
+   "url": "https://salesjobs.now/jobs/sales-intern-paid-90c769a7b54d?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Sales or related majors"
+   ],
+   "terms": {
+    "who": "Sales or related majors"
+   }
+  },
+  {
+   "company": "United Rentals",
+   "title": "Sales Intern (Paid)",
+   "places": [
+    "Hattiesburg, MS"
+   ],
+   "states": [
+    "MS"
+   ],
+   "cities": [],
+   "fields": [
+    "construction sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-09",
+   "url": "https://salesjobs.now/jobs/sales-intern-paid-36bb694f44a8?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Sales or related majors"
+   ],
+   "terms": {
+    "who": "Sales or related majors"
+   }
+  },
+  {
+   "company": "United Rentals",
+   "title": "Sales Intern (Paid)",
+   "places": [
+    "Orlando, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "cities": [
+    "Orlando"
+   ],
+   "fields": [
+    "construction sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-09",
+   "url": "https://salesjobs.now/jobs/sales-intern-paid-017f8e84135c?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Sales or related majors"
+   ],
+   "terms": {
+    "who": "Sales or related majors"
+   }
+  },
+  {
+   "company": "United Rentals",
+   "title": "Sales Intern (Paid)",
+   "places": [
+    "West Palm Bch, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "cities": [],
+   "fields": [
+    "construction sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-09",
+   "url": "https://salesjobs.now/jobs/sales-intern-paid-6e3736fcf879?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Sales or related majors"
+   ],
+   "terms": {
+    "who": "Sales or related majors"
+   }
+  },
+  {
+   "company": "United Rentals",
+   "title": "Sales Intern (Paid)",
+   "places": [
+    "Knoxville, TN"
+   ],
+   "states": [
+    "TN"
+   ],
+   "cities": [
+    "Knoxville"
+   ],
+   "fields": [
+    "construction sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-09",
+   "url": "https://salesjobs.now/jobs/sales-intern-paid-aba66453af80?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Sales or related majors"
+   ],
+   "terms": {
+    "who": "Sales or related majors"
+   }
+  },
+  {
+   "company": "United Rentals",
+   "title": "Sales Intern (Paid)",
+   "places": [
     "Mobile, AL"
    ],
    "states": [
@@ -14047,140 +14170,6 @@
    "season": null,
    "posted": "2026-11-09",
    "url": "https://salesjobs.now/jobs/sales-intern-paid-1090469a0ac4?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Sales or related majors"
-   ],
-   "terms": {
-    "who": "Sales or related majors"
-   }
-  },
-  {
-   "company": "United Rentals",
-   "title": "Sales Intern (Paid)",
-   "places": [
-    "Knoxville, TN"
-   ],
-   "states": [
-    "TN"
-   ],
-   "cities": [
-    "Knoxville"
-   ],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-09",
-   "url": "https://salesjobs.now/jobs/sales-intern-paid-aba66453af80?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Sales or related majors"
-   ],
-   "terms": {
-    "who": "Sales or related majors"
-   }
-  },
-  {
-   "company": "United Rentals",
-   "title": "Sales Intern (Paid)",
-   "places": [
-    "Orlando, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [
-    "Orlando"
-   ],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-09",
-   "url": "https://salesjobs.now/jobs/sales-intern-paid-017f8e84135c?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Sales or related majors"
-   ],
-   "terms": {
-    "who": "Sales or related majors"
-   }
-  },
-  {
-   "company": "United Rentals",
-   "title": "Sales Intern (Paid)",
-   "places": [
-    "West Palm Bch, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-09",
-   "url": "https://salesjobs.now/jobs/sales-intern-paid-6e3736fcf879?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Sales or related majors"
-   ],
-   "terms": {
-    "who": "Sales or related majors"
-   }
-  },
-  {
-   "company": "United Rentals",
-   "title": "Sales Intern (Paid)",
-   "places": [
-    "Starkville, MS"
-   ],
-   "states": [
-    "MS"
-   ],
-   "cities": [],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-09",
-   "url": "https://salesjobs.now/jobs/sales-intern-paid-90c769a7b54d?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Sales or related majors"
-   ],
-   "terms": {
-    "who": "Sales or related majors"
-   }
-  },
-  {
-   "company": "United Rentals",
-   "title": "Sales Intern (Paid)",
-   "places": [
-    "Hattiesburg, MS"
-   ],
-   "states": [
-    "MS"
-   ],
-   "cities": [],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-09",
-   "url": "https://salesjobs.now/jobs/sales-intern-paid-36bb694f44a8?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Sales or related majors"
    ],
@@ -14275,6 +14264,23 @@
    "season": null,
    "posted": "2026-11-09",
    "url": "https://salesjobs.now/jobs/sales-and-leadership-internship-00325061307c?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "Steinhafels",
+   "title": "Sales and Leadership Internship",
+   "places": [
+    "Crystal Lake, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "cities": [],
+   "fields": [],
+   "kind": "retail-sales",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-09",
+   "url": "https://salesjobs.now/jobs/sales-and-leadership-internship-a61f1243b666?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Steinhafels",
@@ -14385,23 +14391,6 @@
    "season": null,
    "posted": "2026-11-09",
    "url": "https://salesjobs.now/jobs/sales-and-leadership-internship-fc7403e14aeb?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Steinhafels",
-   "title": "Sales and Leadership Internship",
-   "places": [
-    "Crystal Lake, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "cities": [],
-   "fields": [],
-   "kind": "retail-sales",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-09",
-   "url": "https://salesjobs.now/jobs/sales-and-leadership-internship-a61f1243b666?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Steinhafels",
@@ -15235,25 +15224,6 @@
    "company": "Crane",
    "title": "Inside Sales Engineer Intern",
    "places": [
-    "Saddle Brook, NJ"
-   ],
-   "states": [
-    "NJ"
-   ],
-   "cities": [],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-engineering",
-   "pay": "$25.00/hr",
-   "season": null,
-   "posted": "2026-11-07",
-   "url": "https://salesjobs.now/jobs/inside-sales-engineer-intern-847d3cb0ded2?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Crane",
-   "title": "Inside Sales Engineer Intern",
-   "places": [
     "Marion, NC"
    ],
    "states": [
@@ -15268,6 +15238,25 @@
    "season": null,
    "posted": "2026-11-07",
    "url": "https://salesjobs.now/jobs/inside-sales-engineer-intern-c2816e594615?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "Crane",
+   "title": "Inside Sales Engineer Intern",
+   "places": [
+    "Saddle Brook, NJ"
+   ],
+   "states": [
+    "NJ"
+   ],
+   "cities": [],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-engineering",
+   "pay": "$25.00/hr",
+   "season": null,
+   "posted": "2026-11-07",
+   "url": "https://salesjobs.now/jobs/inside-sales-engineer-intern-847d3cb0ded2?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Crane",
@@ -15886,13 +15875,13 @@
    "company": "KnowBe4",
    "title": "Sales Development Representative Summer Internship (Hybrid)",
    "places": [
-    "Clearwater, FL"
+    "Arlington, VA"
    ],
    "states": [
-    "FL"
+    "VA"
    ],
    "cities": [
-    "Tampa"
+    "Washington DC"
    ],
    "fields": [
     "tech sales",
@@ -15902,7 +15891,7 @@
    "pay": null,
    "season": "Summer 2027",
    "posted": "2026-11-01",
-   "url": "https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Juniors and seniors",
     "May 24 to August 13, 12 weeks"
@@ -15922,13 +15911,13 @@
    "company": "KnowBe4",
    "title": "Sales Development Representative Summer Internship (Hybrid)",
    "places": [
-    "Arlington, VA"
+    "Clearwater, FL"
    ],
    "states": [
-    "VA"
+    "FL"
    ],
    "cities": [
-    "Washington DC"
+    "Tampa"
    ],
    "fields": [
     "tech sales",
@@ -15938,7 +15927,7 @@
    "pay": null,
    "season": "Summer 2027",
    "posted": "2026-11-01",
-   "url": "https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Juniors and seniors",
     "May 24 to August 13, 12 weeks"
@@ -17029,7 +17018,7 @@
    ],
    "cities": [],
    "fields": [],
-   "kind": "sales-development",
+   "kind": "account-executive",
    "pay": "$18–$25/hr",
    "season": "Summer 2027",
    "posted": "2026-10-20",
@@ -18067,33 +18056,6 @@
    "company": "Pepsi Bottling Ventures",
    "title": "Sales Intern",
    "places": [
-    "North Myrtle Beach, SC"
-   ],
-   "states": [
-    "SC"
-   ],
-   "cities": [
-    "Myrtle Beach"
-   ],
-   "fields": [
-    "CPG sales"
-   ],
-   "kind": "account-management",
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-06",
-   "url": "https://salesjobs.now/jobs/sales-intern-2f319150e47c?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "No visa sponsorship"
-   ],
-   "terms": {
-    "visa": "no"
-   }
-  },
-  {
-   "company": "Pepsi Bottling Ventures",
-   "title": "Sales Intern",
-   "places": [
     "Winston-Salem, NC"
    ],
    "states": [
@@ -18110,6 +18072,33 @@
    "season": null,
    "posted": "2026-10-06",
    "url": "https://salesjobs.now/jobs/sales-intern-997dd1dd9984?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "No visa sponsorship"
+   ],
+   "terms": {
+    "visa": "no"
+   }
+  },
+  {
+   "company": "Pepsi Bottling Ventures",
+   "title": "Sales Intern",
+   "places": [
+    "North Myrtle Beach, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "cities": [
+    "Myrtle Beach"
+   ],
+   "fields": [
+    "CPG sales"
+   ],
+   "kind": "account-management",
+   "pay": null,
+   "season": null,
+   "posted": "2026-10-06",
+   "url": "https://salesjobs.now/jobs/sales-intern-2f319150e47c?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "No visa sponsorship"
    ],
@@ -18642,6 +18631,29 @@
      "graduate"
     ]
    }
+  },
+  {
+   "company": "Qualcomm",
+   "title": "Sales & Business Development Internship - Summer 2027",
+   "places": [
+    "San Diego, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "cities": [
+    "San Diego"
+   ],
+   "fields": [
+    "tech sales",
+    "wireless sales",
+    "cloud sales"
+   ],
+   "kind": "sales-development",
+   "pay": "$17–$98/hr",
+   "season": "Summer 2027",
+   "posted": "2026-09-30",
+   "url": "https://salesjobs.now/jobs/sales-business-development-internship-summer-2027-f0a34a1a1cd4?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Keysight",
@@ -19990,31 +20002,6 @@
    "url": "https://salesjobs.now/jobs/intern-central-sales-53eaad803cc1?utm_source=github&utm_medium=sales-internship-list"
   },
   {
-   "company": "Kunkel & Associates",
-   "title": "Summer 2027 Internship - Sales Internship",
-   "places": [
-    "Dubuque, IA"
-   ],
-   "states": [
-    "IA"
-   ],
-   "cities": [],
-   "fields": [
-    "insurance sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": "Summer 2027",
-   "posted": "2026-09-10",
-   "url": "https://salesjobs.now/jobs/summer-2027-internship-sales-internship-f2feffa41d4a?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Housing paid for"
-   ],
-   "terms": {
-    "housing": "Housing paid for"
-   }
-  },
-  {
    "company": "Hutchinson",
    "title": "Sales Intern",
    "places": [
@@ -20675,6 +20662,42 @@
    "company": "Trane Technologies",
    "title": "2027 Technical Sales Intern - Services",
    "places": [
+    "Chesapeake, VA"
+   ],
+   "states": [
+    "VA"
+   ],
+   "cities": [
+    "Virginia Beach"
+   ],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-engineering",
+   "pay": "$21–$30/hr",
+   "season": null,
+   "posted": "2026-08-31",
+   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-services-8426fe5aa264?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Students done with sophomore year by summer",
+    "12 weeks",
+    "No visa sponsorship"
+   ],
+   "terms": {
+    "who": "Students done with sophomore year by summer",
+    "visa": "no",
+    "weeks": 12,
+    "years": [
+     "sophomore",
+     "junior",
+     "graduate"
+    ]
+   }
+  },
+  {
+   "company": "Trane Technologies",
+   "title": "2027 Technical Sales Intern - Services",
+   "places": [
     "King Of Prussia, PA"
    ],
    "states": [
@@ -20712,13 +20735,13 @@
    "company": "Trane Technologies",
    "title": "2027 Technical Sales Intern - Services",
    "places": [
-    "Chesapeake, VA"
+    "West Palm Beach, FL"
    ],
    "states": [
-    "VA"
+    "FL"
    ],
    "cities": [
-    "Virginia Beach"
+    "Miami"
    ],
    "fields": [
     "industrial and distribution sales"
@@ -20727,7 +20750,7 @@
    "pay": "$21–$30/hr",
    "season": null,
    "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-services-8426fe5aa264?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-services-c68d1a3b457c?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Students done with sophomore year by summer",
     "12 weeks",
@@ -20848,42 +20871,6 @@
      "sophomore",
      "junior",
      "senior",
-     "graduate"
-    ]
-   }
-  },
-  {
-   "company": "Trane Technologies",
-   "title": "2027 Technical Sales Intern - Services",
-   "places": [
-    "West Palm Beach, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [
-    "Miami"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-engineering",
-   "pay": "$21–$30/hr",
-   "season": null,
-   "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-services-c68d1a3b457c?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Students done with sophomore year by summer",
-    "12 weeks",
-    "No visa sponsorship"
-   ],
-   "terms": {
-    "who": "Students done with sophomore year by summer",
-    "visa": "no",
-    "weeks": 12,
-    "years": [
-     "sophomore",
-     "junior",
      "graduate"
     ]
    }
@@ -21515,13 +21502,13 @@
    "company": "Trane Technologies",
    "title": "2027 Technical Sales Intern - Equipment",
    "places": [
-    "Charlotte, NC"
+    "Metairie, LA"
    ],
    "states": [
-    "NC"
+    "LA"
    ],
    "cities": [
-    "Charlotte"
+    "New Orleans"
    ],
    "fields": [
     "industrial and distribution sales"
@@ -21530,7 +21517,7 @@
    "pay": "$21–$30/hr",
    "season": null,
    "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-6e74828f90b2?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-17da81ac5994?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Engineering students who've finished sophomore year",
     "12 weeks",
@@ -21552,13 +21539,13 @@
    "company": "Trane Technologies",
    "title": "2027 Technical Sales Intern - Equipment",
    "places": [
-    "Metairie, LA"
+    "Charlotte, NC"
    ],
    "states": [
-    "LA"
+    "NC"
    ],
    "cities": [
-    "New Orleans"
+    "Charlotte"
    ],
    "fields": [
     "industrial and distribution sales"
@@ -21567,7 +21554,7 @@
    "pay": "$21–$30/hr",
    "season": null,
    "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-17da81ac5994?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-6e74828f90b2?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Engineering students who've finished sophomore year",
     "12 weeks",
@@ -22658,41 +22645,6 @@
    }
   },
   {
-   "company": "Tom James Company",
-   "title": "Semester Sales Internship - University of Cincinnati",
-   "places": [
-    "Cincinnati, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "cities": [
-    "Cincinnati"
-   ],
-   "fields": [
-    "education sales"
-   ],
-   "kind": "sales-development",
-   "pay": "$15/hr",
-   "season": null,
-   "posted": "2025-06-26",
-   "url": "https://salesjobs.now/jobs/semester-sales-internship-university-of-cincinnati-94986adcd23a?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "UC students graduating by summer 2027"
-   ],
-   "terms": {
-    "end": "2026-03-12",
-    "who": "UC students graduating by summer 2027",
-    "start": "2026-01-19",
-    "years": [
-     "sophomore",
-     "junior",
-     "senior",
-     "graduate"
-    ]
-   }
-  },
-  {
    "company": "Maddox Transformer",
    "title": "Sales Internship (6 Months)",
    "places": [
@@ -22742,10 +22694,10 @@
    "company": "ALKU",
    "title": "Sales Internship Program",
    "places": [
-    "Durham, NH"
+    "Amherst, MA"
    ],
    "states": [
-    "NH"
+    "MA"
    ],
    "cities": [],
    "fields": [],
@@ -22753,7 +22705,7 @@
    "pay": "$16–$18/hr",
    "season": null,
    "posted": "2025-02-28",
-   "url": "https://salesjobs.now/jobs/sales-internship-program-c35006c8af0e?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/sales-internship-program-837ef99a136c?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Any major",
     "No visa sponsorship"
@@ -22767,18 +22719,20 @@
    "company": "ALKU",
    "title": "Sales Internship Program",
    "places": [
-    "Amherst, MA"
+    "Andover, MA"
    ],
    "states": [
     "MA"
    ],
-   "cities": [],
+   "cities": [
+    "Boston"
+   ],
    "fields": [],
    "kind": "sales-development",
    "pay": "$16–$18/hr",
    "season": null,
    "posted": "2025-02-28",
-   "url": "https://salesjobs.now/jobs/sales-internship-program-837ef99a136c?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/sales-internship-program-7df8467ab92f?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Any major",
     "No visa sponsorship"
@@ -22817,20 +22771,18 @@
    "company": "ALKU",
    "title": "Sales Internship Program",
    "places": [
-    "Andover, MA"
+    "Durham, NH"
    ],
    "states": [
-    "MA"
+    "NH"
    ],
-   "cities": [
-    "Boston"
-   ],
+   "cities": [],
    "fields": [],
    "kind": "sales-development",
    "pay": "$16–$18/hr",
    "season": null,
    "posted": "2025-02-28",
-   "url": "https://salesjobs.now/jobs/sales-internship-program-7df8467ab92f?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/sales-internship-program-c35006c8af0e?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Any major",
     "No visa sponsorship"
@@ -22955,42 +22907,6 @@
    "url": "https://salesjobs.now/jobs/high-tech-sales-development-representative-internship-summer-2027-3a5b33bea1ee?utm_source=github&utm_medium=sales-internship-list"
   },
   {
-   "company": "Tom James Company",
-   "title": "Semester Sales Internship - University of Arizona",
-   "places": [
-    "Tucson, AZ"
-   ],
-   "states": [
-    "AZ"
-   ],
-   "cities": [
-    "Tucson"
-   ],
-   "fields": [
-    "education sales"
-   ],
-   "kind": "sales-development",
-   "pay": "$15/hr",
-   "season": null,
-   "posted": "2022-07-20",
-   "url": "https://salesjobs.now/jobs/semester-sales-internship-university-of-arizona-279dc9504242?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Students graduating by Summer 2027"
-   ],
-   "terms": {
-    "end": "2023-03-12",
-    "who": "Students graduating by Summer 2027",
-    "start": "2023-01-19",
-    "years": [
-     "freshman",
-     "sophomore",
-     "junior",
-     "senior",
-     "graduate"
-    ]
-   }
-  },
-  {
    "company": "CHS",
    "title": "Sales Intern",
    "places": [
@@ -23033,31 +22949,6 @@
    "season": null,
    "posted": "2021-03-20",
    "url": "https://salesjobs.now/jobs/sales-intern-d50bed77a892?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Agriculture-related majors"
-   ],
-   "terms": {
-    "who": "Agriculture-related majors"
-   }
-  },
-  {
-   "company": "CHS",
-   "title": "Sales Intern",
-   "places": [
-    "Selby, SD"
-   ],
-   "states": [
-    "SD"
-   ],
-   "cities": [],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": null,
-   "posted": "2021-03-20",
-   "url": "https://salesjobs.now/jobs/sales-intern-4d3c94ff7ff4?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Agriculture-related majors"
    ],
@@ -23142,6 +23033,31 @@
   },
   {
    "company": "CHS",
+   "title": "Sales Intern",
+   "places": [
+    "Selby, SD"
+   ],
+   "states": [
+    "SD"
+   ],
+   "cities": [],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2021-03-20",
+   "url": "https://salesjobs.now/jobs/sales-intern-4d3c94ff7ff4?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Agriculture-related majors"
+   ],
+   "terms": {
+    "who": "Agriculture-related majors"
+   }
+  },
+  {
+   "company": "CHS",
    "title": "Outside Sales Specialist Intern",
    "places": [
     "Inver Grove Heights, MN"
@@ -23158,32 +23074,6 @@
    "season": null,
    "posted": "2021-03-20",
    "url": "https://salesjobs.now/jobs/outside-sales-specialist-intern-d62c2915399f?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Energy, agriculture or related majors"
-   ],
-   "terms": {
-    "who": "Energy, agriculture or related majors"
-   }
-  },
-  {
-   "company": "CHS",
-   "title": "Energy Sales Intern",
-   "places": [
-    "Mitchell, SD"
-   ],
-   "states": [
-    "SD"
-   ],
-   "cities": [],
-   "fields": [
-    "industrial sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": null,
-   "posted": "2021-03-20",
-   "url": "https://salesjobs.now/jobs/energy-sales-intern-22d2d13a73b5?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Energy, agriculture or related majors"
    ],
@@ -23288,6 +23178,32 @@
    "season": null,
    "posted": "2021-03-20",
    "url": "https://salesjobs.now/jobs/energy-sales-intern-aaf747682c77?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "CHS",
+   "title": "Energy Sales Intern",
+   "places": [
+    "Mitchell, SD"
+   ],
+   "states": [
+    "SD"
+   ],
+   "cities": [],
+   "fields": [
+    "industrial sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2021-03-20",
+   "url": "https://salesjobs.now/jobs/energy-sales-intern-22d2d13a73b5?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Energy, agriculture or related majors"
+   ],
+   "terms": {
+    "who": "Energy, agriculture or related majors"
+   }
   },
   {
    "company": "CHS",

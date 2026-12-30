@@ -1,11 +1,11 @@
 ---
 title: "Tech sales internships: summer and spring 2027"
-description: "95 open tech sales internships, at Hewlett Packard Enterprise, Palo Alto Networks, Barracuda Networks and others. Updated every day."
+description: "96 open tech sales internships, at Hewlett Packard Enterprise, Palo Alto Networks, Barracuda Networks and others. Updated every day."
 ---
 
 # Tech sales internships: summer and spring 2027
 
-**95 open at 59 companies, newest first. Updated Dec 30, 2026.**
+**96 open at 60 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -49,8 +49,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | IDEMIA Public Security | [Business Development Internship](https://salesjobs.now/jobs/business-development-internship-37671a2e89c0?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors, seniors, master's, recent grads · May 17 to August 6 · GPA 3.0 or higher | Reston, VA | $20/hr | Nov 26 |
 | OpenSesame | [Sales Operations Internship - Summer 2027](https://salesjobs.now/jobs/sales-operations-internship-summer-2027-6045b3609b27?utm_source=github&utm_medium=sales-internship-list)<br>Current students or graduates within 12 months · June 17 to August 28 · Apply by February 14 |  | $20/hr | Nov 25 |
 | OpenSesame | [Sales Internship - Summer 2027](https://salesjobs.now/jobs/sales-internship-summer-2027-277cf7a07a99?utm_source=github&utm_medium=sales-internship-list)<br>Current students or graduates from last year · June 17 to August 28 · Apply by February 14 |  | $20/hr | Nov 25 |
-| Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-be8c0cc65a49?utm_source=github&utm_medium=sales-internship-list)<br>Current college students · June to August | Alpharetta, GA |  | Nov 23 |
 | Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-e8436fbb9f1b?utm_source=github&utm_medium=sales-internship-list)<br>June to August · No visa sponsorship | Campbell, CA | $25.00–$31.00/hr OTE | Nov 23 |
+| Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-be8c0cc65a49?utm_source=github&utm_medium=sales-internship-list)<br>Current college students · June to August | Alpharetta, GA |  | Nov 23 |
 | Barracuda Networks | [Sales Enablement Intern](https://salesjobs.now/jobs/sales-enablement-intern-a33dd2a7dc15?utm_source=github&utm_medium=sales-internship-list)<br>June to August · No visa sponsorship | Alpharetta, GA |  | Nov 23 |
 | Barracuda Networks | [Sales Development Intern](https://salesjobs.now/jobs/sales-development-intern-2341b799cae3?utm_source=github&utm_medium=sales-internship-list)<br>June to August · No visa sponsorship | Campbell, CA | $25.00–$31.00/hr OTE | Nov 23 |
 | Minitab | [Sales Operations Analyst Intern](https://salesjobs.now/jobs/sales-operations-analyst-intern-fc3295921fcd?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship | State College, PA |  | Nov 20 |
@@ -77,8 +77,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Axos | [Treasury Management Sales Intern](https://salesjobs.now/jobs/treasury-management-sales-intern-805a658715a9?utm_source=github&utm_medium=sales-internship-list)<br>May 25 to September 3, 12 weeks | San Diego, CA | $20–$24/hr | Nov 8 |
 | NetApp | [Intern - Sales](https://salesjobs.now/jobs/intern-sales-70399e8bb994?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating 12, 24 months after internship · Starts May, 10 weeks | Rtp, NC and 3 more places |  | Nov 6 |
 | Cadence | [CST Intern - Data Center GTM Intern](https://salesjobs.now/jobs/cst-intern-data-center-gtm-intern-4eaaf756c8e7?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors; exceptional master's students | San Jose, CA | $28.60–$53.12/hr | Nov 2 |
-| KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Clearwater, FL |  | Nov 1 |
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Arlington, VA |  | Nov 1 |
+| KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Clearwater, FL |  | Nov 1 |
 | PTC | [Inside Sales Intern (Summer 2027)](https://salesjobs.now/jobs/inside-sales-intern-summer-2027-57e8b39750bb?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship | Boston, MA | $25–$27/hr | Oct 31 |
 | Hewlett Packard Enterprise | [Sales Cyber Security Intern](https://salesjobs.now/jobs/sales-cyber-security-intern-cc24a4168a3b?utm_source=github&utm_medium=sales-internship-list) | Westford, MA | $26–$30/hr | Oct 27 |
 | Hewlett Packard Enterprise | [Customer Success Manager Intern](https://salesjobs.now/jobs/customer-success-manager-intern-9119b87ac462?utm_source=github&utm_medium=sales-internship-list) | Alpharetta, GA | $35–$41/hr | Oct 27 |
@@ -92,6 +92,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | KnowBe4 | [Sales Development Representative Intern (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-intern-hybrid-8d7a5844f157?utm_source=github&utm_medium=sales-internship-list)<br>Juniors or seniors · January 25 to April 16, 12 weeks | Arlington, VA |  | Oct 6 |
 | Tractian | [Sales Development Intern](https://salesjobs.now/jobs/sales-development-intern-3c4fa502f45a?utm_source=github&utm_medium=sales-internship-list)<br>Juniors, seniors and master's students |  |  | Oct 1 |
 | Partly | [Solutions Engineer Intern, US](https://salesjobs.now/jobs/solutions-engineer-intern-us-3f8c959b03b4?utm_source=github&utm_medium=sales-internship-list)<br>Help with moving costs | Austin, TX |  | Oct 1 |
+| Qualcomm | [Sales & Business Development Internship - Summer 2027](https://salesjobs.now/jobs/sales-business-development-internship-summer-2027-f0a34a1a1cd4?utm_source=github&utm_medium=sales-internship-list) | San Diego, CA | $17–$98/hr | Sep 30 |
 | GlobalFoundries | [Sales Account Manager Intern, Electrical Engineering & Business (Summer 2027)](https://salesjobs.now/jobs/sales-account-manager-intern-electrical-engineering-business-summer-2027-904f876a802e?utm_source=github&utm_medium=sales-internship-list)<br>Juniors or above pursuing a bachelor's · GPA 3.0 or higher | Austin, TX | $20–$40/hr | Sep 29 |
 | Hewlett Packard Enterprise | [Compute Sales Enablement Intern](https://salesjobs.now/jobs/compute-sales-enablement-intern-c672b15af8a8?utm_source=github&utm_medium=sales-internship-list) | Spring, TX | $35–$40.25/hr | Sep 21 |
 | Adobe | [2027 Intern - Sales Velocity Analyst](https://salesjobs.now/jobs/2027-intern-sales-velocity-analyst-b465d9dd9faa?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 to June 2028 · May to September | New York | $25.00–$30.00/hr | Sep 18 |

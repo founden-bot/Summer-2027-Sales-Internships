@@ -1,11 +1,11 @@
 ---
 title: "Cloud sales internships: summer and spring 2027"
-description: "18 open cloud sales internships, at Hewlett Packard Enterprise, GlobalFoundries, Micron and others. Updated every day."
+description: "19 open cloud sales internships, at Hewlett Packard Enterprise, GlobalFoundries, Micron and others. Updated every day."
 ---
 
 # Cloud sales internships: summer and spring 2027
 
-**18 open at 10 companies, newest first. Updated Dec 30, 2026.**
+**19 open at 11 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -28,6 +28,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Hewlett Packard Enterprise | [Customer Success Manager Intern](https://salesjobs.now/jobs/customer-success-manager-intern-9119b87ac462?utm_source=github&utm_medium=sales-internship-list) | Alpharetta, GA | $35–$41/hr | Oct 27 |
 | GlobalFoundries | [Strategic Transactions & Alliances Intern (Summer 2027)](https://salesjobs.now/jobs/strategic-transactions-alliances-intern-summer-2027-4d0163322315?utm_source=github&utm_medium=sales-internship-list)<br>Sophomores and above pursuing a Bachelor's · GPA 3.0 or higher | Austin, TX | $20–$40/hr | Oct 8 |
 | NXP | [Technical Sales Engineer (TSE) Intern - Summer 2027](https://salesjobs.now/jobs/technical-sales-engineer-tse-intern-summer-2027-510919cebb18?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors, seniors and graduate students · May to August, 12 weeks · No visa sponsorship · GPA 3.0 or higher · Possible relocation help or housing stipend | Austin, TX |  | Oct 6 |
+| Qualcomm | [Sales & Business Development Internship - Summer 2027](https://salesjobs.now/jobs/sales-business-development-internship-summer-2027-f0a34a1a1cd4?utm_source=github&utm_medium=sales-internship-list) | San Diego, CA | $17–$98/hr | Sep 30 |
 | GlobalFoundries | [Sales Account Manager Intern, Electrical Engineering & Business (Summer 2027)](https://salesjobs.now/jobs/sales-account-manager-intern-electrical-engineering-business-summer-2027-904f876a802e?utm_source=github&utm_medium=sales-internship-list)<br>Juniors or above pursuing a bachelor's · GPA 3.0 or higher | Austin, TX | $20–$40/hr | Sep 29 |
 | Hewlett Packard Enterprise | [Compute Sales Enablement Intern](https://salesjobs.now/jobs/compute-sales-enablement-intern-c672b15af8a8?utm_source=github&utm_medium=sales-internship-list) | Spring, TX | $35–$40.25/hr | Sep 21 |
 | JFrog | [Sales Development Representative (SDR - SkillBridge Internship)](https://salesjobs.now/jobs/sales-development-representative-sdr-skillbridge-internship-083981ec060b?utm_source=github&utm_medium=sales-internship-list)<br>Active-duty service members only | Sunnyvale, CA and 1 more place |  | Aug 6 |

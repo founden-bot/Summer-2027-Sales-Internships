@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in California: summer and spring 2027"
-description: "57 open sales internships in California, at Aerotek, Keysight, Schindler and others. Updated every day."
+description: "58 open sales internships in California, at Aerotek, Keysight, Schindler and others. Updated every day."
 ---
 
 # Sales internships in California: summer and spring 2027
 
-**57 open at 35 companies, newest first. Updated Dec 30, 2026.**
+**58 open at 36 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [California on SalesJobs.Now](https://salesjobs.now/california-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -40,9 +40,9 @@ Every job here was still on its company's own careers page at our last reading, 
 | Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-d356648facf8?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | Fresno, CA | $19.23/hr | Nov 10 |
 | Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-d8fa192ec95e?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | Torrance, CA |  | Nov 10 |
 | Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-dc2656d9cf56?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | Irvine, CA | $24.04/hr | Nov 10 |
-| Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-1b0e29747a6d?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | San Diego, CA |  | Nov 10 |
 | Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-06ce7150ce22?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | Rancho Cucamonga, CA |  | Nov 10 |
 | Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-ba0bc8a9bd7e?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | City of Industry, CA |  | Nov 10 |
+| Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-1b0e29747a6d?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | San Diego, CA |  | Nov 10 |
 | Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-c6e238c4d087?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | Carlsbad, CA |  | Nov 10 |
 | Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-7a37f787bf74?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | Woodland Hills, CA |  | Nov 10 |
 | Syngenta | [Crop Protection Sales & Agronomy Intern](https://salesjobs.now/jobs/crop-protection-sales-agronomy-intern-c82227b07a16?utm_source=github&utm_medium=sales-internship-list)<br>Sophomores and juniors graduating December 2027 or later · April to August | Fresno, CA | $20–$45/hr | Nov 9 |
@@ -62,6 +62,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Keysight | [Solutions Engineering Intern](https://salesjobs.now/jobs/solutions-engineering-intern-39459bc90e48?utm_source=github&utm_medium=sales-internship-list)<br>US citizens only · Relocation available | San Diego, CA and 2 more places |  | Oct 20 |
 | Novita AI | [Technical GTM Intern](https://salesjobs.now/jobs/technical-gtm-intern-0359bc62554e?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or Master's students in technical fields | San Mateo, CA |  | Oct 12 |
 | Keysight | [Quantum Application Engineering & Business Development Intern](https://salesjobs.now/jobs/quantum-application-engineering-business-development-intern-bf80443a81f4?utm_source=github&utm_medium=sales-internship-list)<br>Master's or Ph.D. students · No visa sponsorship | Santa Rosa, CA | $34.39/hr | Oct 9 |
+| Qualcomm | [Sales & Business Development Internship - Summer 2027](https://salesjobs.now/jobs/sales-business-development-internship-summer-2027-f0a34a1a1cd4?utm_source=github&utm_medium=sales-internship-list) | San Diego, CA | $17–$98/hr | Sep 30 |
 | Keysight | [Sales Development Engineer Intern](https://salesjobs.now/jobs/sales-development-engineer-intern-263ec9a48488?utm_source=github&utm_medium=sales-internship-list)<br>Students still enrolled as of September 2027 · No visa sponsorship | Santa Rosa, CA | $27.93–$30.08/hr | Sep 29 |
 | Kickmaker | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-5b2f33b295ca?utm_source=github&utm_medium=sales-internship-list) | San Francisco, CA | $20–$25/hr | Sep 28 |
 | Astranis | [Network Planning Sales Engineer Intern (Winter 2027)](https://salesjobs.now/jobs/network-planning-sales-engineer-intern-winter-2027-4b589ce9d837?utm_source=github&utm_medium=sales-internship-list)<br>12 weeks · US citizens and permanent residents only | San Francisco, CA | $29.00/hr | Sep 18 |

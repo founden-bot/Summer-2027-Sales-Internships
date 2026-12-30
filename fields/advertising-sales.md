@@ -1,11 +1,11 @@
 ---
 title: "Advertising sales internships: summer and spring 2027"
-description: "9 open advertising sales internships, at Fox Corporation, Live Nation Entertainment, iHeartMedia and others. Updated every day."
+description: "8 open advertising sales internships, at Fox Corporation, Live Nation Entertainment, iHeartMedia and others. Updated every day."
 ---
 
 # Advertising sales internships: summer and spring 2027
 
-**9 open at 6 companies, newest first. Updated Dec 30, 2026.**
+**8 open at 5 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,7 +13,6 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Disney | [Ad Sales Internships, Summer 2027](https://salesjobs.now/jobs/ad-sales-internships-summer-2027-7d659a1db960?utm_source=github&utm_medium=sales-internship-list)<br>College students; juniors and seniors preferred · June 7 to August 13 · No visa sponsorship | New York, NY | $23/hr | Dec 16 |
 | Live Nation Entertainment | [Brand Partnerships Intern](https://salesjobs.now/jobs/brand-partnerships-intern-19b70c8f50d3?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors, seniors, or master's students/grads | Beverly Hills, CA | $18.47–$20.00/hr | Dec 15 |
 | Live Nation Entertainment | [Media & Sponsorship National Sales Internship](https://salesjobs.now/jobs/media-sponsorship-national-sales-internship-a95747c69577?utm_source=github&utm_medium=sales-internship-list) | Hollywood, CA | $20/hr | Dec 5 |
 | iHeartMedia | [Podcast Sales & Strategy Intern](https://salesjobs.now/jobs/podcast-sales-strategy-intern-c6f83c9d4a7e?utm_source=github&utm_medium=sales-internship-list)<br>June 8 to July 30 | New York, NY | $17.00/hr | Dec 1 |

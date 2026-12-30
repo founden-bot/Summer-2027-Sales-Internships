@@ -1,11 +1,11 @@
 ---
 title: "Education sales internships: summer and spring 2027"
-description: "13 open education sales internships, at Grainger, Tom James Company, Coca-Cola Beverages Northeast and others. Updated every day."
+description: "11 open education sales internships, at Grainger, Coca-Cola Beverages Northeast, Dow. Updated every day."
 ---
 
 # Education sales internships: summer and spring 2027
 
-**13 open at 4 companies, newest first. Updated Dec 30, 2026.**
+**11 open at 3 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -24,5 +24,3 @@ Every job here was still on its company's own careers page at our last reading, 
 | Grainger | [On-Campus Sales Intern - Rutgers](https://salesjobs.now/jobs/on-campus-sales-intern-rutgers-dc716ba8c455?utm_source=github&utm_medium=sales-internship-list)<br>Rutgers students graduating Dec 2026, June 2027 · No visa sponsorship · GPA 3.0 or higher | South Plainfield, NJ | $19.00/hr | Nov 7 |
 | Grainger | [On-Campus Sales Intern - Pitt](https://salesjobs.now/jobs/on-campus-sales-intern-pitt-b1e4e8d66bca?utm_source=github&utm_medium=sales-internship-list)<br>Pitt students graduating December 2026, June 2027 · No visa sponsorship · GPA 3.0 or higher | Pittsburgh, PA | $19.00/hr | Nov 7 |
 | Grainger | [On-Campus Sales Intern - North Carolina A&T](https://salesjobs.now/jobs/on-campus-sales-intern-north-carolina-a-t-93b379ae617a?utm_source=github&utm_medium=sales-internship-list)<br>NC A&T students graduating December 2026, June 2027 · No visa sponsorship · GPA 3.0 or higher | Greensboro, NC | $19.00/hr | Nov 7 |
-| Tom James Company | [Semester Sales Internship - University of Cincinnati](https://salesjobs.now/jobs/semester-sales-internship-university-of-cincinnati-94986adcd23a?utm_source=github&utm_medium=sales-internship-list)<br>UC students graduating by summer 2027 | Cincinnati, OH | $15/hr | Jun 26, 2025 |
-| Tom James Company | [Semester Sales Internship - University of Arizona](https://salesjobs.now/jobs/semester-sales-internship-university-of-arizona-279dc9504242?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating by Summer 2027 | Tucson, AZ | $15/hr | Jul 20, 2022 |

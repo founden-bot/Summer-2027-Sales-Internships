@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Ohio: summer and spring 2027"
-description: "30 open sales internships in Ohio, at Aerotek, United Rentals, Avery Dennison and others. Updated every day."
+description: "29 open sales internships in Ohio, at Aerotek, United Rentals, Avery Dennison and others. Updated every day."
 ---
 
 # Sales internships in Ohio: summer and spring 2027
 
-**30 open at 18 companies, newest first. Updated Dec 30, 2026.**
+**29 open at 17 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Ohio on SalesJobs.Now](https://salesjobs.now/ohio-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -16,11 +16,11 @@ Every job here was still on its company's own careers page at our last reading, 
 | Hydrite | [Technical Sales Intern](https://salesjobs.now/jobs/technical-sales-intern-94fd4ecdb794?utm_source=github&utm_medium=sales-internship-list)<br>June to August | Cleveland, OH |  | Dec 28 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-21e7266e5326?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Hamilton, OH |  | Dec 22 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-9d3b3879f695?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Dayton, OH |  | Dec 22 |
-| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-8edbe1bb300e?utm_source=github&utm_medium=sales-internship-list) | Cleveland, OH | $19.15–$27.55/hr | Dec 18 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-53b68e0a68f6?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Ohio |  | Dec 18 |
+| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-8edbe1bb300e?utm_source=github&utm_medium=sales-internship-list) | Cleveland, OH | $19.15–$27.55/hr | Dec 18 |
 | RPM International | [Sales Associate Intern](https://salesjobs.now/jobs/sales-associate-intern-0fb544487589?utm_source=github&utm_medium=sales-internship-list)<br>Current students or recent graduates | Beachwood, OH |  | Dec 18 |
-| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-041385451e38?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors | Columbus, OH | $22–$23/hr | Dec 10 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-1b030068ef3f?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors | Youngstown, OH |  | Dec 10 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-041385451e38?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors | Columbus, OH | $22–$23/hr | Dec 10 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-10786eaba754?utm_source=github&utm_medium=sales-internship-list)<br>Current undergraduate students | Cleveland, OH |  | Dec 8 |
 | Fortune Brands Innovations | [Inside Sales Intern](https://salesjobs.now/jobs/inside-sales-intern-2e0e176dfca3?utm_source=github&utm_medium=sales-internship-list) | North Olmsted, OH | $33,300–$45,760/yr | Dec 3 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-403e88f05840?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Perrysburg, OH |  | Dec 2 |
@@ -42,4 +42,3 @@ Every job here was still on its company's own careers page at our last reading, 
 | Ecolab | [Animal Health, Dairy Farm, Agriculture Industry - Technical Sales Intern](https://salesjobs.now/jobs/animal-health-dairy-farm-agriculture-industry-technical-sales-intern-8d18475e85c4?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2027 to June 2028 · Starts June 1, 11 weeks · No visa sponsorship · Help with moving may be available | Columbus, OH | $23.00–$25.00/hr | Aug 21 |
 | Vertiv | [Technical Sales Engineering Intern - IT Channel (Summer 2027)](https://salesjobs.now/jobs/technical-sales-engineering-intern-it-channel-summer-2027-fa0feb32b3db?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship | Columbus, OH |  | Aug 13 |
 | Vertiv | [Sales Data Analytics Intern (Summer 2027)](https://salesjobs.now/jobs/sales-data-analytics-intern-summer-2027-e2cb5e6cebd8?utm_source=github&utm_medium=sales-internship-list)<br>Data science, statistics, computer science majors · No visa sponsorship | Westerville, OH |  | Aug 13 |
-| Tom James Company | [Semester Sales Internship - University of Cincinnati](https://salesjobs.now/jobs/semester-sales-internship-university-of-cincinnati-94986adcd23a?utm_source=github&utm_medium=sales-internship-list)<br>UC students graduating by summer 2027 | Cincinnati, OH | $15/hr | Jun 26, 2025 |

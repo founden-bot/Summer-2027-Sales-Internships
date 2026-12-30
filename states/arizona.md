@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Arizona: summer and spring 2027"
-description: "14 open sales internships in Arizona, at Grainger, Aerotek, Arrive Logistics and others. Updated every day."
+description: "13 open sales internships in Arizona, at Grainger, Aerotek, Arrive Logistics and others. Updated every day."
 ---
 
 # Sales internships in Arizona: summer and spring 2027
 
-**14 open at 13 companies, newest first. Updated Dec 30, 2026.**
+**13 open at 12 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Arizona on SalesJobs.Now](https://salesjobs.now/arizona-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -26,4 +26,3 @@ Every job here was still on its company's own careers page at our last reading, 
 | Manitowoc | [Summer 2027 Intern - Sales/MGX Equipment Services](https://salesjobs.now/jobs/summer-2027-intern-sales-mgx-equipment-services-b03ec39c8cd3?utm_source=github&utm_medium=sales-internship-list) | Phoenix, AZ |  | Oct 6 |
 | UnitedHealth Group | [Sales Intern - Phoenix, AZ](https://salesjobs.now/jobs/sales-intern-phoenix-az-3402f1fd6c50?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors in summer 2027 · Starts June 1, 10 weeks · No visa sponsorship | Tempe, AZ | $18.00–$32.00/hr | Sep 23 |
 | Sherwin-Williams | [2027 Management and Sales Internship - Arizona District](https://salesjobs.now/jobs/2027-management-and-sales-internship-arizona-district-1637a689677f?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship | Tucson, AZ |  | Sep 11 |
-| Tom James Company | [Semester Sales Internship - University of Arizona](https://salesjobs.now/jobs/semester-sales-internship-university-of-arizona-279dc9504242?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating by Summer 2027 | Tucson, AZ | $15/hr | Jul 20, 2022 |

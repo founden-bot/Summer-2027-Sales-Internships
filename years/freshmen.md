@@ -1,11 +1,11 @@
 ---
 title: "Sales internships for freshmen (2027)"
-description: "22 open sales internships whose posting says freshmen can apply, at Motorola Solutions, Johnson Controls, Micron and others. Updated every day."
+description: "21 open sales internships whose posting says freshmen can apply, at Motorola Solutions, Johnson Controls, Micron and others. Updated every day."
 ---
 
 # Sales internships for freshmen (2027)
 
-**22 open at 17 companies, newest first. Updated Dec 30, 2026.**
+**21 open at 16 companies, newest first. Updated Dec 30, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -36,4 +36,3 @@ This is your year in college today: a posting for rising juniors is for this yea
 | Cencora | [Intern, Sales & Support](https://salesjobs.now/jobs/intern-sales-support-6e76bd2bc081?utm_source=github&utm_medium=sales-internship-list)<br>Undergrads; rising sophomores to seniors preferred · June 21 to August 27, 10 weeks · No visa sponsorship | Pennsylvania | $37,752–$56,650/yr | Sep 29 |
 | SWBC | [Sales Intern](https://salesjobs.now/jobs/sales-intern-bf31be32d18d?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating May 2027 or later | San Antonio, TX |  | Sep 24 |
 | GM Financial | [Intern - Strategic Sales and Credit](https://salesjobs.now/jobs/intern-strategic-sales-and-credit-5b4a3282b37b?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · May 26 to August 6, 11 weeks · No visa sponsorship · GPA 3.0 or higher · Furnished apartment provided | Fort Worth, TX | $24/hr | Sep 17 |
-| Tom James Company | [Semester Sales Internship - University of Arizona](https://salesjobs.now/jobs/semester-sales-internship-university-of-arizona-279dc9504242?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating by Summer 2027 | Tucson, AZ | $15/hr | Jul 20, 2022 |

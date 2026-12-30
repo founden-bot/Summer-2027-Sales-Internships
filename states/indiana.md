@@ -13,8 +13,8 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-2444a2440b1b?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | East Chicago, IN |  | Dec 15 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-2975300c9db2?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Crown Point, IN |  | Dec 15 |
+| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-2444a2440b1b?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | East Chicago, IN |  | Dec 15 |
 | Sherwin-Williams | [2027 Management and Sales Intern - Indianapolis](https://salesjobs.now/jobs/2027-management-and-sales-intern-indianapolis-c576ab5bc3c8?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship | Indianapolis, IN and 5 more places |  | Dec 8 |
 | Heidelberg Materials | [Sales Intern](https://salesjobs.now/jobs/sales-intern-c19e10a62061?utm_source=github&utm_medium=sales-internship-list)<br>Housing paid for | Indianapolis, IN |  | Dec 1 |
 | Cummins | [Sales Summer Internship Positions](https://salesjobs.now/jobs/sales-summer-internship-positions-b0b44feac75a?utm_source=github&utm_medium=sales-internship-list)<br>Full-time undergraduate or graduate students · 10 weeks · GPA 2.5 or higher | Columbus, IN | $3,700–$4,400/mo | Nov 17 |
