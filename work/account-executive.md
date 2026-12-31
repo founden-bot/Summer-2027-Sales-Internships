@@ -1,11 +1,11 @@
 ---
 title: "Account executive internships: summer and spring 2027"
-description: "304 open account executive internships, at Aerotek, United Rentals, Uline and others. Updated every day."
+description: "303 open account executive internships, at Aerotek, United Rentals, Uline and others. Updated every day."
 ---
 
 # Account executive internships: summer and spring 2027
 
-**304 open at 96 companies, newest first. Updated Dec 30, 2026.**
+**303 open at 95 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -251,7 +251,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-4df680435d4b?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | Fremont, CA | $23.50/hr | Oct 22 |
 | Trace3 | [Technology Sales Intern](https://salesjobs.now/jobs/technology-sales-intern-c60c085395d0?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · 12 weeks · GPA 2.5 or higher | Dallas, TX | $18–$22/hr | Oct 21 |
 | RR Donnelley | [Sales Intern](https://salesjobs.now/jobs/sales-intern-27fb5aca3e7c?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors | Atlanta, GA | $18/hr | Oct 21 |
-| selfpublishing.com | [Sales Internship Program (Summer 2027) (Paid Internship)](https://salesjobs.now/jobs/sales-internship-program-summer-2027-paid-internship-954b249fa1c3?utm_source=github&utm_medium=sales-internship-list)<br>College students in any major | West Lake Hills, TX | $18–$25/hr | Oct 20 |
 | Sprinto | [Field Sales Intern](https://salesjobs.now/jobs/field-sales-intern-71fc4290c9b9?utm_source=github&utm_medium=sales-internship-list)<br>University students graduating in 2026 or 2027 · 12 weeks | San Francisco Bay Area, CA | $20–$40/hr | Oct 20 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-805290350bed?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Indianapolis, IN |  | Oct 19 |
 | RR Donnelley | [Sales Intern](https://salesjobs.now/jobs/sales-intern-301d8d093a9a?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors | Seattle, WA | $22.14/hr | Oct 16 |

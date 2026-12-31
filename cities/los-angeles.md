@@ -5,7 +5,7 @@ description: "14 open sales internships in and around Los Angeles, at Aerotek, K
 
 # Sales internships in Los Angeles: summer and spring 2027
 
-**14 open at 9 companies, newest first. Updated Dec 30, 2026.**
+**14 open at 9 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Los Angeles on SalesJobs.Now](https://salesjobs.now/los-angeles-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

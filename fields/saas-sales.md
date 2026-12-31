@@ -5,7 +5,7 @@ description: "10 open SaaS sales internships, at Docusign, Adobe, OpenSesame and
 
 # SaaS sales internships: summer and spring 2027
 
-**10 open at 6 companies, newest first. Updated Dec 30, 2026.**
+**10 open at 6 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 

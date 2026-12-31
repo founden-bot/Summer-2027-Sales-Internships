@@ -1,11 +1,11 @@
 ---
 title: "Sales internships, Summer 2027"
-description: "295 open sales internships whose title names Summer 2027, at Enterprise Mobility, Uline, Sherwin-Williams and others. Updated every day."
+description: "294 open sales internships whose title names Summer 2027, at Enterprise Mobility, Uline, Sherwin-Williams and others. Updated every day."
 ---
 
 # Sales internships, Summer 2027
 
-**295 open at 119 companies, newest first. Updated Dec 30, 2026.**
+**294 open at 119 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. Only jobs whose title names this season are here. Many postings leave it out of the title.
 
@@ -229,7 +229,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | IMA Financial Group | [Sales Management Intern - Summer 2027](https://salesjobs.now/jobs/sales-management-intern-summer-2027-1564b92d9224?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating Spring 2027 to Spring 2028 | New York, NY | $18–$22/hr | Nov 2 |
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Arlington, VA |  | Nov 1 |
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Clearwater, FL |  | Nov 1 |
-| PTC | [Inside Sales Intern (Summer 2027)](https://salesjobs.now/jobs/inside-sales-intern-summer-2027-57e8b39750bb?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship | Boston, MA | $25–$27/hr | Oct 31 |
 | Ecolab | [Food, Beverage, Dairy Plant Sanitation - Technical Sales Intern](https://salesjobs.now/jobs/food-beverage-dairy-plant-sanitation-technical-sales-intern-b6b5df632cd7?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2027 to June 2028 · Starts June 1, 11 weeks · No visa sponsorship · Moving help may be available | Grand Rapids, MI | $23.00–$25.00/hr | Oct 31 |
 | Ecolab | [Engineering Technical Sales Intern](https://salesjobs.now/jobs/engineering-technical-sales-intern-5ed91b5ccc36?utm_source=github&utm_medium=sales-internship-list)<br>Engineering undergrads graduating Dec 2027, Summer 2028 · Starts June 1, 11 weeks · No visa sponsorship · Possible help with moving | Saint Louis, MO | $23.00–$25.00/hr | Oct 31 |
 | Allegion | [2027 Summer Intern - Multi-Family Sales & Business Development](https://salesjobs.now/jobs/2027-summer-intern-multi-family-sales-business-development-23a9455ef8ea?utm_source=github&utm_medium=sales-internship-list)<br>Students done with junior year by summer · No visa sponsorship | Wilmington, DE |  | Oct 31 |

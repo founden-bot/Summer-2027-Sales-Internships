@@ -5,7 +5,7 @@ description: "Sales internships whose posting does not rule out a student who ne
 
 # Sales internships for international students (2027)
 
-**286 of the 785 open jobs say they sponsor no visa or take only citizens or permanent residents. They are left out here. Updated Dec 30, 2026.**
+**285 of the 784 open jobs say they sponsor no visa or take only citizens or permanent residents. They are left out here. Updated Dec 31, 2026.**
 
 The jobs below do not say, so ask before you spend an evening on the application. On an F-1 visa your school can approve a paid internship that is part of your studies (CPT), and the company files nothing for it. Ask your international office first.
 

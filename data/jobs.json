@@ -1,7 +1,7 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "jobs": [
   {
    "company": "United Rentals",
@@ -15999,35 +15999,6 @@
    }
   },
   {
-   "company": "PTC",
-   "title": "Inside Sales Intern (Summer 2027)",
-   "places": [
-    "Boston, MA"
-   ],
-   "states": [
-    "MA"
-   ],
-   "cities": [
-    "Boston"
-   ],
-   "fields": [
-    "tech sales"
-   ],
-   "kind": "sales-development",
-   "pay": "$25–$27/hr",
-   "season": "Summer 2027",
-   "posted": "2026-10-31",
-   "url": "https://salesjobs.now/jobs/inside-sales-intern-summer-2027-57e8b39750bb?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "10 weeks",
-    "No visa sponsorship"
-   ],
-   "terms": {
-    "visa": "no",
-    "weeks": 10
-   }
-  },
-  {
    "company": "Motorola Solutions",
    "title": "Global Sales Operations - 2027 Internship",
    "places": [
@@ -17018,7 +16989,7 @@
    ],
    "cities": [],
    "fields": [],
-   "kind": "account-executive",
+   "kind": "sales-development",
    "pay": "$18–$25/hr",
    "season": "Summer 2027",
    "posted": "2026-10-20",

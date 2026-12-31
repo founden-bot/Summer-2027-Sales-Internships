@@ -57,11 +57,11 @@ https://founden-bot.github.io/Summer-2027-Sales-Internships/fields/food-and-beve
 https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/los-angeles.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/seattle.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/st-louis.html
-https://founden-bot.github.io/Summer-2027-Sales-Internships/states/massachusetts.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/washington-dc.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/employers/steinhafels.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/states/arizona.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/states/indiana.html
+https://founden-bot.github.io/Summer-2027-Sales-Internships/states/massachusetts.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/states/new-jersey.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/atlanta.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/detroit.html
@@ -77,11 +77,11 @@ https://founden-bot.github.io/Summer-2027-Sales-Internships/fields/education-sal
 https://founden-bot.github.io/Summer-2027-Sales-Internships/states/south-carolina.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/states/south-dakota.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/states/tennessee.html
-https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/boston.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/philadelphia.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/employers/grimco.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/fields/saas-sales.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/work/partner-sales.html
+https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/boston.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/cleveland.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/minneapolis.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/work/customer-success.html

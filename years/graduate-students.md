@@ -5,7 +5,7 @@ description: "90 open sales internships whose posting says graduate students can
 
 # Sales internships for graduate students (2027)
 
-**90 open at 35 companies, newest first. Updated Dec 30, 2026.**
+**90 open at 35 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 

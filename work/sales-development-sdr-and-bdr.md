@@ -5,7 +5,7 @@ description: "184 open sales development (SDR and BDR) internships, at Aerotek, 
 
 # Sales development (SDR and BDR) internships: summer and spring 2027
 
-**184 open at 94 companies, newest first. Updated Dec 30, 2026.**
+**184 open at 94 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -132,13 +132,13 @@ Every job here was still on its company's own careers page at our last reading, 
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Arlington, VA |  | Nov 1 |
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Clearwater, FL |  | Nov 1 |
 | Townsquare Media | [Sales Internship, Townsquare Media Group – Boise](https://salesjobs.now/jobs/sales-internship-townsquare-media-group-boise-1c01e4339ad1?utm_source=github&utm_medium=sales-internship-list) | Boise, ID |  | Oct 31 |
-| PTC | [Inside Sales Intern (Summer 2027)](https://salesjobs.now/jobs/inside-sales-intern-summer-2027-57e8b39750bb?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship | Boston, MA | $25–$27/hr | Oct 31 |
 | Allegion | [2027 Summer Intern - Multi-Family Sales & Business Development](https://salesjobs.now/jobs/2027-summer-intern-multi-family-sales-business-development-23a9455ef8ea?utm_source=github&utm_medium=sales-internship-list)<br>Students done with junior year by summer · No visa sponsorship | Wilmington, DE |  | Oct 31 |
 | IMA Financial Group | [Client Experience & Sales Intern - Summer 2027](https://salesjobs.now/jobs/client-experience-sales-intern-summer-2027-0e6ce10ec131?utm_source=github&utm_medium=sales-internship-list)<br>Graduating spring 2027 to spring 2028 | Pasadena, CA | $18–$22/hr | Oct 30 |
 | PatientPoint | [Client Sales Intern](https://salesjobs.now/jobs/client-sales-intern-51feaa2a3c8b?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising or graduating seniors preferred | New York, NY | $20–$23/hr | Oct 27 |
 | Hewlett Packard Enterprise | [Sales Cyber Security Intern](https://salesjobs.now/jobs/sales-cyber-security-intern-cc24a4168a3b?utm_source=github&utm_medium=sales-internship-list) | Westford, MA | $26–$30/hr | Oct 27 |
 | The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-9e661b9315a8?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · GPA 3.0 or higher | Grand Rapids, MI |  | Oct 21 |
 | The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-ba25a58d7591?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · GPA 3.0 or higher | Grand Rapids, MI |  | Oct 21 |
+| selfpublishing.com | [Sales Internship Program (Summer 2027) (Paid Internship)](https://salesjobs.now/jobs/sales-internship-program-summer-2027-paid-internship-954b249fa1c3?utm_source=github&utm_medium=sales-internship-list)<br>College students in any major | West Lake Hills, TX | $18–$25/hr | Oct 20 |
 | Whirlpool Corporation | [Real Whirled Sales Development Program Intern, May 2027](https://salesjobs.now/jobs/real-whirled-sales-development-program-intern-may-2027-31e62c5d6dc0?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students graduating by May 2029 · Starts May · No visa sponsorship · GPA 2.8 or higher · Housing paid for | Benton Harbor, MI |  | Oct 19 |
 | ProMach | [Intern - Inside Sales Specialist](https://salesjobs.now/jobs/intern-inside-sales-specialist-0b6625c5e3b5?utm_source=github&utm_medium=sales-internship-list) | Pewaukee, WI |  | Oct 19 |
 | Insight Enterprises | [Sales Intern](https://salesjobs.now/jobs/sales-intern-7fb99866dae7?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors graduating May 2028 · Starts June, 10 weeks | Chandler, AZ |  | Oct 16 |

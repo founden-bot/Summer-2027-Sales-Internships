@@ -5,7 +5,7 @@ description: "63 open sales engineering internships, at Trane Technologies, Keys
 
 # Sales engineering internships: summer and spring 2027
 
-**63 open at 25 companies, newest first. Updated Dec 30, 2026.**
+**63 open at 25 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 

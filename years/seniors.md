@@ -5,7 +5,7 @@ description: "179 open sales internships whose posting says seniors can apply, a
 
 # Sales internships for seniors (2027)
 
-**179 open at 60 companies, newest first. Updated Dec 30, 2026.**
+**179 open at 60 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 

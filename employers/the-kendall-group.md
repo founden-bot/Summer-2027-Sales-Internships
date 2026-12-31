@@ -5,7 +5,7 @@ description: "7 open sales internships at The Kendall Group. Updated every day."
 
 # The Kendall Group: sales internships (2027)
 
-**7 open, newest first. Updated Dec 30, 2026.**
+**7 open, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [The Kendall Group on SalesJobs.Now](https://salesjobs.now/platforms/the-kendall-group?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

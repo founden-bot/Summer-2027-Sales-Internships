@@ -1,11 +1,11 @@
 ---
 title: "Tech sales internships: summer and spring 2027"
-description: "96 open tech sales internships, at Hewlett Packard Enterprise, Palo Alto Networks, Barracuda Networks and others. Updated every day."
+description: "95 open tech sales internships, at Hewlett Packard Enterprise, Palo Alto Networks, Barracuda Networks and others. Updated every day."
 ---
 
 # Tech sales internships: summer and spring 2027
 
-**96 open at 60 companies, newest first. Updated Dec 30, 2026.**
+**95 open at 60 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -79,7 +79,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Cadence | [CST Intern - Data Center GTM Intern](https://salesjobs.now/jobs/cst-intern-data-center-gtm-intern-4eaaf756c8e7?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors; exceptional master's students | San Jose, CA | $28.60–$53.12/hr | Nov 2 |
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Arlington, VA |  | Nov 1 |
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Clearwater, FL |  | Nov 1 |
-| PTC | [Inside Sales Intern (Summer 2027)](https://salesjobs.now/jobs/inside-sales-intern-summer-2027-57e8b39750bb?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship | Boston, MA | $25–$27/hr | Oct 31 |
 | Hewlett Packard Enterprise | [Sales Cyber Security Intern](https://salesjobs.now/jobs/sales-cyber-security-intern-cc24a4168a3b?utm_source=github&utm_medium=sales-internship-list) | Westford, MA | $26–$30/hr | Oct 27 |
 | Hewlett Packard Enterprise | [Customer Success Manager Intern](https://salesjobs.now/jobs/customer-success-manager-intern-9119b87ac462?utm_source=github&utm_medium=sales-internship-list) | Alpharetta, GA | $35–$41/hr | Oct 27 |
 | Axos | [Enablement Intern](https://salesjobs.now/jobs/enablement-intern-170a71439d93?utm_source=github&utm_medium=sales-internship-list)<br>May 25 to September 3, 12 weeks | Centennial, CO | $20–$25/hr | Oct 26 |

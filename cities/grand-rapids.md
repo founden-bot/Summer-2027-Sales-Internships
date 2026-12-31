@@ -5,7 +5,7 @@ description: "7 open sales internships in and around Grand Rapids, at The Kendal
 
 # Sales internships in Grand Rapids: summer and spring 2027
 
-**7 open at 6 companies, newest first. Updated Dec 30, 2026.**
+**7 open at 6 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Grand Rapids on SalesJobs.Now](https://salesjobs.now/grand-rapids-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

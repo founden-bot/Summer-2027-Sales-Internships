@@ -2,9 +2,9 @@
 
 Open sales and business development internships at US companies, for students in any major. You work beside a salesperson for a summer or a semester: finding companies that might buy, writing to them, joining calls and visits.
 
-**785 open jobs at 233 companies in 49 states and the District of Columbia. Updated Dec 30, 2026.**
+**784 open jobs at 233 companies in 49 states and the District of Columbia. Updated Dec 31, 2026.**
 
-[SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?utm_source=github&utm_medium=sales-internship-list) reads the companies' own careers pages every day and this list follows once a day. Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. Pay is shown only where the posting states it (420 of them do).
+[SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?utm_source=github&utm_medium=sales-internship-list) reads the companies' own careers pages every day and this list follows once a day. Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. Pay is shown only where the posting states it (419 of them do).
 
 Under a title stands what its posting states: which students or graduates it takes, when it runs, the last day to apply and its visa rule.
 
@@ -18,7 +18,7 @@ Read the job page for what the title leaves out, such as whether you need a driv
 
 ## By season
 
-[Spring 2027](starts/spring-2027.md) (26), [Summer 2027](starts/summer-2027.md) (295)
+[Spring 2027](starts/spring-2027.md) (26), [Summer 2027](starts/summer-2027.md) (294)
 
 Only the jobs whose title names a season are counted here.
 
@@ -30,25 +30,25 @@ Your year today. Only the jobs whose posting names one are counted here.
 
 ## International students
 
-[Jobs whose posting does not rule out a visa](visa/international-students.md). 286 of the 785 say no.
+[Jobs whose posting does not rule out a visa](visa/international-students.md). 285 of the 784 say no.
 
 ## By kind of work
 
-[Account executive](work/account-executive.md) (304), [Sales development (SDR and BDR)](work/sales-development-sdr-and-bdr.md) (184), [Sales leadership](work/sales-leadership.md) (83), [Sales engineering](work/sales-engineering.md) (63), [Retail sales](work/retail-sales.md) (55), [Revenue operations](work/revenue-operations.md) (53), [Account management](work/account-management.md) (24), [Partner sales](work/partner-sales.md) (10), [Customer success](work/customer-success.md) (9)
+[Account executive](work/account-executive.md) (303), [Sales development (SDR and BDR)](work/sales-development-sdr-and-bdr.md) (184), [Sales leadership](work/sales-leadership.md) (83), [Sales engineering](work/sales-engineering.md) (63), [Retail sales](work/retail-sales.md) (55), [Revenue operations](work/revenue-operations.md) (53), [Account management](work/account-management.md) (24), [Partner sales](work/partner-sales.md) (10), [Customer success](work/customer-success.md) (9)
 
 ## By field
 
-[Industrial and distribution sales](fields/industrial-and-distribution-sales.md) (342), [Tech sales](fields/tech-sales.md) (96), [Construction sales](fields/construction-sales.md) (90), [CPG sales](fields/cpg-sales.md) (37), [Logistics sales](fields/logistics-sales.md) (28), [Cybersecurity sales](fields/cybersecurity-sales.md) (27), [Insurance sales](fields/insurance-sales.md) (23), [Industrial sales](fields/industrial-sales.md) (21), [Cloud sales](fields/cloud-sales.md) (19), [Media sales](fields/media-sales.md) (19), [Fintech sales](fields/fintech-sales.md) (15), [Food and beverage sales](fields/food-and-beverage-sales.md) (15), [Medical sales](fields/medical-sales.md) (12), [Education sales](fields/education-sales.md) (11), [SaaS sales](fields/saas-sales.md) (10), [AI sales](fields/ai-sales.md) (8), [Advertising sales](fields/advertising-sales.md) (8), [HVAC sales](fields/hvac-sales.md) (6)
+[Industrial and distribution sales](fields/industrial-and-distribution-sales.md) (342), [Tech sales](fields/tech-sales.md) (95), [Construction sales](fields/construction-sales.md) (90), [CPG sales](fields/cpg-sales.md) (37), [Logistics sales](fields/logistics-sales.md) (28), [Cybersecurity sales](fields/cybersecurity-sales.md) (27), [Insurance sales](fields/insurance-sales.md) (23), [Industrial sales](fields/industrial-sales.md) (21), [Cloud sales](fields/cloud-sales.md) (19), [Media sales](fields/media-sales.md) (19), [Fintech sales](fields/fintech-sales.md) (15), [Food and beverage sales](fields/food-and-beverage-sales.md) (15), [Medical sales](fields/medical-sales.md) (12), [Education sales](fields/education-sales.md) (11), [SaaS sales](fields/saas-sales.md) (10), [AI sales](fields/ai-sales.md) (8), [Advertising sales](fields/advertising-sales.md) (8), [HVAC sales](fields/hvac-sales.md) (6)
 
 The field is what the company sells.
 
 ## By state
 
-[Texas](states/texas.md) (79), [California](states/california.md) (58), [Illinois](states/illinois.md) (55), [Washington](states/washington.md) (43), [Pennsylvania](states/pennsylvania.md) (42), [New York](states/new-york.md) (41), [Michigan](states/michigan.md) (36), [Florida](states/florida.md) (29), [Ohio](states/ohio.md) (29), [Wisconsin](states/wisconsin.md) (26), [Virginia](states/virginia.md) (23), [Iowa](states/iowa.md) (22), [Minnesota](states/minnesota.md) (22), [North Carolina](states/north-carolina.md) (21), [Missouri](states/missouri.md) (19), [Georgia](states/georgia.md) (18), [Massachusetts](states/massachusetts.md) (14), [Arizona](states/arizona.md) (13), [Indiana](states/indiana.md) (13), [New Jersey](states/new-jersey.md) (13), [Maryland](states/maryland.md) (12), [Nebraska](states/nebraska.md) (12), [South Carolina](states/south-carolina.md) (11), [South Dakota](states/south-dakota.md) (11), [Tennessee](states/tennessee.md) (11), [Alabama](states/alabama.md) (7), [Colorado](states/colorado.md) (7), [Delaware](states/delaware.md) (7), [Kansas](states/kansas.md) (7), [Kentucky](states/kentucky.md) (7), [Oregon](states/oregon.md) (7), [Utah](states/utah.md) (7), [Louisiana](states/louisiana.md) (6), [North Dakota](states/north-dakota.md) (6), [Idaho](states/idaho.md) (5), [Alaska](states/alaska.md) (4), [Arkansas](states/arkansas.md) (4), [Connecticut](states/connecticut.md) (4), [Mississippi](states/mississippi.md) (4), [Montana](states/montana.md) (4), [Oklahoma](states/oklahoma.md) (4), [New Hampshire](states/new-hampshire.md) (3), [Maine](states/maine.md) (2), [Nevada](states/nevada.md) (2), [New Mexico](states/new-mexico.md) (2), [District of Columbia](states/district-of-columbia.md) (1), [Hawaii](states/hawaii.md) (1), [Vermont](states/vermont.md) (1), [West Virginia](states/west-virginia.md) (1), [Wyoming](states/wyoming.md) (1)
+[Texas](states/texas.md) (79), [California](states/california.md) (58), [Illinois](states/illinois.md) (55), [Washington](states/washington.md) (43), [Pennsylvania](states/pennsylvania.md) (42), [New York](states/new-york.md) (41), [Michigan](states/michigan.md) (36), [Florida](states/florida.md) (29), [Ohio](states/ohio.md) (29), [Wisconsin](states/wisconsin.md) (26), [Virginia](states/virginia.md) (23), [Iowa](states/iowa.md) (22), [Minnesota](states/minnesota.md) (22), [North Carolina](states/north-carolina.md) (21), [Missouri](states/missouri.md) (19), [Georgia](states/georgia.md) (18), [Arizona](states/arizona.md) (13), [Indiana](states/indiana.md) (13), [Massachusetts](states/massachusetts.md) (13), [New Jersey](states/new-jersey.md) (13), [Maryland](states/maryland.md) (12), [Nebraska](states/nebraska.md) (12), [South Carolina](states/south-carolina.md) (11), [South Dakota](states/south-dakota.md) (11), [Tennessee](states/tennessee.md) (11), [Alabama](states/alabama.md) (7), [Colorado](states/colorado.md) (7), [Delaware](states/delaware.md) (7), [Kansas](states/kansas.md) (7), [Kentucky](states/kentucky.md) (7), [Oregon](states/oregon.md) (7), [Utah](states/utah.md) (7), [Louisiana](states/louisiana.md) (6), [North Dakota](states/north-dakota.md) (6), [Idaho](states/idaho.md) (5), [Alaska](states/alaska.md) (4), [Arkansas](states/arkansas.md) (4), [Connecticut](states/connecticut.md) (4), [Mississippi](states/mississippi.md) (4), [Montana](states/montana.md) (4), [Oklahoma](states/oklahoma.md) (4), [New Hampshire](states/new-hampshire.md) (3), [Maine](states/maine.md) (2), [Nevada](states/nevada.md) (2), [New Mexico](states/new-mexico.md) (2), [District of Columbia](states/district-of-columbia.md) (1), [Hawaii](states/hawaii.md) (1), [Vermont](states/vermont.md) (1), [West Virginia](states/west-virginia.md) (1), [Wyoming](states/wyoming.md) (1)
 
 ## By city
 
-[Dallas-Fort Worth](cities/dallas-fort-worth.md) (30), [Chicago](cities/chicago.md) (29), [New York](cities/new-york.md) (29), [San Francisco](cities/san-francisco.md) (23), [Austin](cities/austin.md) (16), [Los Angeles](cities/los-angeles.md) (14), [Seattle](cities/seattle.md) (14), [St. Louis](cities/st-louis.md) (14), [Washington DC](cities/washington-dc.md) (13), [Atlanta](cities/atlanta.md) (12), [Detroit](cities/detroit.md) (12), [Houston](cities/houston.md) (12), [Milwaukee](cities/milwaukee.md) (12), [Phoenix](cities/phoenix.md) (11), [Boston](cities/boston.md) (10), [Philadelphia](cities/philadelphia.md) (10), [Cleveland](cities/cleveland.md) (9), [Minneapolis](cities/minneapolis.md) (9), [San Antonio](cities/san-antonio.md) (8), [Charlotte](cities/charlotte.md) (7), [Columbus](cities/columbus.md) (7), [Grand Rapids](cities/grand-rapids.md) (7), [Kansas City](cities/kansas-city.md) (7), [Miami](cities/miami.md) (7), [Salt Lake City](cities/salt-lake-city.md) (7), [Cincinnati](cities/cincinnati.md) (6), [Greensboro](cities/greensboro.md) (6), [Indianapolis](cities/indianapolis.md) (6), [Nashville](cities/nashville.md) (6), [Pittsburgh](cities/pittsburgh.md) (6), [Portland](cities/portland.md) (6), [San Diego](cities/san-diego.md) (6), [Tampa](cities/tampa.md) (6), [Baltimore](cities/baltimore.md) (5), [Boise](cities/boise.md) (5)
+[Dallas-Fort Worth](cities/dallas-fort-worth.md) (30), [Chicago](cities/chicago.md) (29), [New York](cities/new-york.md) (29), [San Francisco](cities/san-francisco.md) (23), [Austin](cities/austin.md) (16), [Los Angeles](cities/los-angeles.md) (14), [Seattle](cities/seattle.md) (14), [St. Louis](cities/st-louis.md) (14), [Washington DC](cities/washington-dc.md) (13), [Atlanta](cities/atlanta.md) (12), [Detroit](cities/detroit.md) (12), [Houston](cities/houston.md) (12), [Milwaukee](cities/milwaukee.md) (12), [Phoenix](cities/phoenix.md) (11), [Philadelphia](cities/philadelphia.md) (10), [Boston](cities/boston.md) (9), [Cleveland](cities/cleveland.md) (9), [Minneapolis](cities/minneapolis.md) (9), [San Antonio](cities/san-antonio.md) (8), [Charlotte](cities/charlotte.md) (7), [Columbus](cities/columbus.md) (7), [Grand Rapids](cities/grand-rapids.md) (7), [Kansas City](cities/kansas-city.md) (7), [Miami](cities/miami.md) (7), [Salt Lake City](cities/salt-lake-city.md) (7), [Cincinnati](cities/cincinnati.md) (6), [Greensboro](cities/greensboro.md) (6), [Indianapolis](cities/indianapolis.md) (6), [Nashville](cities/nashville.md) (6), [Pittsburgh](cities/pittsburgh.md) (6), [Portland](cities/portland.md) (6), [San Diego](cities/san-diego.md) (6), [Tampa](cities/tampa.md) (6), [Baltimore](cities/baltimore.md) (5), [Boise](cities/boise.md) (5)
 
 ## By company
 
@@ -63,7 +63,7 @@ The field is what the company sells.
 
 ## The newest jobs
 
-299 jobs, at most 5 of each company. The other 486 are on the pages by state, city, field and company above.
+299 jobs, at most 5 of each company. The other 485 are on the pages by state, city, field and company above.
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
@@ -343,7 +343,6 @@ The field is what the company sells.
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Clearwater, FL |  | Nov 1 |
 | Townsquare Media | [Sales Internship, Townsquare Media Group – Boise](https://salesjobs.now/jobs/sales-internship-townsquare-media-group-boise-1c01e4339ad1?utm_source=github&utm_medium=sales-internship-list) | Boise, ID |  | Oct 31 |
 | Smithfield Foods | [Fresh Sales Summer Intern](https://salesjobs.now/jobs/fresh-sales-summer-intern-9ef0a5b4be0d?utm_source=github&utm_medium=sales-internship-list)<br>Students who have completed sophomore year · 10 weeks | Smithfield, VA |  | Oct 31 |
-| PTC | [Inside Sales Intern (Summer 2027)](https://salesjobs.now/jobs/inside-sales-intern-summer-2027-57e8b39750bb?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship | Boston, MA | $25–$27/hr | Oct 31 |
 | Motorola Solutions | [Global Sales Operations - 2027 Internship](https://salesjobs.now/jobs/global-sales-operations-2027-internship-1f228b7657b1?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 or later · No visa sponsorship | Chicago, IL |  | Oct 31 |
 | Ecolab | [Food, Beverage, Dairy Plant Sanitation - Technical Sales Intern](https://salesjobs.now/jobs/food-beverage-dairy-plant-sanitation-technical-sales-intern-b6b5df632cd7?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2027 to June 2028 · Starts June 1, 11 weeks · No visa sponsorship · Moving help may be available | Grand Rapids, MI | $23.00–$25.00/hr | Oct 31 |
 | Ecolab | [Engineering Technical Sales Intern](https://salesjobs.now/jobs/engineering-technical-sales-intern-5ed91b5ccc36?utm_source=github&utm_medium=sales-internship-list)<br>Engineering undergrads graduating Dec 2027, Summer 2028 · Starts June 1, 11 weeks · No visa sponsorship · Possible help with moving | Saint Louis, MO | $23.00–$25.00/hr | Oct 31 |
@@ -366,6 +365,7 @@ The field is what the company sells.
 | Axos | [Enablement Intern](https://salesjobs.now/jobs/enablement-intern-170a71439d93?utm_source=github&utm_medium=sales-internship-list)<br>May 25 to September 3, 12 weeks | Centennial, CO | $20–$25/hr | Oct 26 |
 | Keysight | [RF/uW Solution Engineering Intern](https://salesjobs.now/jobs/rf-uw-solution-engineering-intern-04c1b2e2ea79?utm_source=github&utm_medium=sales-internship-list)<br>Electrical engineering students · US citizens only · Help with moving | Columbia, MD |  | Oct 22 |
 | Trace3 | [Technology Sales Intern](https://salesjobs.now/jobs/technology-sales-intern-c60c085395d0?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · 12 weeks · GPA 2.5 or higher | Dallas, TX | $18–$22/hr | Oct 21 |
+| The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-9e661b9315a8?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · GPA 3.0 or higher | Grand Rapids, MI |  | Oct 21 |
 
 ## Missing a company, or is a job closed?
 

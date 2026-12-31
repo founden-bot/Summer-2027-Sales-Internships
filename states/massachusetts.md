@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Massachusetts: summer and spring 2027"
-description: "14 open sales internships in Massachusetts, at ALKU, PTC, Aerotek and others. Updated every day."
+description: "13 open sales internships in Massachusetts, at ALKU, Aerotek, Bimbo Bakeries USA and others. Updated every day."
 ---
 
 # Sales internships in Massachusetts: summer and spring 2027
 
-**14 open at 12 companies, newest first. Updated Dec 30, 2026.**
+**13 open at 12 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Massachusetts on SalesJobs.Now](https://salesjobs.now/massachusetts-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -21,7 +21,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | PTC | [Strategic Technology Alliances Intern (Summer 2027)](https://salesjobs.now/jobs/strategic-technology-alliances-intern-summer-2027-6f93522887ce?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or master's students · 10 weeks · No visa sponsorship | Boston, MA | $25–$28/hr | Dec 11 |
 | Coca-Cola Beverages Northeast | [Sales & Operations Intern - Greenfield, MA](https://salesjobs.now/jobs/sales-operations-intern-greenfield-ma-ad4a800e9dfd?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduates or recent graduates · Starts May 18, 12 weeks | Greenfield, MA | $20.00/hr | Nov 25 |
 | Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-9753d9d401ad?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | Woburn, MA | $24.04/hr | Nov 10 |
-| PTC | [Inside Sales Intern (Summer 2027)](https://salesjobs.now/jobs/inside-sales-intern-summer-2027-57e8b39750bb?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship | Boston, MA | $25–$27/hr | Oct 31 |
 | Hewlett Packard Enterprise | [Sales Cyber Security Intern](https://salesjobs.now/jobs/sales-cyber-security-intern-cc24a4168a3b?utm_source=github&utm_medium=sales-internship-list) | Westford, MA | $26–$30/hr | Oct 27 |
 | Bimbo Bakeries USA | [Sales Intern](https://salesjobs.now/jobs/sales-intern-2ec3fc264328?utm_source=github&utm_medium=sales-internship-list) | Wilmington, MA | $19–$21/hr | Oct 12 |
 | Clean Harbors | [Sales Intern IS / Summer 2027](https://salesjobs.now/jobs/sales-intern-is-summer-2027-f6635b5bd90e?utm_source=github&utm_medium=sales-internship-list)<br>Sales or Business students · May 17 to August | Norwell, MA | $20/hr | Oct 1 |
