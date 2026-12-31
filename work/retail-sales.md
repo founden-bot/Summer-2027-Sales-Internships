@@ -1,11 +1,11 @@
 ---
 title: "Retail sales internships: summer and spring 2027"
-description: "55 open retail sales internships, at Sherwin-Williams, Steinhafels, David Weekley Homes and others. Updated every day."
+description: "39 open retail sales internships, at Sherwin-Williams, David Weekley Homes, Hilton Grand Vacations and others. Updated every day."
 ---
 
 # Retail sales internships: summer and spring 2027
 
-**55 open at 14 companies, newest first. Updated Dec 31, 2026.**
+**39 open at 11 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -22,23 +22,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Travel + Leisure Co. | [Summer Sales Internship](https://salesjobs.now/jobs/summer-sales-internship-12018d4523e2?utm_source=github&utm_medium=sales-internship-list) | Williamsburg | $20/hr | Nov 23 |
 | Renewal by Andersen Metro & Midwest | [Sales and Marketing Intern](https://salesjobs.now/jobs/sales-and-marketing-intern-3bd3124a0cb4?utm_source=github&utm_medium=sales-internship-list) | Nashville, TN | $18/hr | Nov 20 |
 | Hermès | [Sales and Communication Intern (2027 Semester 1) - Generation H](https://salesjobs.now/jobs/sales-and-communication-intern-2027-semester-1-generation-h-c621064ea8e3?utm_source=github&utm_medium=sales-internship-list)<br>January 11 to June 28 | New York, NY | $20/hr | Nov 20 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-2ebb2884c246?utm_source=github&utm_medium=sales-internship-list) | Appleton, WI |  | Nov 18 |
 | Sherwin-Williams | [2027 Management and Sales Intern (Chicago Metro - North Suburbs)](https://salesjobs.now/jobs/2027-management-and-sales-intern-chicago-metro-north-suburbs-7cf30b1620fd?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship | Schaumburg, IL and 27 more places |  | Nov 13 |
 | David Weekley Homes | [Summer 2027 Sales Internship](https://salesjobs.now/jobs/summer-2027-sales-internship-a745e6557513?utm_source=github&utm_medium=sales-internship-list) | Charlotte, NC |  | Nov 13 |
-| Builders FirstSource | [Sales Internship - Charlotte, NC (Summer 2027)](https://salesjobs.now/jobs/sales-internship-charlotte-nc-summer-2027-d0b0237b8139?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students, juniors and seniors preferred · GPA 3.0 or higher | Charlotte, NC |  | Nov 12 |
-| Enterprise Mobility | [Sales Intern](https://salesjobs.now/jobs/sales-intern-90ad8a0fd75c?utm_source=github&utm_medium=sales-internship-list)<br>College students graduating by Spring 2028 · Starts May, 10 weeks · No visa sponsorship | Montana | $17/hr | Nov 10 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-00325061307c?utm_source=github&utm_medium=sales-internship-list) | Vernon Hills, IL |  | Nov 9 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-a61f1243b666?utm_source=github&utm_medium=sales-internship-list) | Crystal Lake, IL |  | Nov 9 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-113147590141?utm_source=github&utm_medium=sales-internship-list) | Oak Creek, WI |  | Nov 9 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-75d176ad140d?utm_source=github&utm_medium=sales-internship-list) | Green Bay, WI |  | Nov 9 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-c3dbdcc8f006?utm_source=github&utm_medium=sales-internship-list) | Waukesha, WI |  | Nov 9 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-f19a133329ec?utm_source=github&utm_medium=sales-internship-list) | Madison, WI |  | Nov 9 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-f2271388a069?utm_source=github&utm_medium=sales-internship-list) | Downers Grove, IL |  | Nov 9 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-fc7403e14aeb?utm_source=github&utm_medium=sales-internship-list) | Greenfield, WI |  | Nov 9 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-e9d783053b60?utm_source=github&utm_medium=sales-internship-list) | Menomonee Falls, WI |  | Nov 9 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-4e792cfa10b5?utm_source=github&utm_medium=sales-internship-list) | Kenosha, WI |  | Nov 9 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-e637a04b2d8c?utm_source=github&utm_medium=sales-internship-list) | Schaumburg, IL |  | Nov 9 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-f2cd01a3f582?utm_source=github&utm_medium=sales-internship-list) | Harwood Heights, IL |  | Nov 9 |
 | Sherwin-Williams | [2027 Management and Sales Summer Internship (Twin Cities)](https://salesjobs.now/jobs/2027-management-and-sales-summer-internship-twin-cities-f3a20f727ecf?utm_source=github&utm_medium=sales-internship-list)<br>College students, rising juniors and seniors preferred · 10 weeks · No visa sponsorship | Burnsville, MN and 12 more places |  | Nov 7 |
 | Sherwin-Williams | [2027 Management and Sales Summer Internship (Hawaii)](https://salesjobs.now/jobs/2027-management-and-sales-summer-internship-hawaii-67cdb3971067?utm_source=github&utm_medium=sales-internship-list)<br>College students, juniors and seniors preferred · 10 weeks · No visa sponsorship | Honolulu, HI |  | Nov 7 |
 | Sherwin-Williams | [2027 Management and Sales Intern- San Antonio](https://salesjobs.now/jobs/2027-management-and-sales-intern-san-antonio-ebe2585d642d?utm_source=github&utm_medium=sales-internship-list)<br>College students; juniors and seniors preferred · 10 weeks · No visa sponsorship | San Antonio, TX |  | Nov 7 |
@@ -65,6 +50,5 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sherwin-Williams | [Management and Sales Summer 2027 Internship (Kansas City District)](https://salesjobs.now/jobs/management-and-sales-summer-2027-internship-kansas-city-district-baeebf01e5af?utm_source=github&utm_medium=sales-internship-list)<br>College students; juniors or seniors preferred · 10 weeks · No visa sponsorship | Lenexa, KS and 3 more places |  | Sep 11 |
 | Sherwin-Williams | [2027 Management and Sales Internship - Arizona District](https://salesjobs.now/jobs/2027-management-and-sales-internship-arizona-district-1637a689677f?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship | Tucson, AZ |  | Sep 11 |
 | Shaw Industries | [Residential Sales Intern](https://salesjobs.now/jobs/residential-sales-intern-bd0f7defd2a5?utm_source=github&utm_medium=sales-internship-list)<br>Rising college seniors · 6 weeks · Housing provided | Dalton, GA |  | Sep 10 |
-| David Weekley Homes | [Summer 2027 Sales Intern](https://salesjobs.now/jobs/summer-2027-sales-intern-c5e62aea8185?utm_source=github&utm_medium=sales-internship-list) | San Antonio, TX |  | Sep 9 |
 | David Weekley Homes | [Summer 2027 Sales Intern](https://salesjobs.now/jobs/summer-2027-sales-intern-1044f9c211c5?utm_source=github&utm_medium=sales-internship-list) | Austin, TX |  | Sep 9 |
 | Sherwin-Williams | [2027 Management & Sales Summer Intern - Dallas Fort Worth](https://salesjobs.now/jobs/2027-management-sales-summer-intern-dallas-fort-worth-188172185639?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship | Irving, TX and 12 more places |  | Sep 8 |

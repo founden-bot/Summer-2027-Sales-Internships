@@ -1,11 +1,11 @@
 ---
 title: "Food and beverage sales internships: summer and spring 2027"
-description: "15 open food and beverage sales internships, at Keurig Dr Pepper, Campbell's, Celsius and others. Updated every day."
+description: "12 open food and beverage sales internships, at Keurig Dr Pepper, Campbell's, Gordon Food Service and others. Updated every day."
 ---
 
 # Food and beverage sales internships: summer and spring 2027
 
-**15 open at 10 companies, newest first. Updated Dec 31, 2026.**
+**12 open at 8 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,8 +13,6 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Celsius | [Field Sales Internship - Philadelphia](https://salesjobs.now/jobs/field-sales-internship-philadelphia-73be4d570432?utm_source=github&utm_medium=sales-internship-list) | Philadelphia, PA | $22/hr | Dec 28 |
-| Celsius | [Field Sales Internship - Dallas](https://salesjobs.now/jobs/field-sales-internship-dallas-b8c3e66677b4?utm_source=github&utm_medium=sales-internship-list) | Dallas, TX | $22/hr | Dec 28 |
 | Red Bull | [2027 Internship, Summer - Sales and Service](https://salesjobs.now/jobs/2027-internship-summer-sales-and-service-4cb126b44387?utm_source=github&utm_medium=sales-internship-list)<br>College students who can receive credit | Harrison, NJ |  | Dec 15 |
 | Mars | [Summer 2027 Mars Snacking Sales Internship](https://salesjobs.now/jobs/summer-2027-mars-snacking-sales-internship-6d1f69bf3ad0?utm_source=github&utm_medium=sales-internship-list)<br>Students in their last summer before graduating · 10 weeks · No visa sponsorship | Chicago, IL |  | Dec 9 |
 | The Hershey Company | [Intern Sales Strategy & Planning (Summer 2027)](https://salesjobs.now/jobs/intern-sales-strategy-planning-summer-2027-b2e33aed6c11?utm_source=github&utm_medium=sales-internship-list)<br>Students done with sophomore year before starting · No visa sponsorship · GPA 3.0 or higher | Hershey, PA |  | Dec 1 |
@@ -24,7 +22,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Campbell's | [Field Sales Execution Intern](https://salesjobs.now/jobs/field-sales-execution-intern-579afbc7f671?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors or final-year graduate students · No visa sponsorship | Camden, NJ |  | Nov 4 |
 | Gordon Food Service | [Sales Internship](https://salesjobs.now/jobs/sales-internship-b035e84fe9bd?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors · 10 weeks · Housing allowance, based on location | Imperial, PA |  | Nov 2 |
 | Smithfield Foods | [Fresh Sales Summer Intern](https://salesjobs.now/jobs/fresh-sales-summer-intern-9ef0a5b4be0d?utm_source=github&utm_medium=sales-internship-list)<br>Students who have completed sophomore year · 10 weeks | Smithfield, VA |  | Oct 31 |
-| Reyes Holdings | [Sales Instructional Design Internship](https://salesjobs.now/jobs/sales-instructional-design-internship-67d289067d03?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 to June 2028 · 12 weeks · No visa sponsorship | Caledonia, MI | $23.00/hr | Sep 30 |
 | Keurig Dr Pepper | [Summer 2027 Intern - Field Sales Management (Irving, TX)](https://salesjobs.now/jobs/summer-2027-intern-field-sales-management-irving-tx-8c796dabac02?utm_source=github&utm_medium=sales-internship-list)<br>Juniors graduating Fall 2027 or Spring 2028 · June 7 to August 13 · No visa sponsorship | Irving, TX | $28.00/hr | Aug 20 |
 | Keurig Dr Pepper | [Summer 2027 Intern - Field Sales Management (Indianapolis, IN)](https://salesjobs.now/jobs/summer-2027-intern-field-sales-management-indianapolis-in-04229341f2ae?utm_source=github&utm_medium=sales-internship-list)<br>Juniors graduating Fall 2027 or Spring 2028 · June 7 to August 13 · No visa sponsorship | Indianapolis, IN | $28.00/hr | Aug 20 |
 | Keurig Dr Pepper | [Summer 2027 Intern - Field Sales Management (Houston, TX)](https://salesjobs.now/jobs/summer-2027-intern-field-sales-management-houston-tx-11b4ea906a00?utm_source=github&utm_medium=sales-internship-list)<br>Juniors graduating Fall 2027 or Spring 2028 · June 7 to August 13 · No visa sponsorship | Houston, TX | $28.00/hr | Aug 20 |

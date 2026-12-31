@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in New York: summer and spring 2027"
-description: "29 open sales internships in and around New York, at iHeartMedia, CLEAR, S&P Global and others. Updated every day."
+description: "28 open sales internships in and around New York, at iHeartMedia, CLEAR, S&P Global and others. Updated every day."
 ---
 
 # Sales internships in New York: summer and spring 2027
 
-**29 open at 19 companies, newest first. Updated Dec 31, 2026.**
+**28 open at 18 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [New York on SalesJobs.Now](https://salesjobs.now/new-york-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -19,7 +19,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Tarte Cosmetics | [Summer 2027 Key Accounts Internship](https://salesjobs.now/jobs/summer-2027-key-accounts-internship-06794d1b3c18?utm_source=github&utm_medium=sales-internship-list)<br>Current college students, seniors preferred | New York | $21/hr | Dec 23 |
 | MongoDB | [2027 - Sales Intern, US](https://salesjobs.now/jobs/2027-sales-intern-us-768255f14e03?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating Fall 2027 to Summer 2028 · May 24 to August 13, 12 weeks · No visa sponsorship | Austin, TX and 1 more place | $56,160/yr | Dec 22 |
 | The Leading Hotels of the World | [Sales Intern](https://salesjobs.now/jobs/sales-intern-79ebf2ebda6a?utm_source=github&utm_medium=sales-internship-list)<br>Current students or recent bachelor's graduates · February to July | New York | $19.00/hr | Dec 18 |
-| Centric Brands | [Sales Intern - Summer 2027 Internship Program](https://salesjobs.now/jobs/sales-intern-summer-2027-internship-program-3c9702f10f47?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors, rising seniors, recent graduates · June to August, 10 weeks · Apply by January 8 | New York, NY | $22/hr | Dec 16 |
 | S&P Global | [Summer intern, Inside Sales](https://salesjobs.now/jobs/summer-intern-inside-sales-1fd9ff920956?utm_source=github&utm_medium=sales-internship-list)<br>Graduating May 2027, May 2028; master's welcome · No visa sponsorship | New York, NY | $25–$30/hr | Dec 11 |
 | S&P Global | [Summer Intern, Americas Sales Strategy](https://salesjobs.now/jobs/summer-intern-americas-sales-strategy-035d2660ee91?utm_source=github&utm_medium=sales-internship-list)<br>Graduating May 2027 to May 2028, or master's · No visa sponsorship | New York, NY | $25–$30/hr | Dec 11 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-8cf3730b2bf5?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | New York, NY | $23.50/hr | Dec 10 |

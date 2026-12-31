@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Chicago: summer and spring 2027"
-description: "29 open sales internships in and around Chicago, at Sherwin-Williams, Bosch, Steinhafels and others. Updated every day."
+description: "24 open sales internships in and around Chicago, at Sherwin-Williams, Bosch, Motorola Solutions and others. Updated every day."
 ---
 
 # Sales internships in Chicago: summer and spring 2027
 
-**29 open at 20 companies, newest first. Updated Dec 31, 2026.**
+**24 open at 18 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Chicago on SalesJobs.Now](https://salesjobs.now/chicago-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| CDW | [2027 Sales Contact Center Internship - Chicago](https://salesjobs.now/jobs/2027-sales-contact-center-internship-chicago-670c48686adf?utm_source=github&utm_medium=sales-internship-list) | Chicago, IL and 1 more place | $19/hr | Dec 30 |
 | Codal | [Sales Intern - Summer 2027 Internship](https://salesjobs.now/jobs/sales-intern-summer-2027-internship-db369316723e?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2027 or May 2028 · Starts June 1, 10 weeks | Chicago, IL | $27–$34/hr | Dec 28 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-f2d75b9338a5?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | Chicago, IL | $22/hr | Dec 23 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-8e832f84aba7?utm_source=github&utm_medium=sales-internship-list)<br>Students in sales or related majors | Chicago, IL | $20.45–$30.70/hr | Dec 15 |
@@ -23,15 +24,9 @@ Every job here was still on its company's own careers page at our last reading, 
 | C.H. Robinson | [Customer Success Intern (Summer 2027)](https://salesjobs.now/jobs/customer-success-intern-summer-2027-a9886cc09c10?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors preferred | Chicago, IL | $15–$30/hr | Dec 3 |
 | Uber Freight | [Sales Intern, Mid Market (Summer 2027)](https://salesjobs.now/jobs/sales-intern-mid-market-summer-2027-ae077f73dd10?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors graduating Dec 2027, June 2028 · June 14 to August 20, 10 weeks | Chicago, IL |  | Dec 1 |
 | Waste Connections | [Sales Internship Summer 2027](https://salesjobs.now/jobs/sales-internship-summer-2027-728acf6ff93b?utm_source=github&utm_medium=sales-internship-list)<br>Housing help as needed | Elk Grove Village, IL |  | Nov 23 |
-| Gallagher | [U.S. Internship - Sales - ALL LOCATIONS](https://salesjobs.now/jobs/u-s-internship-sales-all-locations-4e081a94f7b9?utm_source=github&utm_medium=sales-internship-list)<br>Sophomores and juniors graduating Dec 2027, June 2029 · June 7 to August 6 · US citizens and permanent residents only | Rolling Meadows, IL and 7 more places |  | Nov 17 |
 | Sherwin-Williams | [2027 Management and Sales Intern (Chicago Metro - North Suburbs)](https://salesjobs.now/jobs/2027-management-and-sales-intern-chicago-metro-north-suburbs-7cf30b1620fd?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship | Schaumburg, IL and 27 more places |  | Nov 13 |
 | Pella | [Sales Subsidiary Intern - Summer 2027](https://salesjobs.now/jobs/sales-subsidiary-intern-summer-2027-b233f926a324?utm_source=github&utm_medium=sales-internship-list)<br>May to August | Chicago, IL | $23.00/hr | Nov 10 |
-| Aerotek | [Sales Internship (Schaumburg, IL)](https://salesjobs.now/jobs/sales-internship-schaumburg-il-2b0808678c42?utm_source=github&utm_medium=sales-internship-list)<br>College students, rising seniors preferred · 10 weeks | Schaumburg, IL |  | Nov 10 |
-| Aerotek | [Sales Internship (Deerfield, IL)](https://salesjobs.now/jobs/sales-internship-deerfield-il-52eb82f71310?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks | Deerfield, IL |  | Nov 10 |
 | Vizient | [2027 Summer Internship – Data & Digital Sales Operations](https://salesjobs.now/jobs/2027-summer-internship-data-digital-sales-operations-645252616910?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate, graduate and doctoral students · June 1 to August 6, 10 weeks | Chicago, IL | $25/hr | Nov 9 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-00325061307c?utm_source=github&utm_medium=sales-internship-list) | Vernon Hills, IL |  | Nov 9 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-f2271388a069?utm_source=github&utm_medium=sales-internship-list) | Downers Grove, IL |  | Nov 9 |
-| Steinhafels | [Sales and Leadership Internship](https://salesjobs.now/jobs/sales-and-leadership-internship-e637a04b2d8c?utm_source=github&utm_medium=sales-internship-list) | Schaumburg, IL |  | Nov 9 |
 | Motorola Solutions | [Global Sales Operations - 2027 Internship](https://salesjobs.now/jobs/global-sales-operations-2027-internship-1f228b7657b1?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 or later · No visa sponsorship | Chicago, IL |  | Oct 31 |
 | Motorola Solutions | [COEE Presales System Engineer (2027 Internship)](https://salesjobs.now/jobs/coee-presales-system-engineer-2027-internship-1e696bd9d10f?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or master's students graduating December 2027+ | Chicago, IL |  | Oct 26 |
 | Sherwin-Williams | [2027 Management and Sales Intern (Chicago Metro - West Suburbs)](https://salesjobs.now/jobs/2027-management-and-sales-intern-chicago-metro-west-suburbs-35bc25783293?utm_source=github&utm_medium=sales-internship-list)<br>College students; juniors and seniors preferred · 10 weeks · No visa sponsorship | Schaumburg, IL and 22 more places |  | Oct 15 |

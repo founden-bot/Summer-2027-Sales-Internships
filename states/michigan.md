@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Michigan: summer and spring 2027"
-description: "36 open sales internships in Michigan, at The Kendall Group, Enterprise Mobility, United Rentals and others. Updated every day."
+description: "30 open sales internships in Michigan, at The Kendall Group, United Rentals, Ally Logistics and others. Updated every day."
 ---
 
 # Sales internships in Michigan: summer and spring 2027
 
-**36 open at 29 companies, newest first. Updated Dec 31, 2026.**
+**30 open at 25 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Michigan on SalesJobs.Now](https://salesjobs.now/michigan-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -23,11 +23,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Cummins | [ECJV - Sales Intern](https://salesjobs.now/jobs/ecjv-sales-intern-31ece307515f?utm_source=github&utm_medium=sales-internship-list)<br>Full-time college or graduate students · Starts May, 10 weeks · GPA 2.5 or higher | Galesburg, MI |  | Nov 18 |
 | Dow | [2026-2027 Campus Internship - Sales](https://salesjobs.now/jobs/2026-2027-campus-internship-sales-150c427bc8db?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors, seniors, or master's students · 12 weeks · No visa sponsorship · GPA 3.0 or higher · Moving help for qualifying students | Midland, MI |  | Nov 17 |
 | Bosch | [Sales Intern](https://salesjobs.now/jobs/sales-intern-30433976ff09?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's (juniors, seniors preferred) or Master's students · No visa sponsorship · GPA 3.0 or higher | Plymouth, MI |  | Nov 17 |
-| Enterprise Mobility | [Business to Business Sales Internship Warren](https://salesjobs.now/jobs/business-to-business-sales-internship-warren-86bd3f00a62a?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors graduating by Spring 2028 · 10 weeks · No visa sponsorship | Michigan | $18/hr | Nov 11 |
-| Enterprise Mobility | [Business to Business Sales Internship Romulus](https://salesjobs.now/jobs/business-to-business-sales-internship-romulus-ce103c0f48a4?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors graduating by Spring 2028 · 10 weeks · No visa sponsorship | Michigan | $18/hr | Nov 11 |
-| Enterprise Mobility | [Business to Business Sales Internship Grand Rapids](https://salesjobs.now/jobs/business-to-business-sales-internship-grand-rapids-ea7209b860c8?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors graduating by Spring 2028 · 10 weeks · No visa sponsorship | Michigan | $18/hr | Nov 10 |
-| Aerotek | [Sales Internship - Flint, MI](https://salesjobs.now/jobs/sales-internship-flint-mi-416bd7b696b2?utm_source=github&utm_medium=sales-internship-list)<br>College students, rising seniors preferred · 10 weeks | Flint, MI | $19.23/hr | Nov 10 |
-| United Wholesale Mortgage | [\*\*Spring 2027 Grads\*\* Sales Summer Internship Program](https://salesjobs.now/jobs/spring-2027-grads-sales-summer-internship-program-4a134b06b51f?utm_source=github&utm_medium=sales-internship-list)<br>Seniors graduating with a bachelor's in 2027 · May 17 to August 6, 12 weeks · No visa sponsorship | Pontiac, MI |  | Nov 9 |
 | Grainger | [On-Campus Sales Intern - University of Michigan](https://salesjobs.now/jobs/on-campus-sales-intern-university-of-michigan-491f0f7fde10?utm_source=github&utm_medium=sales-internship-list)<br>Michigan students graduating Dec 2026, June 2027 · No visa sponsorship · GPA 3.0 or higher | ANN Arbor, MI | $19.00/hr | Nov 7 |
 | RR Donnelley | [Sales Intern - Summer 2027](https://salesjobs.now/jobs/sales-intern-summer-2027-fa23911332da?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors | Madison Heights, MI | $18/hr | Nov 4 |
 | Ally Logistics | [Sales Internship (Summer 2027)](https://salesjobs.now/jobs/sales-internship-summer-2027-91da42b525ca?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · 12 weeks | Grand Rapids, MI |  | Nov 4 |
@@ -41,7 +36,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Aptiv | [Sales Intern](https://salesjobs.now/jobs/sales-intern-50a0e1c4a9ab?utm_source=github&utm_medium=sales-internship-list)<br>GPA 3.0 or higher | Troy, MI |  | Oct 8 |
 | The Kendall Group | [Sales & Marketing Intern](https://salesjobs.now/jobs/sales-marketing-intern-8e1ce3c186c6?utm_source=github&utm_medium=sales-internship-list)<br>Associate, bachelor's or graduate students · 10 weeks · GPA 3.0 or higher | Clinton Twp, MI |  | Oct 6 |
 | Sherwin-Williams | [2027 Management and Sales Summer Internship (Detroit)](https://salesjobs.now/jobs/2027-management-and-sales-summer-internship-detroit-4a795f0037f0?utm_source=github&utm_medium=sales-internship-list)<br>Current college students · 10 weeks · No visa sponsorship | Detroit, MI and 24 more places |  | Oct 5 |
-| Reyes Holdings | [Sales Instructional Design Internship](https://salesjobs.now/jobs/sales-instructional-design-internship-67d289067d03?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 to June 2028 · 12 weeks · No visa sponsorship | Caledonia, MI | $23.00/hr | Sep 30 |
 | Wilbur-Ellis | [Agriculture Sales Intern (Edmore or Pewamo, MI)](https://salesjobs.now/jobs/agriculture-sales-intern-edmore-or-pewamo-mi-1eebbde0d689?utm_source=github&utm_medium=sales-internship-list)<br>12 weeks | Edmore, MI | $17.00–$24.00/hr | Sep 28 |
 | Fox Corporation | [Summer 2027 FOX Corporation Internship Program - Ad Sales - Detroit](https://salesjobs.now/jobs/summer-2027-fox-corporation-internship-program-ad-sales-detroit-c10f69ec0542?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and above, including grad students · June 7 to August 13 · Apply by January 10 | Detroit, MI | $20.00/hr | Sep 28 |
 | The Kendall Group | [Sales Intern](https://salesjobs.now/jobs/sales-intern-04aa8d1a8049?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · GPA 3.0 or higher | Clinton Twp, MI |  | Sep 24 |

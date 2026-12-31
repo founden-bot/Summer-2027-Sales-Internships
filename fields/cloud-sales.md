@@ -1,11 +1,11 @@
 ---
 title: "Cloud sales internships: summer and spring 2027"
-description: "19 open cloud sales internships, at Hewlett Packard Enterprise, GlobalFoundries, Micron and others. Updated every day."
+description: "18 open cloud sales internships, at Hewlett Packard Enterprise, GlobalFoundries, Micron and others. Updated every day."
 ---
 
 # Cloud sales internships: summer and spring 2027
 
-**19 open at 11 companies, newest first. Updated Dec 31, 2026.**
+**18 open at 10 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -22,7 +22,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Hewlett Packard Enterprise | [Networking Security Sales Intern](https://salesjobs.now/jobs/networking-security-sales-intern-71b7e4eb072b?utm_source=github&utm_medium=sales-internship-list) | Spring, TX | $26–$30/hr | Nov 19 |
 | Lenovo | [Lenovo Accelerated Sales Rotational Program Intern (LASR) - Summer 2027](https://salesjobs.now/jobs/lenovo-accelerated-sales-rotational-program-intern-lasr-summer-2027-b58f097a540a?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students graduating May 2027, May 2028 · May 17 to July 23 · No visa sponsorship · GPA 3.2 or higher | Morrisville, NC |  | Nov 17 |
 | Texas Instruments | [Sales, Marketing, and Content Enablement Intern](https://salesjobs.now/jobs/sales-marketing-and-content-enablement-intern-73becc421cfd?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship · GPA 3.0 or higher | Dallas, TX |  | Nov 16 |
-| Shure | [Global Sales Enablement Intern](https://salesjobs.now/jobs/global-sales-enablement-intern-13861ab62b40?utm_source=github&utm_medium=sales-internship-list)<br>12 weeks · No visa sponsorship · Housing stipend for relocating onsite interns | Niles, IL | $23–$43/hr | Nov 10 |
 | Micron | [Intern - Revenue Operations](https://salesjobs.now/jobs/intern-revenue-operations-d8ab8799433f?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating September 2027 or later | Boise, ID |  | Nov 10 |
 | Hewlett Packard Enterprise | [Sales Cyber Security Intern](https://salesjobs.now/jobs/sales-cyber-security-intern-cc24a4168a3b?utm_source=github&utm_medium=sales-internship-list) | Westford, MA | $26–$30/hr | Oct 27 |
 | Hewlett Packard Enterprise | [Customer Success Manager Intern](https://salesjobs.now/jobs/customer-success-manager-intern-9119b87ac462?utm_source=github&utm_medium=sales-internship-list) | Alpharetta, GA | $35–$41/hr | Oct 27 |

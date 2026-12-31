@@ -1,11 +1,11 @@
 ---
 title: "Construction sales internships: summer and spring 2027"
-description: "90 open construction sales internships, at United Rentals, Schindler, Johnson Controls and others. Updated every day."
+description: "87 open construction sales internships, at United Rentals, Schindler, Johnson Controls and others. Updated every day."
 ---
 
 # Construction sales internships: summer and spring 2027
 
-**90 open at 15 companies, newest first. Updated Dec 31, 2026.**
+**87 open at 13 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -28,20 +28,20 @@ Every job here was still on its company's own careers page at our last reading, 
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-043d93720951?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Austin, TX |  | Dec 16 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-2975300c9db2?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Crown Point, IN |  | Dec 15 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-ab4ccc33b112?utm_source=github&utm_medium=sales-internship-list)<br>Students in sales or related majors | Channahon, IL | $20.45–$30.70/hr | Dec 15 |
+| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-8e832f84aba7?utm_source=github&utm_medium=sales-internship-list)<br>Students in sales or related majors | Chicago, IL | $20.45–$30.70/hr | Dec 15 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-09a2c3dd28b8?utm_source=github&utm_medium=sales-internship-list)<br>Students in sales or related majors | Dekalb, IL | $20.45–$30.70/hr | Dec 15 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-567a753fa208?utm_source=github&utm_medium=sales-internship-list)<br>Students in sales or related majors | Elk Grove Vlg, IL | $20.45–$30.70/hr | Dec 15 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-623f86a00155?utm_source=github&utm_medium=sales-internship-list)<br>Students in sales or related majors | New Jersey | $20.45–$30.70/hr | Dec 15 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-85bbcd561fcd?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Pennsylvania |  | Dec 15 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-2444a2440b1b?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | East Chicago, IN |  | Dec 15 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-8ed7ce6a1d6c?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Cross Lanes, WV |  | Dec 15 |
-| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-8e832f84aba7?utm_source=github&utm_medium=sales-internship-list)<br>Students in sales or related majors | Chicago, IL | $20.45–$30.70/hr | Dec 15 |
 | Johnson Controls | [Life Safety Fire Systems Sales Representative Intern](https://salesjobs.now/jobs/life-safety-fire-systems-sales-representative-intern-743c54fc7329?utm_source=github&utm_medium=sales-internship-list)<br>Full-time students, sophomore standing by internship · No visa sponsorship | Roswell, GA | $20.00–$23.50/hr | Dec 10 |
-| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-232e80adfce4?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | South Salt Lake, UT |  | Dec 9 |
-| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-c78cabb871e1?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Denver, CO | $19.05–$27.45/hr | Dec 9 |
+| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-7575e1b26fb3?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Deforest, WI |  | Dec 9 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-d74f4ba8fab1?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Minot, ND |  | Dec 9 |
+| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-232e80adfce4?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | South Salt Lake, UT |  | Dec 9 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-14dfb5431e55?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | South St Paul, MN | $19.05–$27.45/hr | Dec 9 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-867a4ad5b1dd?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Cheyenne, WY |  | Dec 9 |
-| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-7575e1b26fb3?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Deforest, WI |  | Dec 9 |
+| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-c78cabb871e1?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Denver, CO | $19.05–$27.45/hr | Dec 9 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-7e7ee3461afc?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Omaha, NE |  | Dec 8 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-b1cd696fac00?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Olathe, KS |  | Dec 8 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-df76d87ec861?utm_source=github&utm_medium=sales-internship-list)<br>Current undergraduate students | Washington, DC |  | Dec 8 |
@@ -56,12 +56,12 @@ Every job here was still on its company's own careers page at our last reading, 
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-6b00970f1ed4?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Wichita, KS |  | Dec 4 |
 | Fortune Brands Innovations | [Inside Sales Intern](https://salesjobs.now/jobs/inside-sales-intern-2e0e176dfca3?utm_source=github&utm_medium=sales-internship-list) | North Olmsted, OH | $33,300–$45,760/yr | Dec 3 |
 | Fortune Brands Innovations | [Inside Sales Intern](https://salesjobs.now/jobs/inside-sales-intern-d2a335aaa294?utm_source=github&utm_medium=sales-internship-list) | Deerfield, IL | $33,300–$45,760/yr | Dec 3 |
+| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-403e88f05840?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Perrysburg, OH |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-135f48a286c8?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Grand Rapids, MI |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-701e12053b27?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Earth City, MO |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-7762c3702cd9?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Belton, MO |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-6ee3ad86a069?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Romulus, MI |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-bd91189d23bb?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | N Kansas City, MO |  | Dec 2 |
-| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-403e88f05840?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Perrysburg, OH |  | Dec 2 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-2dd25cf3bec6?utm_source=github&utm_medium=sales-internship-list)<br>Current undergraduate students | Seattle, WA |  | Dec 1 |
 | Schindler | [Construction Sales Intern](https://salesjobs.now/jobs/construction-sales-intern-3b44e580d0ec?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduates, rising juniors or seniors preferred | Seattle, WA |  | Nov 30 |
 | Schindler | [Construction Sales Intern](https://salesjobs.now/jobs/construction-sales-intern-af9ada975889?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduates, rising juniors or seniors preferred | Sacramento, CA |  | Nov 30 |
@@ -78,7 +78,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-0abd3db0fc4e?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | San Antonio, TX |  | Nov 13 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-2be4bebbb322?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | San Marcos, TX |  | Nov 13 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-b28111b4ad5e?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Abilene, TX |  | Nov 13 |
-| Builders FirstSource | [Sales Internship - Charlotte, NC (Summer 2027)](https://salesjobs.now/jobs/sales-internship-charlotte-nc-summer-2027-d0b0237b8139?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students, juniors and seniors preferred · GPA 3.0 or higher | Charlotte, NC |  | Nov 12 |
 | Pella | [Sales Subsidiary Intern - Summer 2027](https://salesjobs.now/jobs/sales-subsidiary-intern-summer-2027-b233f926a324?utm_source=github&utm_medium=sales-internship-list)<br>May to August | Chicago, IL | $23.00/hr | Nov 10 |
 | Carrier | [Field Sales Intern - Summer](https://salesjobs.now/jobs/field-sales-intern-summer-5a21d7fcd527?utm_source=github&utm_medium=sales-internship-list)<br>Sales, engineering, operations or business majors · No visa sponsorship · GPA 3.0 or higher | Phoenix, AZ | $43,500–$87,500/yr | Nov 10 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-90c769a7b54d?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Starkville, MS |  | Nov 9 |
@@ -93,13 +92,11 @@ Every job here was still on its company's own careers page at our last reading, 
 | Carrier | [Inside Sales Intern - Summer](https://salesjobs.now/jobs/inside-sales-intern-summer-8df7dfeb6d29?utm_source=github&utm_medium=sales-internship-list)<br>Engineering bachelor's or master's students · No visa sponsorship · GPA 3.0 or higher | San Antonio, TX | $43,500–$87,500/yr | Nov 6 |
 | White Cap | [Corporate Intern - Sales Strategy & Analytics](https://salesjobs.now/jobs/corporate-intern-sales-strategy-analytics-ece7e570af9f?utm_source=github&utm_medium=sales-internship-list) | Atlanta, GA |  | Nov 2 |
 | Allegion | [2027 Summer Intern - Multi-Family Sales & Business Development](https://salesjobs.now/jobs/2027-summer-intern-multi-family-sales-business-development-23a9455ef8ea?utm_source=github&utm_medium=sales-internship-list)<br>Students done with junior year by summer · No visa sponsorship | Wilmington, DE |  | Oct 31 |
-| EquipmentShare | [Intern: Fleet Corporate Sales](https://salesjobs.now/jobs/intern-fleet-corporate-sales-de3649bcd4b0?utm_source=github&utm_medium=sales-internship-list)<br>Current college students or recent completers · 10 weeks | Columbia, MO |  | Oct 27 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-805290350bed?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Indianapolis, IN |  | Oct 19 |
 | Carlisle Companies | [Project Data & Specification Sales Intern](https://salesjobs.now/jobs/project-data-specification-sales-intern-4dd518c24256?utm_source=github&utm_medium=sales-internship-list) | Portland, ME |  | Oct 13 |
 | RPM International | [Intern - Technical Sales & Business Development](https://salesjobs.now/jobs/intern-technical-sales-business-development-e2047375e400?utm_source=github&utm_medium=sales-internship-list)<br>Graduating May 2027 or earlier | Fairfield, CT |  | Oct 7 |
 | Pella | [Pella Direct Sales Network (PDSN) Account Team Intern – Summer 2027](https://salesjobs.now/jobs/pella-direct-sales-network-pdsn-account-team-intern-summer-2027-4be997b27de3?utm_source=github&utm_medium=sales-internship-list)<br>May to August | Pella, IA | $23.00/hr | Sep 8 |
 | Mapei | [Concrete Admix Technical Sales Specialist, Intern (Summer 2027) TX](https://salesjobs.now/jobs/concrete-admix-technical-sales-specialist-intern-summer-2027-tx-b4324a8389ea?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or graduate students; juniors/seniors preferred · May to August, 12 weeks · Housing stipend in some cases | Garland, TX | up to $23/hr | Sep 1 |
 | Mapei | [Concrete Admix Technical Sales Specialist, Intern (Summer 2027) MN](https://salesjobs.now/jobs/concrete-admix-technical-sales-specialist-intern-summer-2027-mn-078eaede572d?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or graduate students; juniors/seniors preferred · May to August, 12 weeks · Housing stipend in some cases | Eagan, MN | up to $23/hr | Sep 1 |
-| Johns Manville | [Sales Internship- Roofing Systems](https://salesjobs.now/jobs/sales-internship-roofing-systems-c73f4aca700b?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors or post-graduate interns · May to August | North Carolina | $41,600–$52,600/yr | Aug 24 |
 | Johns Manville | [Sales Internship- Roofing Systems](https://salesjobs.now/jobs/sales-internship-roofing-systems-bf8a9ed3a0b6?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors or post-graduate interns · May to August | Nevada | $41,600–$52,600/yr | Aug 24 |
-| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-ae4ce9defe95?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Broussard, LA |  | Aug 7 |
+| Johns Manville | [Sales Internship- Roofing Systems](https://salesjobs.now/jobs/sales-internship-roofing-systems-c73f4aca700b?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors or post-graduate interns · May to August | North Carolina | $41,600–$52,600/yr | Aug 24 |

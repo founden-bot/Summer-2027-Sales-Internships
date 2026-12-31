@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in New York: summer and spring 2027"
-description: "41 open sales internships in New York, at iHeartMedia, CLEAR, Coca-Cola Beverages Northeast and others. Updated every day."
+description: "38 open sales internships in New York, at iHeartMedia, CLEAR, Coca-Cola Beverages Northeast and others. Updated every day."
 ---
 
 # Sales internships in New York: summer and spring 2027
 
-**41 open at 27 companies, newest first. Updated Dec 31, 2026.**
+**38 open at 25 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [New York on SalesJobs.Now](https://salesjobs.now/new-york-state-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -19,7 +19,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Tarte Cosmetics | [Summer 2027 Key Accounts Internship](https://salesjobs.now/jobs/summer-2027-key-accounts-internship-06794d1b3c18?utm_source=github&utm_medium=sales-internship-list)<br>Current college students, seniors preferred | New York | $21/hr | Dec 23 |
 | MongoDB | [2027 - Sales Intern, US](https://salesjobs.now/jobs/2027-sales-intern-us-768255f14e03?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating Fall 2027 to Summer 2028 · May 24 to August 13, 12 weeks · No visa sponsorship | Austin, TX and 1 more place | $56,160/yr | Dec 22 |
 | The Leading Hotels of the World | [Sales Intern](https://salesjobs.now/jobs/sales-intern-79ebf2ebda6a?utm_source=github&utm_medium=sales-internship-list)<br>Current students or recent bachelor's graduates · February to July | New York | $19.00/hr | Dec 18 |
-| Centric Brands | [Sales Intern - Summer 2027 Internship Program](https://salesjobs.now/jobs/sales-intern-summer-2027-internship-program-3c9702f10f47?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors, rising seniors, recent graduates · June to August, 10 weeks · Apply by January 8 | New York, NY | $22/hr | Dec 16 |
 | Coca-Cola Beverages Northeast | [Sales & Operations Intern - Syracuse University](https://salesjobs.now/jobs/sales-operations-intern-syracuse-university-5c8b3d424ad8?utm_source=github&utm_medium=sales-internship-list)<br>Undergrads or recent grads; juniors, seniors preferred · Starts May 18, 12 weeks | Syracuse, NY | $20.00/hr | Dec 14 |
 | S&P Global | [Summer intern, Inside Sales](https://salesjobs.now/jobs/summer-intern-inside-sales-1fd9ff920956?utm_source=github&utm_medium=sales-internship-list)<br>Graduating May 2027, May 2028; master's welcome · No visa sponsorship | New York, NY | $25–$30/hr | Dec 11 |
 | S&P Global | [Summer Intern, Americas Sales Strategy](https://salesjobs.now/jobs/summer-intern-americas-sales-strategy-035d2660ee91?utm_source=github&utm_medium=sales-internship-list)<br>Graduating May 2027 to May 2028, or master's · No visa sponsorship | New York, NY | $25–$30/hr | Dec 11 |
@@ -40,8 +39,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Hermès | [Sales and Communication Intern (2027 Semester 1) - Generation H](https://salesjobs.now/jobs/sales-and-communication-intern-2027-semester-1-generation-h-c621064ea8e3?utm_source=github&utm_medium=sales-internship-list)<br>January 11 to June 28 | New York, NY | $20/hr | Nov 20 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-087249dfb7c5?utm_source=github&utm_medium=sales-internship-list)<br>Current undergraduate students | Buffalo, NY |  | Nov 17 |
 | TP ICAP | [Liquidnet Equities Sales & Trading Summer Internship](https://salesjobs.now/jobs/liquidnet-equities-sales-trading-summer-internship-f2cea2b4f957?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduates graduating June 2028 · 10 weeks · No visa sponsorship | New York | $34.00/hr | Nov 15 |
-| Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-f9c0dab9e938?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | Rochester, NY | $19.23/hr | Nov 10 |
-| Aerotek | [Sales Internship](https://salesjobs.now/jobs/sales-internship-b98012a806a7?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | Cheektowaga, NY |  | Nov 10 |
 | NetApp | [Intern - Sales](https://salesjobs.now/jobs/intern-sales-70399e8bb994?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating 12, 24 months after internship · Starts May, 10 weeks | Rtp, NC and 3 more places |  | Nov 6 |
 | IMA Financial Group | [Sales Management Intern - Summer 2027](https://salesjobs.now/jobs/sales-management-intern-summer-2027-1564b92d9224?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating Spring 2027 to Spring 2028 | New York, NY | $18–$22/hr | Nov 2 |
 | S&P Global | [Market Intelligence Sales Associate Internship](https://salesjobs.now/jobs/market-intelligence-sales-associate-internship-d30f3f601f34?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating by May 2028 · June to August, 10 weeks · No visa sponsorship | New York, NY |  | Oct 27 |

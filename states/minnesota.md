@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Minnesota: summer and spring 2027"
-description: "22 open sales internships in Minnesota, at Aerotek, CHS, 3M and others. Updated every day."
+description: "15 open sales internships in Minnesota, at CHS, 3M, Mapei and others. Updated every day."
 ---
 
 # Sales internships in Minnesota: summer and spring 2027
 
-**22 open at 10 companies, newest first. Updated Dec 31, 2026.**
+**15 open at 8 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Minnesota on SalesJobs.Now](https://salesjobs.now/minnesota-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -15,14 +15,7 @@ Every job here was still on its company's own careers page at our last reading, 
 |---|---|---|---|---|
 | Zimmer Biomet | [2027 Summer Intern, Sales -Minneapolis, MN](https://salesjobs.now/jobs/2027-summer-intern-sales-minneapolis-mn-8b57fc418d25?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students with at least junior standing · No visa sponsorship · GPA 3.2 or higher | Minneapolis, MN |  | Dec 16 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-14dfb5431e55?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | South St Paul, MN | $19.05–$27.45/hr | Dec 9 |
-| Gallagher | [U.S. Internship - Sales - ALL LOCATIONS](https://salesjobs.now/jobs/u-s-internship-sales-all-locations-4e081a94f7b9?utm_source=github&utm_medium=sales-internship-list)<br>Sophomores and juniors graduating Dec 2027, June 2029 · June 7 to August 6 · US citizens and permanent residents only | Rolling Meadows, IL and 7 more places |  | Nov 17 |
 | UnitedHealth Group | [Enterprise Partnerships Internship - PBDP - Englewood, CO](https://salesjobs.now/jobs/enterprise-partnerships-internship-pbdp-englewood-co-79c894811120?utm_source=github&utm_medium=sales-internship-list)<br>June 1 to August 6, 10 weeks · No visa sponsorship · GPA 3.2 or higher | Eden Prairie, MN | $18.00–$32.00/hr | Nov 11 |
-| Aerotek | [Sales Internship (Shoreview, MN)](https://salesjobs.now/jobs/sales-internship-shoreview-mn-8d98b250d828?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | Shoreview, MN |  | Nov 10 |
-| Aerotek | [Sales Internship (Rochester, MN)](https://salesjobs.now/jobs/sales-internship-rochester-mn-b48cfa7ac197?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks | Rochester, MN |  | Nov 10 |
-| Aerotek | [Sales Internship (Mendota Heights, MN)](https://salesjobs.now/jobs/sales-internship-mendota-heights-mn-6e5153b4e83b?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks | Mendota Heights, MN |  | Nov 10 |
-| Aerotek | [Sales Internship (Maple Grove, MN)](https://salesjobs.now/jobs/sales-internship-maple-grove-mn-0af4e8d63454?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors preferred · 10 weeks | Osseo, MN |  | Nov 10 |
-| Aerotek | [Sales Internship (Mankato, MN)](https://salesjobs.now/jobs/sales-internship-mankato-mn-34bca04d1ab0?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks | Mankato, MN |  | Nov 10 |
-| Aerotek | [Sales Internship (Eden Prairie, MN)](https://salesjobs.now/jobs/sales-internship-eden-prairie-mn-e36c9d0162f9?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors preferred · 10 weeks | Eden Prairie, MN |  | Nov 10 |
 | Sherwin-Williams | [2027 Management and Sales Summer Internship (Twin Cities)](https://salesjobs.now/jobs/2027-management-and-sales-summer-internship-twin-cities-f3a20f727ecf?utm_source=github&utm_medium=sales-internship-list)<br>College students, rising juniors and seniors preferred · 10 weeks · No visa sponsorship | Burnsville, MN and 12 more places |  | Nov 7 |
 | 3M | [Internship - 2027 Undergraduate Field Sales Intern – Consumer Business Group (CBG)](https://salesjobs.now/jobs/internship-2027-undergraduate-field-sales-intern-consumer-business-group-cbg-f00bde9a32ed?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · GPA 3.0 or higher | Minnesota and 1 more place |  | Oct 31 |
 | Pentair | [Sales Leadership Development Internship Program – Summer 2027](https://salesjobs.now/jobs/sales-leadership-development-internship-program-summer-2027-d353e5ba3dea?utm_source=github&utm_medium=sales-internship-list)<br>Juniors, preferably graduating spring 2028 · May to August, 12 weeks · No visa sponsorship · Possible money for moving | Golden Valley, MN | $28.00/hr | Oct 12 |

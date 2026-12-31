@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Detroit: summer and spring 2027"
-description: "12 open sales internships in and around Detroit, at Aptiv, BorgWarner, Bosch and others. Updated every day."
+description: "11 open sales internships in and around Detroit, at Aptiv, BorgWarner, Bosch and others. Updated every day."
 ---
 
 # Sales internships in Detroit: summer and spring 2027
 
-**12 open at 12 companies, newest first. Updated Dec 31, 2026.**
+**11 open at 11 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Detroit on SalesJobs.Now](https://salesjobs.now/detroit-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -16,7 +16,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-71dba6c7113d?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors | Novi, MI |  | Dec 10 |
 | Valeo | [Sales Intern (Year-Round)](https://salesjobs.now/jobs/sales-intern-year-round-ff0851b04cf8?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students or recent graduates | Auburn Hills, MI |  | Nov 24 |
 | Bosch | [Sales Intern](https://salesjobs.now/jobs/sales-intern-30433976ff09?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's (juniors, seniors preferred) or Master's students · No visa sponsorship · GPA 3.0 or higher | Plymouth, MI |  | Nov 17 |
-| United Wholesale Mortgage | [\*\*Spring 2027 Grads\*\* Sales Summer Internship Program](https://salesjobs.now/jobs/spring-2027-grads-sales-summer-internship-program-4a134b06b51f?utm_source=github&utm_medium=sales-internship-list)<br>Seniors graduating with a bachelor's in 2027 · May 17 to August 6, 12 weeks · No visa sponsorship | Pontiac, MI |  | Nov 9 |
 | Grainger | [On-Campus Sales Intern - University of Michigan](https://salesjobs.now/jobs/on-campus-sales-intern-university-of-michigan-491f0f7fde10?utm_source=github&utm_medium=sales-internship-list)<br>Michigan students graduating Dec 2026, June 2027 · No visa sponsorship · GPA 3.0 or higher | ANN Arbor, MI | $19.00/hr | Nov 7 |
 | RR Donnelley | [Sales Intern - Summer 2027](https://salesjobs.now/jobs/sales-intern-summer-2027-fa23911332da?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors | Madison Heights, MI | $18/hr | Nov 4 |
 | BorgWarner | [Sales Intern - May 2027 Year-Round Internship](https://salesjobs.now/jobs/sales-intern-may-2027-year-round-internship-ad5c2bd67235?utm_source=github&utm_medium=sales-internship-list)<br>Starts May · No visa sponsorship · GPA 3.3 or higher | Auburn Hills, MI |  | Oct 28 |

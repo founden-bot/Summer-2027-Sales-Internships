@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Ohio: summer and spring 2027"
-description: "29 open sales internships in Ohio, at Aerotek, United Rentals, Avery Dennison and others. Updated every day."
+description: "22 open sales internships in Ohio, at United Rentals, Avery Dennison, Uline and others. Updated every day."
 ---
 
 # Sales internships in Ohio: summer and spring 2027
 
-**29 open at 17 companies, newest first. Updated Dec 31, 2026.**
+**22 open at 15 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Ohio on SalesJobs.Now](https://salesjobs.now/ohio-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -26,14 +26,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-403e88f05840?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Perrysburg, OH |  | Dec 2 |
 | EssilorLuxottica | [EyeMed Sales 2027 Summer Intern](https://salesjobs.now/jobs/eyemed-sales-2027-summer-intern-5bb67abf3f3a?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks | Mason, OH |  | Nov 25 |
 | ContiTech | [Intern-Sales Operations](https://salesjobs.now/jobs/intern-sales-operations-9a950c271c05?utm_source=github&utm_medium=sales-internship-list)<br>Sophomores, juniors and seniors · No visa sponsorship · GPA 2.8 or higher | Fairlawn, OH |  | Nov 20 |
-| Gallagher | [U.S. Internship - Sales - ALL LOCATIONS](https://salesjobs.now/jobs/u-s-internship-sales-all-locations-4e081a94f7b9?utm_source=github&utm_medium=sales-internship-list)<br>Sophomores and juniors graduating Dec 2027, June 2029 · June 7 to August 6 · US citizens and permanent residents only | Rolling Meadows, IL and 7 more places |  | Nov 17 |
 | RR Donnelley | [Sales Intern](https://salesjobs.now/jobs/sales-intern-704da5dd94ab?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors · GPA 3.0 or higher | Cincinnati, OH | $18/hr | Nov 11 |
-| Aerotek | [Sales Internship - Toledo, OH](https://salesjobs.now/jobs/sales-internship-toledo-oh-79f416d99751?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors preferred · 10 weeks | Maumee, OH | $16.50/hr | Nov 10 |
-| Aerotek | [Sales Internship - Dayton, OH](https://salesjobs.now/jobs/sales-internship-dayton-oh-056c20a342bb?utm_source=github&utm_medium=sales-internship-list)<br>College students, rising seniors preferred · 10 weeks | Dayton, OH | $16.50/hr | Nov 10 |
-| Aerotek | [Sales Internship - Columbus, OH](https://salesjobs.now/jobs/sales-internship-columbus-oh-1c0a0fa8190a?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | Dublin, OH | $16.50/hr | Nov 10 |
-| Aerotek | [Sales Internship - Cleveland, OH](https://salesjobs.now/jobs/sales-internship-cleveland-oh-432a1e4ec10e?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising seniors preferred · 10 weeks | Independence, OH | $16.50/hr | Nov 10 |
-| Aerotek | [Sales Internship - Cincinnati, OH](https://salesjobs.now/jobs/sales-internship-cincinnati-oh-b4a36c764b65?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students, rising seniors preferred · 10 weeks | Sharonville, OH | $19.23/hr | Nov 10 |
-| Aerotek | [Sales Internship - Akron, OH](https://salesjobs.now/jobs/sales-internship-akron-oh-ed2057f657f9?utm_source=github&utm_medium=sales-internship-list)<br>College students, rising seniors preferred · 10 weeks | Akron, OH | $19.23/hr | Nov 10 |
 | Apogee Enterprises | [Summer Intern - Commercial Installation/Sales Engineer](https://salesjobs.now/jobs/summer-intern-commercial-installation-sales-engineer-8de725c99ebc?utm_source=github&utm_medium=sales-internship-list)<br>Sophomores, juniors or seniors during internship · May to August, 10 weeks · GPA 3.0 or higher | Cincinnati, OH |  | Nov 7 |
 | Avery Dennison | [Sales Excellence Intern - Summer 2027](https://salesjobs.now/jobs/sales-excellence-intern-summer-2027-cd406bfc5a0a?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship · Moving help for those who qualify | Mentor, OH | $22.00–$27.00/hr | Oct 16 |
 | Sherwin-Williams | [Management and Sales Summer Internship 2027 (Columbus)](https://salesjobs.now/jobs/management-and-sales-summer-internship-2027-columbus-510e7ef5ada5?utm_source=github&utm_medium=sales-internship-list)<br>Rising or current juniors and seniors · 10 weeks · No visa sponsorship | Columbus, OH and 25 more places |  | Oct 6 |

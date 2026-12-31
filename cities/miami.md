@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Miami: summer and spring 2027"
-description: "7 open sales internships in and around Miami, at Trane Technologies, Aerotek, Marsh McLennan and others. Updated every day."
+description: "6 open sales internships in and around Miami, at Trane Technologies, Marsh McLennan, TransPerfect and others. Updated every day."
 ---
 
 # Sales internships in Miami: summer and spring 2027
 
-**7 open at 5 companies, newest first. Updated Dec 31, 2026.**
+**6 open at 4 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Miami on SalesJobs.Now](https://salesjobs.now/miami-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -14,7 +14,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-92b318635179?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | Fort Lauderdale, FL |  | Dec 10 |
-| Aerotek | [Sales Internship (Ft. Lauderdale, FL)](https://salesjobs.now/jobs/sales-internship-ft-lauderdale-fl-df26169dcad5?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks | Fort Lauderdale, FL |  | Nov 10 |
 | Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-c68d1a3b457c?utm_source=github&utm_medium=sales-internship-list)<br>Students done with sophomore year by summer · 12 weeks · No visa sponsorship | West Palm Beach, FL | $21–$30/hr | Aug 31 |
 | Trane Technologies | [2027 Technical Sales Intern - Equipment](https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-1b0b0cacc6e9?utm_source=github&utm_medium=sales-internship-list)<br>Engineering students who've finished sophomore year · 12 weeks · No visa sponsorship | Miramar, FL | $21–$30/hr | Aug 31 |
 | Trane Technologies | [2027 Technical Sales Intern - Controls](https://salesjobs.now/jobs/2027-technical-sales-intern-controls-9801843d0bce?utm_source=github&utm_medium=sales-internship-list)<br>Students finished with sophomore year by summer · 12 weeks · No visa sponsorship | Miramar, FL | $21–$30/hr | Aug 31 |

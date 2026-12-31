@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Florida: summer and spring 2027"
-description: "29 open sales internships in Florida, at Trane Technologies, Aerotek, United Rentals and others. Updated every day."
+description: "23 open sales internships in Florida, at Trane Technologies, United Rentals, KnowBe4 and others. Updated every day."
 ---
 
 # Sales internships in Florida: summer and spring 2027
 
-**29 open at 18 companies, newest first. Updated Dec 31, 2026.**
+**23 open at 15 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Florida on SalesJobs.Now](https://salesjobs.now/florida-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -14,7 +14,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | CDW | [2027 Sales Internship - Tampa](https://salesjobs.now/jobs/2027-sales-internship-tampa-a11ae56e3de8?utm_source=github&utm_medium=sales-internship-list)<br>Undergrads graduating December 2027 or May 2028 · June 2 to August 6, 10 weeks · No visa sponsorship | Tampa, FL | $19/hr | Dec 17 |
-| Daktronics | [Sales Intern](https://salesjobs.now/jobs/sales-intern-e576805e9285?utm_source=github&utm_medium=sales-internship-list)<br>December 2026 grads, students past sophomore year · May 17 to December 10 · No visa sponsorship · Money for moving | Tallahassee, FL | $15.35–$19.75/hr | Dec 16 |
 | Arrive Logistics | [Business Development Internship (Summer 2027)](https://salesjobs.now/jobs/business-development-internship-summer-2027-729911114da5?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors · May 24 to July 30, 10 weeks | Tampa, FL |  | Dec 14 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-92b318635179?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | Fort Lauderdale, FL |  | Dec 10 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-ec81ba3290c8?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | Orlando, FL |  | Dec 10 |
@@ -22,11 +21,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | LP Building Solutions | [Outside Sales Intern- Tampa](https://salesjobs.now/jobs/outside-sales-intern-tampa-8b65c76e57bc?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 or May 2028 · May 24 to August 12 | Tampa, FL |  | Nov 20 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-b2b15b50865a?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate students | Jacksonville, FL |  | Nov 17 |
 | Cohesity | [Inside Sales Intern (Summer 2027)](https://salesjobs.now/jobs/inside-sales-intern-summer-2027-d83e3a7dda7c?utm_source=github&utm_medium=sales-internship-list)<br>Graduating August 2027 to June 2028 | Heathrow, FL |  | Nov 17 |
-| Enterprise Mobility | [Fall/Winter Sales Management Trainee Internship - Panama City, FL](https://salesjobs.now/jobs/fall-winter-sales-management-trainee-internship-panama-city-fl-62696b954acc?utm_source=github&utm_medium=sales-internship-list)<br>Seniors graduating by May 2027 · No visa sponsorship | Florida | $15/hr | Nov 10 |
-| Aerotek | [Sales Internship (Sarasota, FL)](https://salesjobs.now/jobs/sales-internship-sarasota-fl-e81a2c1ab23e?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors preferred · 10 weeks | Sarasota, FL |  | Nov 10 |
-| Aerotek | [Sales Internship (Orlando, FL)](https://salesjobs.now/jobs/sales-internship-orlando-fl-e60588da4e86?utm_source=github&utm_medium=sales-internship-list)<br>College students, rising seniors preferred · 10 weeks | Maitland, FL |  | Nov 10 |
-| Aerotek | [Sales Internship (Jacksonville, FL)](https://salesjobs.now/jobs/sales-internship-jacksonville-fl-fac2aeee833e?utm_source=github&utm_medium=sales-internship-list)<br>College students, rising seniors preferred · 10 weeks | Jacksonville, FL |  | Nov 10 |
-| Aerotek | [Sales Internship (Ft. Lauderdale, FL)](https://salesjobs.now/jobs/sales-internship-ft-lauderdale-fl-df26169dcad5?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks | Fort Lauderdale, FL |  | Nov 10 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-017f8e84135c?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Orlando, FL |  | Nov 9 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-6e3736fcf879?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | West Palm Bch, FL |  | Nov 9 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-5dcc0ce33d80?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Pensacola, FL |  | Nov 9 |

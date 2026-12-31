@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Georgia: summer and spring 2027"
-description: "18 open sales internships in Georgia, at Aerotek, Barracuda Networks, Enterprise Mobility and others. Updated every day."
+description: "14 open sales internships in Georgia, at Barracuda Networks, Shaw Industries, Guardian Life and others. Updated every day."
 ---
 
 # Sales internships in Georgia: summer and spring 2027
 
-**18 open at 14 companies, newest first. Updated Dec 31, 2026.**
+**14 open at 12 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Georgia on SalesJobs.Now](https://salesjobs.now/georgia-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -21,10 +21,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Snowflake | [Sales Development Representative Intern (Summer 2027, Atlanta)](https://salesjobs.now/jobs/sales-development-representative-intern-summer-2027-atlanta-41f3a1dd49d2?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate juniors and seniors preferred | Atlanta, GA | $21–$23/hr | Nov 30 |
 | Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-be8c0cc65a49?utm_source=github&utm_medium=sales-internship-list)<br>Current college students · June to August | Alpharetta, GA |  | Nov 23 |
 | Barracuda Networks | [Sales Enablement Intern](https://salesjobs.now/jobs/sales-enablement-intern-a33dd2a7dc15?utm_source=github&utm_medium=sales-internship-list)<br>June to August · No visa sponsorship | Alpharetta, GA |  | Nov 23 |
-| Aerotek | [Sales Internship (Dunwoody, GA)](https://salesjobs.now/jobs/sales-internship-dunwoody-ga-e99c9610277e?utm_source=github&utm_medium=sales-internship-list)<br>College students, rising seniors preferred · 10 weeks | Sandy Springs, GA |  | Nov 23 |
-| Enterprise Mobility | [Sales Management Trainee Intern- Spring](https://salesjobs.now/jobs/sales-management-trainee-intern-spring-7a55ada4daa2?utm_source=github&utm_medium=sales-internship-list)<br>Full-time students graduating by May 2027 · February 5 to April 29 · No visa sponsorship | Georgia |  | Nov 10 |
-| Enterprise Mobility | [Fall/Winter - Sales Management Trainee Intern](https://salesjobs.now/jobs/fall-winter-sales-management-trainee-intern-3089e01b6c6b?utm_source=github&utm_medium=sales-internship-list)<br>Seniors graduating by May 2027 · No visa sponsorship | Georgia | $15/hr | Nov 10 |
-| Aerotek | [Sales Internship (Savannah, GA)](https://salesjobs.now/jobs/sales-internship-savannah-ga-deaa7c896bed?utm_source=github&utm_medium=sales-internship-list)<br>College students, rising seniors preferred · 10 weeks | Savannah, GA |  | Nov 10 |
 | White Cap | [Corporate Intern - Sales Strategy & Analytics](https://salesjobs.now/jobs/corporate-intern-sales-strategy-analytics-ece7e570af9f?utm_source=github&utm_medium=sales-internship-list) | Atlanta, GA |  | Nov 2 |
 | Hewlett Packard Enterprise | [Customer Success Manager Intern](https://salesjobs.now/jobs/customer-success-manager-intern-9119b87ac462?utm_source=github&utm_medium=sales-internship-list) | Alpharetta, GA | $35–$41/hr | Oct 27 |
 | RR Donnelley | [Sales Intern](https://salesjobs.now/jobs/sales-intern-27fb5aca3e7c?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors | Atlanta, GA | $18/hr | Oct 21 |

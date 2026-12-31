@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Atlanta: summer and spring 2027"
-description: "12 open sales internships in and around Atlanta, at Barracuda Networks, Aerotek, Guardian Life and others. Updated every day."
+description: "11 open sales internships in and around Atlanta, at Barracuda Networks, Guardian Life, Hewlett Packard Enterprise and others. Updated every day."
 ---
 
 # Sales internships in Atlanta: summer and spring 2027
 
-**12 open at 11 companies, newest first. Updated Dec 31, 2026.**
+**11 open at 10 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Atlanta on SalesJobs.Now](https://salesjobs.now/atlanta-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -20,7 +20,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Snowflake | [Sales Development Representative Intern (Summer 2027, Atlanta)](https://salesjobs.now/jobs/sales-development-representative-intern-summer-2027-atlanta-41f3a1dd49d2?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate juniors and seniors preferred | Atlanta, GA | $21–$23/hr | Nov 30 |
 | Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-be8c0cc65a49?utm_source=github&utm_medium=sales-internship-list)<br>Current college students · June to August | Alpharetta, GA |  | Nov 23 |
 | Barracuda Networks | [Sales Enablement Intern](https://salesjobs.now/jobs/sales-enablement-intern-a33dd2a7dc15?utm_source=github&utm_medium=sales-internship-list)<br>June to August · No visa sponsorship | Alpharetta, GA |  | Nov 23 |
-| Aerotek | [Sales Internship (Dunwoody, GA)](https://salesjobs.now/jobs/sales-internship-dunwoody-ga-e99c9610277e?utm_source=github&utm_medium=sales-internship-list)<br>College students, rising seniors preferred · 10 weeks | Sandy Springs, GA |  | Nov 23 |
 | White Cap | [Corporate Intern - Sales Strategy & Analytics](https://salesjobs.now/jobs/corporate-intern-sales-strategy-analytics-ece7e570af9f?utm_source=github&utm_medium=sales-internship-list) | Atlanta, GA |  | Nov 2 |
 | Hewlett Packard Enterprise | [Customer Success Manager Intern](https://salesjobs.now/jobs/customer-success-manager-intern-9119b87ac462?utm_source=github&utm_medium=sales-internship-list) | Alpharetta, GA | $35–$41/hr | Oct 27 |
 | RR Donnelley | [Sales Intern](https://salesjobs.now/jobs/sales-intern-27fb5aca3e7c?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors | Atlanta, GA | $18/hr | Oct 21 |

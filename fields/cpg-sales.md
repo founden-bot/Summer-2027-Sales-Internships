@@ -1,11 +1,11 @@
 ---
 title: "CPG sales internships: summer and spring 2027"
-description: "37 open CPG sales internships, at Coca-Cola Beverages Northeast, Pepsi Bottling Ventures, Bimbo Bakeries USA and others. Updated every day."
+description: "33 open CPG sales internships, at Coca-Cola Beverages Northeast, Pepsi Bottling Ventures, Bimbo Bakeries USA and others. Updated every day."
 ---
 
 # CPG sales internships: summer and spring 2027
 
-**37 open at 22 companies, newest first. Updated Dec 31, 2026.**
+**33 open at 19 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,11 +13,8 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Celsius | [Field Sales Internship - Philadelphia](https://salesjobs.now/jobs/field-sales-internship-philadelphia-73be4d570432?utm_source=github&utm_medium=sales-internship-list) | Philadelphia, PA | $22/hr | Dec 28 |
-| Celsius | [Field Sales Internship - Dallas](https://salesjobs.now/jobs/field-sales-internship-dallas-b8c3e66677b4?utm_source=github&utm_medium=sales-internship-list) | Dallas, TX | $22/hr | Dec 28 |
 | Tarte Cosmetics | [Summer 2027 Key Accounts Internship](https://salesjobs.now/jobs/summer-2027-key-accounts-internship-06794d1b3c18?utm_source=github&utm_medium=sales-internship-list)<br>Current college students, seniors preferred | New York | $21/hr | Dec 23 |
 | Kontoor Brands | [Summer Intern - Sales Planning](https://salesjobs.now/jobs/summer-intern-sales-planning-e114adeb0ce3?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship | Greensboro, NC |  | Dec 21 |
-| Centric Brands | [Sales Intern - Summer 2027 Internship Program](https://salesjobs.now/jobs/sales-intern-summer-2027-internship-program-3c9702f10f47?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors, rising seniors, recent graduates · June to August, 10 weeks · Apply by January 8 | New York, NY | $22/hr | Dec 16 |
 | Red Bull | [2027 Internship, Summer - Sales and Service](https://salesjobs.now/jobs/2027-internship-summer-sales-and-service-4cb126b44387?utm_source=github&utm_medium=sales-internship-list)<br>College students who can receive credit | Harrison, NJ |  | Dec 15 |
 | Pepsi Bottling Ventures | [Sales Intern](https://salesjobs.now/jobs/sales-intern-8cbbed34fb5f?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship | Winston Salem, NC |  | Dec 14 |
 | Coca-Cola Beverages Northeast | [Sales & Operations Intern - Syracuse University](https://salesjobs.now/jobs/sales-operations-intern-syracuse-university-5c8b3d424ad8?utm_source=github&utm_medium=sales-internship-list)<br>Undergrads or recent grads; juniors, seniors preferred · Starts May 18, 12 weeks | Syracuse, NY | $20.00/hr | Dec 14 |
@@ -26,11 +23,11 @@ Every job here was still on its company's own careers page at our last reading, 
 | EssilorLuxottica | [EyeMed Sales 2027 Summer Intern](https://salesjobs.now/jobs/eyemed-sales-2027-summer-intern-5bb67abf3f3a?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks | Mason, OH |  | Nov 25 |
 | Coca-Cola Beverages Northeast | [Sales & Operations Intern - Halfmoon, NY](https://salesjobs.now/jobs/sales-operations-intern-halfmoon-ny-ed3e3636f5fc?utm_source=github&utm_medium=sales-internship-list)<br>UAlbany students; juniors and seniors preferred · Starts May 18, 12 weeks | Albany, NY | $20.00/hr | Nov 25 |
 | Coca-Cola Beverages Northeast | [Sales & Operations Intern - Greenfield, MA](https://salesjobs.now/jobs/sales-operations-intern-greenfield-ma-ad4a800e9dfd?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduates or recent graduates · Starts May 18, 12 weeks | Greenfield, MA | $20.00/hr | Nov 25 |
-| Coca-Cola Beverages Northeast | [Sales & Operations Intern](https://salesjobs.now/jobs/sales-operations-intern-1aed3cf1c976?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduates or recent grads; juniors, seniors preferred · Starts May 18, 12 weeks · No visa sponsorship | Buffalo, NY | $20.00/hr | Nov 25 |
 | Coca-Cola Beverages Northeast | [Sales & Operations Intern](https://salesjobs.now/jobs/sales-operations-intern-5556af11bb91?utm_source=github&utm_medium=sales-internship-list)<br>Undergrads or recent grads; juniors, seniors preferred · Starts May 18, 12 weeks | Waterford, CT | $20.00/hr | Nov 25 |
+| Coca-Cola Beverages Northeast | [Sales & Operations Intern](https://salesjobs.now/jobs/sales-operations-intern-1aed3cf1c976?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduates or recent grads; juniors, seniors preferred · Starts May 18, 12 weeks · No visa sponsorship | Buffalo, NY | $20.00/hr | Nov 25 |
 | McCormick & Company | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-ba1803d3ea4b?utm_source=github&utm_medium=sales-internship-list)<br>College juniors, seniors or graduate students · June 7 to August 13, 10 weeks · No visa sponsorship | Geneva, IL | $20–$22/hr | Nov 19 |
-| Coca-Cola Consolidated | [Field Sales Intern](https://salesjobs.now/jobs/field-sales-intern-398c2a1ebdbe?utm_source=github&utm_medium=sales-internship-list)<br>May 17 to July 23 | Sandston, VA | $20/hr | Nov 17 |
 | Coca-Cola Consolidated | [Field Sales Intern](https://salesjobs.now/jobs/field-sales-intern-8302d9b09d05?utm_source=github&utm_medium=sales-internship-list)<br>May 17 to July 23 | Knoxville, TN | $20/hr | Nov 17 |
+| Coca-Cola Consolidated | [Field Sales Intern](https://salesjobs.now/jobs/field-sales-intern-398c2a1ebdbe?utm_source=github&utm_medium=sales-internship-list)<br>May 17 to July 23 | Sandston, VA | $20/hr | Nov 17 |
 | Pepsi Bottling Ventures | [Sales Intern](https://salesjobs.now/jobs/sales-intern-222136767fd7?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship | Harrisburg, NC |  | Nov 15 |
 | Gordon Food Service | [Sales Intern](https://salesjobs.now/jobs/sales-intern-8fe2c7d394ca?utm_source=github&utm_medium=sales-internship-list)<br>Louisville or Spalding students, seniors preferred · 10 weeks | Shepherdsville, KY | $20.22/hr | Nov 11 |
 | J.M. Smucker | [Field Sales Intern (Sacramento, CA) - Summer 2027](https://salesjobs.now/jobs/field-sales-intern-sacramento-ca-summer-2027-26591b1665e8?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors | Sacramento, CA | $19–$23/hr | Nov 9 |
@@ -45,7 +42,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Pepsi Bottling Ventures | [Sales Intern](https://salesjobs.now/jobs/sales-intern-997dd1dd9984?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship | Winston-Salem, NC |  | Oct 6 |
 | Pepsi Bottling Ventures | [Sales Intern](https://salesjobs.now/jobs/sales-intern-2f319150e47c?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship | North Myrtle Beach, SC |  | Oct 6 |
 | Procter & Gamble | [Procter & Gamble - Sales Internship - Summer 2027](https://salesjobs.now/jobs/procter-gamble-sales-internship-summer-2027-e52ab7cd167f?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students graduating winter 2027 or spring 2028 · 10 weeks · No visa sponsorship | Cincinnati General, OH | $29.00–$50.00/hr | Oct 1 |
-| Reyes Holdings | [Sales Instructional Design Internship](https://salesjobs.now/jobs/sales-instructional-design-internship-67d289067d03?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 to June 2028 · 12 weeks · No visa sponsorship | Caledonia, MI | $23.00/hr | Sep 30 |
 | Clorox | [Sales & Customer Analytics Intern Summer 2027](https://salesjobs.now/jobs/sales-customer-analytics-intern-summer-2027-c8675f9818c3?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors graduating Dec 2027, May 2028 · US citizens and permanent residents only · GPA 3.0 or higher · Housing stipend |  | $20–$28/hr | Sep 23 |
 | Keurig Dr Pepper | [Summer 2027 Intern - Field Sales Management (Irving, TX)](https://salesjobs.now/jobs/summer-2027-intern-field-sales-management-irving-tx-8c796dabac02?utm_source=github&utm_medium=sales-internship-list)<br>Juniors graduating Fall 2027 or Spring 2028 · June 7 to August 13 · No visa sponsorship | Irving, TX | $28.00/hr | Aug 20 |
 | Keurig Dr Pepper | [Summer 2027 Intern - Field Sales Management (Indianapolis, IN)](https://salesjobs.now/jobs/summer-2027-intern-field-sales-management-indianapolis-in-04229341f2ae?utm_source=github&utm_medium=sales-internship-list)<br>Juniors graduating Fall 2027 or Spring 2028 · June 7 to August 13 · No visa sponsorship | Indianapolis, IN | $28.00/hr | Aug 20 |

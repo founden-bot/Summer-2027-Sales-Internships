@@ -1,11 +1,11 @@
 ---
 title: "Account management internships: summer and spring 2027"
-description: "24 open account management internships, at Schindler, Pepsi Bottling Ventures, Barracuda Networks and others. Updated every day."
+description: "22 open account management internships, at Schindler, Pepsi Bottling Ventures, Barracuda Networks and others. Updated every day."
 ---
 
 # Account management internships: summer and spring 2027
 
-**24 open at 12 companies, newest first. Updated Dec 31, 2026.**
+**22 open at 11 companies, newest first. Updated Dec 31, 2026.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -24,12 +24,10 @@ Every job here was still on its company's own careers page at our last reading, 
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-5ed6a982df7b?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate students | San Diego, CA |  | Nov 30 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-c5f102faaa45?utm_source=github&utm_medium=sales-internship-list)<br>Current undergraduate students | Irvine, CA |  | Nov 30 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-a4135355bd8f?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate students | Boise, ID |  | Nov 30 |
-| Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-e8436fbb9f1b?utm_source=github&utm_medium=sales-internship-list)<br>June to August · No visa sponsorship | Campbell, CA | $25.00–$31.00/hr OTE | Nov 23 |
 | Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-be8c0cc65a49?utm_source=github&utm_medium=sales-internship-list)<br>Current college students · June to August | Alpharetta, GA |  | Nov 23 |
+| Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-e8436fbb9f1b?utm_source=github&utm_medium=sales-internship-list)<br>June to August · No visa sponsorship | Campbell, CA | $25.00–$31.00/hr OTE | Nov 23 |
 | Pepsi Bottling Ventures | [Sales Intern](https://salesjobs.now/jobs/sales-intern-222136767fd7?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship | Harrisburg, NC |  | Nov 15 |
 | Mariani Premier Group | [Residential Account Manager Internship](https://salesjobs.now/jobs/residential-account-manager-internship-251ea2920e51?utm_source=github&utm_medium=sales-internship-list)<br>Students in landscape-related degree programs | Illinois and 1 more place | $20/hr | Nov 15 |
-| Enterprise Mobility | [Summer 2027 Truck Rental Sales Account Specialist Internship - Seattle](https://salesjobs.now/jobs/summer-2027-truck-rental-sales-account-specialist-internship-seattle-ab551ef4c127?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors at Washington state colleges · Starts May 17, 12 weeks · No visa sponsorship | Washington | $21.30/hr | Nov 10 |
-| Enterprise Mobility | [Spring 2027 Truck Rental Sales Account Specialist Internship - Seattle](https://salesjobs.now/jobs/spring-2027-truck-rental-sales-account-specialist-internship-seattle-c370bd470b35?utm_source=github&utm_medium=sales-internship-list)<br>Seniors graduating Spring 2027, Washington colleges · Starts January 6, 12 weeks · No visa sponsorship | Washington | $21.30/hr | Nov 10 |
 | Trace3 | [Lifecycle Renewals Intern](https://salesjobs.now/jobs/lifecycle-renewals-intern-d36d738e4790?utm_source=github&utm_medium=sales-internship-list)<br>College juniors and seniors · GPA 3.0 or higher | Grand Rapids, MI | $17–$21/hr | Oct 27 |
 | Bimbo Bakeries USA | [Sales Intern](https://salesjobs.now/jobs/sales-intern-3b6fb8a71a8f?utm_source=github&utm_medium=sales-internship-list) | Ankeny, IA | $19–$21/hr | Oct 12 |
 | Pepsi Bottling Ventures | [Sales Intern](https://salesjobs.now/jobs/sales-intern-997dd1dd9984?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship | Winston-Salem, NC |  | Oct 6 |
