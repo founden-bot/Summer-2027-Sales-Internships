@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in California: summer and spring 2027"
-description: "41 open sales internships in California, at Schindler, Barracuda Networks, Live Nation Entertainment and others. Updated every day."
+description: "42 open sales internships in California, at Schindler, Barracuda Networks, Live Nation Entertainment and others. Updated every day."
 ---
 
 # Sales internships in California: summer and spring 2027
 
-**41 open at 33 companies, newest first. Updated Dec 31, 2026.**
+**42 open at 34 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [California on SalesJobs.Now](https://salesjobs.now/california-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -14,6 +14,7 @@ Every job here was still on its company's own careers page at our last reading, 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-acef337d0c4e?utm_source=github&utm_medium=sales-internship-list) | Santa Barbara, CA |  | Dec 29 |
+| Celsius | [Field Sales Intern - Los Angeles](https://salesjobs.now/jobs/field-sales-intern-los-angeles-8a57f4a0ae86?utm_source=github&utm_medium=sales-internship-list) | Los Angeles, CA | $22/hr | Dec 29 |
 | Guardant Health | [Sales Planning Intern](https://salesjobs.now/jobs/sales-planning-intern-fc5037aec6fc?utm_source=github&utm_medium=sales-internship-list) | Palo Alto, CA |  | Dec 24 |
 | Cushman & Wakefield | [EIC CM Investment Sales Intern](https://salesjobs.now/jobs/eic-cm-investment-sales-intern-e04210793496?utm_source=github&utm_medium=sales-internship-list) | Los Angeles, CA | $19.55–$23/hr | Dec 23 |
 | Marriott Vacations Worldwide | [Sales Front Desk - Intern](https://salesjobs.now/jobs/sales-front-desk-intern-fce3d968ab27?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks | Palm Desert, CA |  | Dec 18 |

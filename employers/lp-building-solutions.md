@@ -5,7 +5,7 @@ description: "5 open sales internships at LP Building Solutions. Updated every d
 
 # LP Building Solutions: sales internships (2027)
 
-**5 open, newest first. Updated Dec 31, 2026.**
+**5 open, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [LP Building Solutions on SalesJobs.Now](https://salesjobs.now/platforms/lp-building-solutions?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 

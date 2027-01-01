@@ -1,11 +1,11 @@
 ---
 title: "Revenue operations internships: summer and spring 2027"
-description: "48 open revenue operations internships, at CHS, 3M, CLEAR and others. Updated every day."
+description: "47 open revenue operations internships, at CHS, 3M, CLEAR and others. Updated every day."
 ---
 
 # Revenue operations internships: summer and spring 2027
 
-**48 open at 41 companies, newest first. Updated Dec 31, 2026.**
+**47 open at 40 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -55,7 +55,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | 3M | [Internship – 2027 Undergraduate Sales Enablement, Analytics & Operations Intern – Transportation & Electronics Business Group (TEBG)](https://salesjobs.now/jobs/internship-2027-undergraduate-sales-enablement-analytics-operations-intern-6420d4ee90e1?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship · GPA 3.0 or higher · Housing and transportation stipend | Minnesota and 1 more place |  | Sep 25 |
 | Clorox | [Sales & Customer Analytics Intern Summer 2027](https://salesjobs.now/jobs/sales-customer-analytics-intern-summer-2027-c8675f9818c3?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors graduating Dec 2027, May 2028 · US citizens and permanent residents only · GPA 3.0 or higher · Housing stipend |  | $20–$28/hr | Sep 23 |
 | Hewlett Packard Enterprise | [Compute Sales Enablement Intern](https://salesjobs.now/jobs/compute-sales-enablement-intern-c672b15af8a8?utm_source=github&utm_medium=sales-internship-list) | Spring, TX | $35–$40.25/hr | Sep 21 |
-| Adobe | [2027 Intern - Sales Velocity Analyst](https://salesjobs.now/jobs/2027-intern-sales-velocity-analyst-b465d9dd9faa?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 to June 2028 · May to September | New York | $25.00–$30.00/hr | Sep 18 |
 | 3M | [Internship – 2027 Undergraduate Sales Enablement, Operations & Analytics Intern - Safety & Industrial Business Group (SIBG)](https://salesjobs.now/jobs/internship-2027-undergraduate-sales-enablement-operations-analytics-intern-849b1a8eb270?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship · Housing and transportation stipend | Minnesota and 1 more place |  | Sep 14 |
 | Vertiv | [Sales Data Analytics Intern (Summer 2027)](https://salesjobs.now/jobs/sales-data-analytics-intern-summer-2027-e2cb5e6cebd8?utm_source=github&utm_medium=sales-internship-list)<br>Data science, statistics, computer science majors · No visa sponsorship | Westerville, OH |  | Aug 13 |
 | CHS | [Agronomy Sales/Operations Intern](https://salesjobs.now/jobs/agronomy-sales-operations-intern-13a28a5fb88a?utm_source=github&utm_medium=sales-internship-list) | Gwinner, ND |  | Mar 20, 2021 |

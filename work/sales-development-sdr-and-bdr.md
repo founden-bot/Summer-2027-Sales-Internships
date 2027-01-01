@@ -1,11 +1,11 @@
 ---
 title: "Sales development (SDR and BDR) internships: summer and spring 2027"
-description: "148 open sales development (SDR and BDR) internships, at United Rentals, ALKU, Grainger and others. Updated every day."
+description: "147 open sales development (SDR and BDR) internships, at United Rentals, ALKU, Grainger and others. Updated every day."
 ---
 
 # Sales development (SDR and BDR) internships: summer and spring 2027
 
-**148 open at 87 companies, newest first. Updated Dec 31, 2026.**
+**147 open at 86 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -97,7 +97,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | ParetoHealth | [Sales Associate Summer Intern](https://salesjobs.now/jobs/sales-associate-summer-intern-a16dea8c2520?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors · June to August · No visa sponsorship | Philadelphia, PA |  | Nov 2 |
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Arlington, VA |  | Nov 1 |
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Clearwater, FL |  | Nov 1 |
-| Townsquare Media | [Sales Internship, Townsquare Media Group – Boise](https://salesjobs.now/jobs/sales-internship-townsquare-media-group-boise-1c01e4339ad1?utm_source=github&utm_medium=sales-internship-list) | Boise, ID |  | Oct 31 |
 | Allegion | [2027 Summer Intern - Multi-Family Sales & Business Development](https://salesjobs.now/jobs/2027-summer-intern-multi-family-sales-business-development-23a9455ef8ea?utm_source=github&utm_medium=sales-internship-list)<br>Students done with junior year by summer · No visa sponsorship | Wilmington, DE |  | Oct 31 |
 | IMA Financial Group | [Client Experience & Sales Intern - Summer 2027](https://salesjobs.now/jobs/client-experience-sales-intern-summer-2027-0e6ce10ec131?utm_source=github&utm_medium=sales-internship-list)<br>Graduating spring 2027 to spring 2028 | Pasadena, CA | $18–$22/hr | Oct 30 |
 | PatientPoint | [Client Sales Intern](https://salesjobs.now/jobs/client-sales-intern-51feaa2a3c8b?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising or graduating seniors preferred | New York, NY | $20–$23/hr | Oct 27 |

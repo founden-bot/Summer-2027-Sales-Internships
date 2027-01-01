@@ -5,7 +5,7 @@ description: "5 open sales internships in and around Indianapolis, at Heidelberg
 
 # Sales internships in Indianapolis: summer and spring 2027
 
-**5 open at 5 companies, newest first. Updated Dec 31, 2026.**
+**5 open at 5 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Indianapolis on SalesJobs.Now](https://salesjobs.now/indianapolis-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

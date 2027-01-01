@@ -5,7 +5,7 @@ description: "87 open construction sales internships, at United Rentals, Schindl
 
 # Construction sales internships: summer and spring 2027
 
-**87 open at 13 companies, newest first. Updated Dec 31, 2026.**
+**87 open at 13 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -56,18 +56,18 @@ Every job here was still on its company's own careers page at our last reading, 
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-6b00970f1ed4?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Wichita, KS |  | Dec 4 |
 | Fortune Brands Innovations | [Inside Sales Intern](https://salesjobs.now/jobs/inside-sales-intern-2e0e176dfca3?utm_source=github&utm_medium=sales-internship-list) | North Olmsted, OH | $33,300–$45,760/yr | Dec 3 |
 | Fortune Brands Innovations | [Inside Sales Intern](https://salesjobs.now/jobs/inside-sales-intern-d2a335aaa294?utm_source=github&utm_medium=sales-internship-list) | Deerfield, IL | $33,300–$45,760/yr | Dec 3 |
-| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-403e88f05840?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Perrysburg, OH |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-135f48a286c8?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Grand Rapids, MI |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-701e12053b27?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Earth City, MO |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-7762c3702cd9?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Belton, MO |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-6ee3ad86a069?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Romulus, MI |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-bd91189d23bb?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | N Kansas City, MO |  | Dec 2 |
+| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-403e88f05840?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Perrysburg, OH |  | Dec 2 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-2dd25cf3bec6?utm_source=github&utm_medium=sales-internship-list)<br>Current undergraduate students | Seattle, WA |  | Dec 1 |
 | Schindler | [Construction Sales Intern](https://salesjobs.now/jobs/construction-sales-intern-3b44e580d0ec?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduates, rising juniors or seniors preferred | Seattle, WA |  | Nov 30 |
 | Schindler | [Construction Sales Intern](https://salesjobs.now/jobs/construction-sales-intern-af9ada975889?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduates, rising juniors or seniors preferred | Sacramento, CA |  | Nov 30 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-5ed6a982df7b?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate students | San Diego, CA |  | Nov 30 |
-| Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-c5f102faaa45?utm_source=github&utm_medium=sales-internship-list)<br>Current undergraduate students | Irvine, CA |  | Nov 30 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-a4135355bd8f?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate students | Boise, ID |  | Nov 30 |
+| Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-c5f102faaa45?utm_source=github&utm_medium=sales-internship-list)<br>Current undergraduate students | Irvine, CA |  | Nov 30 |
 | Watts Water Technologies | [Sales Intern, Summer 2027](https://salesjobs.now/jobs/sales-intern-summer-2027-b45105c8047e?utm_source=github&utm_medium=sales-internship-list)<br>Business, marketing or engineering students · No visa sponsorship | Blauvelt, NY |  | Nov 25 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-087249dfb7c5?utm_source=github&utm_medium=sales-internship-list)<br>Current undergraduate students | Buffalo, NY |  | Nov 17 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-b2b15b50865a?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate students | Jacksonville, FL |  | Nov 17 |

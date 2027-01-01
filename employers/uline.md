@@ -5,7 +5,7 @@ description: "21 open sales internships at Uline. Updated every day."
 
 # Uline: sales internships (2027)
 
-**21 open, newest first. Updated Dec 31, 2026.**
+**21 open, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Uline on SalesJobs.Now](https://salesjobs.now/platforms/uline?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 
@@ -14,8 +14,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-f2d75b9338a5?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | Chicago, IL | $22/hr | Dec 23 |
-| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-b8f5ce7e14b9?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors | Portland, OR | $23/hr | Dec 16 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-509b8a4d8478?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors | Seattle, WA | $23/hr | Dec 16 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-b8f5ce7e14b9?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors | Portland, OR | $23/hr | Dec 16 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-71dba6c7113d?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors | Novi, MI |  | Dec 10 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-8cf3730b2bf5?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | New York, NY | $23.50/hr | Dec 10 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-92b318635179?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | Fort Lauderdale, FL |  | Dec 10 |

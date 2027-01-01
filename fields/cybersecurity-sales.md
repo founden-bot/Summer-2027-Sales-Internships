@@ -1,11 +1,11 @@
 ---
 title: "Cybersecurity sales internships: summer and spring 2027"
-description: "25 open cybersecurity sales internships, at Palo Alto Networks, Barracuda Networks, KnowBe4 and others. Updated every day."
+description: "24 open cybersecurity sales internships, at Palo Alto Networks, Barracuda Networks, KnowBe4 and others. Updated every day."
 ---
 
 # Cybersecurity sales internships: summer and spring 2027
 
-**25 open at 9 companies, newest first. Updated Dec 31, 2026.**
+**24 open at 9 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,7 +13,6 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| CrowdStrike | [Sales Tech Internship- Summer 2027](https://salesjobs.now/jobs/sales-tech-internship-summer-2027-6274ed712097?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors graduating December 2027-May 2028 · June 2 to July 23, 8 weeks | Arlington, VA | $28–$32/hr | Dec 28 |
 | CLEAR | [Revenue Operations Intern](https://salesjobs.now/jobs/revenue-operations-intern-e2a59249194e?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating spring 2027 to spring 2028 · June to August, 10 weeks | New York, NY | $26/hr | Dec 27 |
 | CLEAR | [Revenue Enablement Intern](https://salesjobs.now/jobs/revenue-enablement-intern-c5fafefa940a?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or master's students graduating 2027, 2028 · June to August, 10 weeks | New York, NY | $26/hr | Dec 27 |
 | CLEAR | [Channel Partnerships MBA Intern](https://salesjobs.now/jobs/channel-partnerships-mba-intern-e6d6848b4a85?utm_source=github&utm_medium=sales-internship-list)<br>MBA students graduating Spring 2027, Spring 2028 · June to August, 10 weeks | New York, NY | $30/hr | Dec 27 |

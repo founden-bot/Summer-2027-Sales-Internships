@@ -1,11 +1,11 @@
 ---
 title: "Sales internships for graduate students (2027)"
-description: "82 open sales internships whose posting says graduate students can apply, at Trane Technologies, Attain Sports, CLEAR and others. Updated every day."
+description: "81 open sales internships whose posting says graduate students can apply, at Trane Technologies, Attain Sports, CLEAR and others. Updated every day."
 ---
 
 # Sales internships for graduate students (2027)
 
-**82 open at 31 companies, newest first. Updated Dec 31, 2026.**
+**81 open at 30 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -65,7 +65,6 @@ This is your year in college today: a posting for rising juniors is for this yea
 | Fox Corporation | [Summer 2027 FOX Corporation Internship Program - Ad Sales - Detroit](https://salesjobs.now/jobs/summer-2027-fox-corporation-internship-program-ad-sales-detroit-c10f69ec0542?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and above, including grad students · June 7 to August 13 · Apply by January 10 | Detroit, MI | $20.00/hr | Sep 28 |
 | Fox Corporation | [Summer 2027 FOX Corporation Internship Program - Ad Sales](https://salesjobs.now/jobs/summer-2027-fox-corporation-internship-program-ad-sales-bd5ee2bab449?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and above, including graduate students · June 7 to August 13 · Apply by January 10 | New York, NY | $20.00/hr | Sep 28 |
 | SWBC | [Sales Intern](https://salesjobs.now/jobs/sales-intern-bf31be32d18d?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating May 2027 or later | San Antonio, TX |  | Sep 24 |
-| Adobe | [2027 Intern - Sales Velocity Analyst](https://salesjobs.now/jobs/2027-intern-sales-velocity-analyst-b465d9dd9faa?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 to June 2028 · May to September | New York | $25.00–$30.00/hr | Sep 18 |
 | PIMCO | [2027 MBA Summer Intern – Account Manager, US](https://salesjobs.now/jobs/2027-mba-summer-intern-account-manager-us-4adb49763a2d?utm_source=github&utm_medium=sales-internship-list)<br>MBA or similar advanced degree students · June to August, 10 weeks · Money for moving | Newport Beach, CA | $180,000/yr | Sep 1 |
 | Mapei | [Concrete Admix Technical Sales Specialist, Intern (Summer 2027) MN](https://salesjobs.now/jobs/concrete-admix-technical-sales-specialist-intern-summer-2027-mn-078eaede572d?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or graduate students; juniors/seniors preferred · May to August, 12 weeks · Housing stipend in some cases | Eagan, MN | up to $23/hr | Sep 1 |
 | Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-1000ac08a39a?utm_source=github&utm_medium=sales-internship-list)<br>Students done with sophomore year by summer · 12 weeks · No visa sponsorship | Ashland, VA | $21–$30/hr | Aug 31 |

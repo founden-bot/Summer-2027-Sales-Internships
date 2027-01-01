@@ -1,11 +1,11 @@
 ---
 title: "SaaS sales internships: summer and spring 2027"
-description: "7 open SaaS sales internships, at Adobe, OpenSesame, Lucid and others. Updated every day."
+description: "6 open SaaS sales internships, at OpenSesame, Adobe, Lucid and others. Updated every day."
 ---
 
 # SaaS sales internships: summer and spring 2027
 
-**7 open at 5 companies, newest first. Updated Dec 31, 2026.**
+**6 open at 5 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -18,5 +18,4 @@ Every job here was still on its company's own careers page at our last reading, 
 | Adobe | [2027 SAMI Intern – Adobe Sales Academy BDR](https://salesjobs.now/jobs/2027-sami-intern-adobe-sales-academy-bdr-83a607f428ac?utm_source=github&utm_medium=sales-internship-list)<br>Student-athletes graduating December 2027 to August 2028 · May 24 to August 13, 8 weeks | San Jose, CA | $25.00–$30.00/hr | Dec 1 |
 | OpenSesame | [Sales Operations Internship - Summer 2027](https://salesjobs.now/jobs/sales-operations-internship-summer-2027-6045b3609b27?utm_source=github&utm_medium=sales-internship-list)<br>Current students or graduates within 12 months · June 17 to August 28 · Apply by February 14 |  | $20/hr | Nov 25 |
 | OpenSesame | [Sales Internship - Summer 2027](https://salesjobs.now/jobs/sales-internship-summer-2027-277cf7a07a99?utm_source=github&utm_medium=sales-internship-list)<br>Current students or graduates from last year · June 17 to August 28 · Apply by February 14 |  | $20/hr | Nov 25 |
-| Adobe | [2027 Intern - Sales Velocity Analyst](https://salesjobs.now/jobs/2027-intern-sales-velocity-analyst-b465d9dd9faa?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 to June 2028 · May to September | New York | $25.00–$30.00/hr | Sep 18 |
 | Lucid | [Sales Engineer Intern - Summer 2027](https://salesjobs.now/jobs/sales-engineer-intern-summer-2027-29930812087a?utm_source=github&utm_medium=sales-internship-list) | Salt Lake City, UT |  | Jan 7, 2026 |

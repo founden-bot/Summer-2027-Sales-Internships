@@ -1,11 +1,11 @@
 ---
 title: "CPG sales internships: summer and spring 2027"
-description: "33 open CPG sales internships, at Coca-Cola Beverages Northeast, Pepsi Bottling Ventures, Bimbo Bakeries USA and others. Updated every day."
+description: "34 open CPG sales internships, at Coca-Cola Beverages Northeast, Pepsi Bottling Ventures, Bimbo Bakeries USA and others. Updated every day."
 ---
 
 # CPG sales internships: summer and spring 2027
 
-**33 open at 19 companies, newest first. Updated Dec 31, 2026.**
+**34 open at 20 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Celsius | [Field Sales Intern - Los Angeles](https://salesjobs.now/jobs/field-sales-intern-los-angeles-8a57f4a0ae86?utm_source=github&utm_medium=sales-internship-list) | Los Angeles, CA | $22/hr | Dec 29 |
 | Tarte Cosmetics | [Summer 2027 Key Accounts Internship](https://salesjobs.now/jobs/summer-2027-key-accounts-internship-06794d1b3c18?utm_source=github&utm_medium=sales-internship-list)<br>Current college students, seniors preferred | New York | $21/hr | Dec 23 |
 | Kontoor Brands | [Summer Intern - Sales Planning](https://salesjobs.now/jobs/summer-intern-sales-planning-e114adeb0ce3?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · No visa sponsorship | Greensboro, NC |  | Dec 21 |
 | Red Bull | [2027 Internship, Summer - Sales and Service](https://salesjobs.now/jobs/2027-internship-summer-sales-and-service-4cb126b44387?utm_source=github&utm_medium=sales-internship-list)<br>College students who can receive credit | Harrison, NJ |  | Dec 15 |

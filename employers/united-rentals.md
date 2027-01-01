@@ -5,7 +5,7 @@ description: "54 open sales internships at United Rentals. Updated every day."
 
 # United Rentals: sales internships (2027)
 
-**54 open, newest first. Updated Dec 31, 2026.**
+**54 open, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [United Rentals on SalesJobs.Now](https://salesjobs.now/platforms/united-rentals?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 
@@ -46,12 +46,12 @@ Every job here was still on its company's own careers page at our last reading, 
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-0cdf2aaac573?utm_source=github&utm_medium=sales-internship-list)<br>Students in sales or related majors | S Plainfield, NJ | $20.45–$30.70/hr | Dec 4 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-11f98dbc7828?utm_source=github&utm_medium=sales-internship-list) | Bohemia, NY | $20.50–$32.85/hr | Dec 4 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-6b00970f1ed4?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Wichita, KS |  | Dec 4 |
-| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-403e88f05840?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Perrysburg, OH |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-135f48a286c8?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Grand Rapids, MI |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-701e12053b27?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Earth City, MO |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-7762c3702cd9?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Belton, MO |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-6ee3ad86a069?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Romulus, MI |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-bd91189d23bb?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | N Kansas City, MO |  | Dec 2 |
+| United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-403e88f05840?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Perrysburg, OH |  | Dec 2 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-636382ab46e2?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Tuscaloosa, AL |  | Nov 16 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-8451c43dd6cb?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Auburn, AL |  | Nov 16 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-d7202a1c6e9b?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | New Orleans, LA |  | Nov 13 |

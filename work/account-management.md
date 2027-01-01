@@ -5,7 +5,7 @@ description: "22 open account management internships, at Schindler, Pepsi Bottli
 
 # Account management internships: summer and spring 2027
 
-**22 open at 11 companies, newest first. Updated Dec 31, 2026.**
+**22 open at 11 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -22,8 +22,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-10786eaba754?utm_source=github&utm_medium=sales-internship-list)<br>Current undergraduate students | Cleveland, OH |  | Dec 8 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-2dd25cf3bec6?utm_source=github&utm_medium=sales-internship-list)<br>Current undergraduate students | Seattle, WA |  | Dec 1 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-5ed6a982df7b?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate students | San Diego, CA |  | Nov 30 |
-| Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-c5f102faaa45?utm_source=github&utm_medium=sales-internship-list)<br>Current undergraduate students | Irvine, CA |  | Nov 30 |
 | Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-a4135355bd8f?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate students | Boise, ID |  | Nov 30 |
+| Schindler | [Account Manager Support Intern](https://salesjobs.now/jobs/account-manager-support-intern-c5f102faaa45?utm_source=github&utm_medium=sales-internship-list)<br>Current undergraduate students | Irvine, CA |  | Nov 30 |
 | Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-be8c0cc65a49?utm_source=github&utm_medium=sales-internship-list)<br>Current college students · June to August | Alpharetta, GA |  | Nov 23 |
 | Barracuda Networks | [Sales Renewals Intern](https://salesjobs.now/jobs/sales-renewals-intern-e8436fbb9f1b?utm_source=github&utm_medium=sales-internship-list)<br>June to August · No visa sponsorship | Campbell, CA | $25.00–$31.00/hr OTE | Nov 23 |
 | Pepsi Bottling Ventures | [Sales Intern](https://salesjobs.now/jobs/sales-intern-222136767fd7?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship | Harrisburg, NC |  | Nov 15 |

@@ -5,7 +5,7 @@ description: "11 open sales internships in and around Atlanta, at Barracuda Netw
 
 # Sales internships in Atlanta: summer and spring 2027
 
-**11 open at 10 companies, newest first. Updated Dec 31, 2026.**
+**11 open at 10 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Atlanta on SalesJobs.Now](https://salesjobs.now/atlanta-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

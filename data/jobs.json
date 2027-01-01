@@ -1,7 +1,7 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "jobs": [
   {
    "company": "CDW",
@@ -79,6 +79,28 @@
    "url": "https://salesjobs.now/jobs/account-manager-support-intern-acef337d0c4e?utm_source=github&utm_medium=sales-internship-list"
   },
   {
+   "company": "Celsius",
+   "title": "Field Sales Intern - Los Angeles",
+   "places": [
+    "Los Angeles, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "cities": [
+    "Los Angeles"
+   ],
+   "fields": [
+    "food and beverage sales",
+    "CPG sales"
+   ],
+   "kind": "account-executive",
+   "pay": "$22/hr",
+   "season": null,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/field-sales-intern-los-angeles-8a57f4a0ae86?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
    "company": "CDW",
    "title": "2027 Sales Internship - Holmdel",
    "places": [
@@ -119,41 +141,6 @@
    "terms": {
     "end": "2027-08",
     "start": "2027-06"
-   }
-  },
-  {
-   "company": "CrowdStrike",
-   "title": "Sales Tech Internship- Summer 2027",
-   "places": [
-    "Arlington, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "cities": [
-    "Washington DC"
-   ],
-   "fields": [
-    "tech sales",
-    "cybersecurity sales"
-   ],
-   "kind": "sales-engineering",
-   "pay": "$28–$32/hr",
-   "season": "Summer 2027",
-   "posted": "2026-12-28",
-   "url": "https://salesjobs.now/jobs/sales-tech-internship-summer-2027-6274ed712097?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Rising seniors graduating December 2027-May 2028",
-    "June 2 to July 23, 8 weeks"
-   ],
-   "terms": {
-    "end": "2027-07-23",
-    "who": "Rising seniors graduating December 2027-May 2028",
-    "start": "2027-06-02",
-    "weeks": 8,
-    "years": [
-     "junior"
-    ]
    }
   },
   {
@@ -1407,38 +1394,6 @@
    "company": "Uline",
    "title": "Outside Sales Internship - Summer 2027",
    "places": [
-    "Portland, OR"
-   ],
-   "states": [
-    "OR"
-   ],
-   "cities": [
-    "Portland"
-   ],
-   "fields": [
-    "logistics sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$23/hr",
-   "season": "Summer 2027",
-   "posted": "2026-12-16",
-   "url": "https://salesjobs.now/jobs/outside-sales-internship-summer-2027-b8f5ce7e14b9?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "College sophomores and juniors"
-   ],
-   "terms": {
-    "who": "College sophomores and juniors",
-    "years": [
-     "sophomore",
-     "junior"
-    ]
-   }
-  },
-  {
-   "company": "Uline",
-   "title": "Outside Sales Internship - Summer 2027",
-   "places": [
     "Seattle, WA"
    ],
    "states": [
@@ -1456,6 +1411,38 @@
    "season": "Summer 2027",
    "posted": "2026-12-16",
    "url": "https://salesjobs.now/jobs/outside-sales-internship-summer-2027-509b8a4d8478?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "College sophomores and juniors"
+   ],
+   "terms": {
+    "who": "College sophomores and juniors",
+    "years": [
+     "sophomore",
+     "junior"
+    ]
+   }
+  },
+  {
+   "company": "Uline",
+   "title": "Outside Sales Internship - Summer 2027",
+   "places": [
+    "Portland, OR"
+   ],
+   "states": [
+    "OR"
+   ],
+   "cities": [
+    "Portland"
+   ],
+   "fields": [
+    "logistics sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": "$23/hr",
+   "season": "Summer 2027",
+   "posted": "2026-12-16",
+   "url": "https://salesjobs.now/jobs/outside-sales-internship-summer-2027-b8f5ce7e14b9?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "College sophomores and juniors"
    ],
@@ -3968,34 +3955,6 @@
    "company": "United Rentals",
    "title": "Sales Intern (Paid)",
    "places": [
-    "Perrysburg, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "cities": [
-    "Toledo"
-   ],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": null,
-   "posted": "2026-12-02",
-   "url": "https://salesjobs.now/jobs/sales-intern-paid-403e88f05840?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Sales or related majors"
-   ],
-   "terms": {
-    "who": "Sales or related majors"
-   }
-  },
-  {
-   "company": "United Rentals",
-   "title": "Sales Intern (Paid)",
-   "places": [
     "Grand Rapids, MI"
    ],
    "states": [
@@ -4121,6 +4080,34 @@
    "season": null,
    "posted": "2026-12-02",
    "url": "https://salesjobs.now/jobs/sales-intern-paid-bd91189d23bb?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Sales or related majors"
+   ],
+   "terms": {
+    "who": "Sales or related majors"
+   }
+  },
+  {
+   "company": "United Rentals",
+   "title": "Sales Intern (Paid)",
+   "places": [
+    "Perrysburg, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "cities": [
+    "Toledo"
+   ],
+   "fields": [
+    "construction sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-02",
+   "url": "https://salesjobs.now/jobs/sales-intern-paid-403e88f05840?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Sales or related majors"
    ],
@@ -4817,34 +4804,6 @@
    "company": "Schindler",
    "title": "Account Manager Support Intern",
    "places": [
-    "Irvine, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "cities": [
-    "Los Angeles"
-   ],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "account-management",
-   "pay": null,
-   "season": null,
-   "posted": "2026-11-30",
-   "url": "https://salesjobs.now/jobs/account-manager-support-intern-c5f102faaa45?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Current undergraduate students"
-   ],
-   "terms": {
-    "who": "Current undergraduate students"
-   }
-  },
-  {
-   "company": "Schindler",
-   "title": "Account Manager Support Intern",
-   "places": [
     "Boise, ID"
    ],
    "states": [
@@ -4867,6 +4826,34 @@
    ],
    "terms": {
     "who": "Undergraduate students"
+   }
+  },
+  {
+   "company": "Schindler",
+   "title": "Account Manager Support Intern",
+   "places": [
+    "Irvine, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "cities": [
+    "Los Angeles"
+   ],
+   "fields": [
+    "construction sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-management",
+   "pay": null,
+   "season": null,
+   "posted": "2026-11-30",
+   "url": "https://salesjobs.now/jobs/account-manager-support-intern-c5f102faaa45?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Current undergraduate students"
+   ],
+   "terms": {
+    "who": "Current undergraduate students"
    }
   },
   {
@@ -5405,76 +5392,6 @@
    "pay": "$21–$23/hr",
    "season": "Summer 2027",
    "posted": "2026-11-24",
-   "url": "https://salesjobs.now/jobs/field-sales-intern-summer-2027-95854c868887?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Rising juniors and seniors in professional sales",
-    "10 weeks",
-    "Housing stipend if relocating"
-   ],
-   "terms": {
-    "who": "Rising juniors and seniors in professional sales",
-    "weeks": 10,
-    "years": [
-     "sophomore",
-     "junior"
-    ],
-    "housing": "Housing stipend if relocating"
-   }
-  },
-  {
-   "company": "Grimco",
-   "title": "Field Sales Intern - Summer 2027",
-   "places": [
-    "Fenton, MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "cities": [
-    "St. Louis"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$21–$23/hr",
-   "season": "Summer 2027",
-   "posted": "2026-11-24",
-   "url": "https://salesjobs.now/jobs/field-sales-intern-summer-2027-31f344534046?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Rising juniors and seniors in professional sales",
-    "10 weeks",
-    "Housing stipend if relocating"
-   ],
-   "terms": {
-    "who": "Rising juniors and seniors in professional sales",
-    "weeks": 10,
-    "years": [
-     "sophomore",
-     "junior"
-    ],
-    "housing": "Housing stipend if relocating"
-   }
-  },
-  {
-   "company": "Grimco",
-   "title": "Field Sales Intern - Summer 2027",
-   "places": [
-    "Fenton, MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "cities": [
-    "St. Louis"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$21–$23/hr",
-   "season": "Summer 2027",
-   "posted": "2026-11-24",
    "url": "https://salesjobs.now/jobs/field-sales-intern-summer-2027-fa147a94f7a4?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Rising juniors and seniors in professional sales",
@@ -5546,41 +5463,6 @@
    "season": "Summer 2027",
    "posted": "2026-11-24",
    "url": "https://salesjobs.now/jobs/field-sales-intern-summer-2027-d404d5f416b1?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Rising juniors and seniors in professional sales",
-    "10 weeks",
-    "Housing stipend if relocating"
-   ],
-   "terms": {
-    "who": "Rising juniors and seniors in professional sales",
-    "weeks": 10,
-    "years": [
-     "sophomore",
-     "junior"
-    ],
-    "housing": "Housing stipend if relocating"
-   }
-  },
-  {
-   "company": "Grimco",
-   "title": "Field Sales Intern - Summer 2027",
-   "places": [
-    "Fenton, MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "cities": [
-    "St. Louis"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$21–$23/hr",
-   "season": "Summer 2027",
-   "posted": "2026-11-24",
-   "url": "https://salesjobs.now/jobs/field-sales-intern-summer-2027-e50e7f2ac835?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Rising juniors and seniors in professional sales",
     "10 weeks",
@@ -9507,7 +9389,7 @@
     "advertising sales",
     "media sales"
    ],
-   "kind": "sales-development",
+   "kind": "account-executive",
    "pay": null,
    "season": null,
    "posted": "2026-10-31",
@@ -12420,41 +12302,6 @@
    "terms": {
     "visa": "resident",
     "weeks": 12
-   }
-  },
-  {
-   "company": "Adobe",
-   "title": "2027 Intern - Sales Velocity Analyst",
-   "places": [
-    "New York"
-   ],
-   "states": [
-    "NY"
-   ],
-   "cities": [
-    "New York"
-   ],
-   "fields": [
-    "tech sales",
-    "SaaS sales"
-   ],
-   "kind": "revenue-operations",
-   "pay": "$25.00–$30.00/hr",
-   "season": "Summer 2027",
-   "posted": "2026-09-18",
-   "url": "https://salesjobs.now/jobs/2027-intern-sales-velocity-analyst-b465d9dd9faa?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Students graduating December 2027 to June 2028",
-    "May to September"
-   ],
-   "terms": {
-    "end": "2027-09",
-    "who": "Students graduating December 2027 to June 2028",
-    "start": "2027-05",
-    "years": [
-     "junior",
-     "graduate"
-    ]
    }
   },
   {

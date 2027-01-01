@@ -1,11 +1,11 @@
 ---
 title: "Food and beverage sales internships: summer and spring 2027"
-description: "12 open food and beverage sales internships, at Keurig Dr Pepper, Campbell's, Gordon Food Service and others. Updated every day."
+description: "13 open food and beverage sales internships, at Keurig Dr Pepper, Campbell's, Gordon Food Service and others. Updated every day."
 ---
 
 # Food and beverage sales internships: summer and spring 2027
 
-**12 open at 8 companies, newest first. Updated Dec 31, 2026.**
+**13 open at 9 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Celsius | [Field Sales Intern - Los Angeles](https://salesjobs.now/jobs/field-sales-intern-los-angeles-8a57f4a0ae86?utm_source=github&utm_medium=sales-internship-list) | Los Angeles, CA | $22/hr | Dec 29 |
 | Red Bull | [2027 Internship, Summer - Sales and Service](https://salesjobs.now/jobs/2027-internship-summer-sales-and-service-4cb126b44387?utm_source=github&utm_medium=sales-internship-list)<br>College students who can receive credit | Harrison, NJ |  | Dec 15 |
 | Mars | [Summer 2027 Mars Snacking Sales Internship](https://salesjobs.now/jobs/summer-2027-mars-snacking-sales-internship-6d1f69bf3ad0?utm_source=github&utm_medium=sales-internship-list)<br>Students in their last summer before graduating · 10 weeks · No visa sponsorship | Chicago, IL |  | Dec 9 |
 | The Hershey Company | [Intern Sales Strategy & Planning (Summer 2027)](https://salesjobs.now/jobs/intern-sales-strategy-planning-summer-2027-b2e33aed6c11?utm_source=github&utm_medium=sales-internship-list)<br>Students done with sophomore year before starting · No visa sponsorship · GPA 3.0 or higher | Hershey, PA |  | Dec 1 |

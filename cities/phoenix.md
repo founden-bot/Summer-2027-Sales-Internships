@@ -5,7 +5,7 @@ description: "10 open sales internships in and around Phoenix, at Arrive Logisti
 
 # Sales internships in Phoenix: summer and spring 2027
 
-**10 open at 10 companies, newest first. Updated Dec 31, 2026.**
+**10 open at 10 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Phoenix on SalesJobs.Now](https://salesjobs.now/phoenix-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

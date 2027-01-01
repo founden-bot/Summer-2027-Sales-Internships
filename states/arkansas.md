@@ -5,7 +5,7 @@ description: "2 open sales internships in Arkansas, at Airgas, Sherwin-Williams.
 
 # Sales internships in Arkansas: summer and spring 2027
 
-**2 open at 2 companies, newest first. Updated Dec 31, 2026.**
+**2 open at 2 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Arkansas on SalesJobs.Now](https://salesjobs.now/intern-sales-jobs?state=arkansas&utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

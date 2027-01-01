@@ -1,11 +1,11 @@
 ---
 title: "Sales engineering internships: summer and spring 2027"
-description: "54 open sales engineering internships, at Trane Technologies, Ecolab, Texas AirSystems and others. Updated every day."
+description: "53 open sales engineering internships, at Trane Technologies, Ecolab, Texas AirSystems and others. Updated every day."
 ---
 
 # Sales engineering internships: summer and spring 2027
 
-**54 open at 23 companies, newest first. Updated Dec 31, 2026.**
+**53 open at 22 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -13,7 +13,6 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| CrowdStrike | [Sales Tech Internship- Summer 2027](https://salesjobs.now/jobs/sales-tech-internship-summer-2027-6274ed712097?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors graduating December 2027-May 2028 · June 2 to July 23, 8 weeks | Arlington, VA | $28–$32/hr | Dec 28 |
 | Synopsys | [Summer 2027 Technical Sales Internship](https://salesjobs.now/jobs/summer-2027-technical-sales-internship-6725b51c6d6c?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors, seniors preferred · Starts May, 12 weeks | Canonsburg, PA |  | Dec 18 |
 | MillerKnoll | [AI Solutions Engineering Intern](https://salesjobs.now/jobs/ai-solutions-engineering-intern-ae276dbe30e9?utm_source=github&utm_medium=sales-internship-list)<br>Students returning to school after the internship | Holland, MI |  | Dec 18 |
 | Trane Technologies | [2027 Technical Sales Intern - Services](https://salesjobs.now/jobs/2027-technical-sales-intern-services-106e0b1d3694?utm_source=github&utm_medium=sales-internship-list)<br>Students who've finished sophomore year by summer · 12 weeks · No visa sponsorship | Pensacola, FL | $21–$30/hr | Dec 8 |

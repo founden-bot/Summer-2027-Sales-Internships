@@ -1,11 +1,11 @@
 ---
 title: "Sales internships for juniors (2027)"
-description: "220 open sales internships whose posting says juniors can apply, at Trane Technologies, Uline, Grimco and others. Updated every day."
+description: "215 open sales internships whose posting says juniors can apply, at Trane Technologies, Uline, Grimco and others. Updated every day."
 ---
 
 # Sales internships for juniors (2027)
 
-**220 open at 93 companies, newest first. Updated Dec 31, 2026.**
+**215 open at 92 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -15,7 +15,6 @@ This is your year in college today: a posting for rising juniors is for this yea
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| CrowdStrike | [Sales Tech Internship- Summer 2027](https://salesjobs.now/jobs/sales-tech-internship-summer-2027-6274ed712097?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors graduating December 2027-May 2028 · June 2 to July 23, 8 weeks | Arlington, VA | $28–$32/hr | Dec 28 |
 | Codal | [Sales Intern - Summer 2027 Internship](https://salesjobs.now/jobs/sales-intern-summer-2027-internship-db369316723e?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2027 or May 2028 · Starts June 1, 10 weeks | Chicago, IL | $27–$34/hr | Dec 28 |
 | CLEAR | [Revenue Operations Intern](https://salesjobs.now/jobs/revenue-operations-intern-e2a59249194e?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating spring 2027 to spring 2028 · June to August, 10 weeks | New York, NY | $26/hr | Dec 27 |
 | CLEAR | [Revenue Enablement Intern](https://salesjobs.now/jobs/revenue-enablement-intern-c5fafefa940a?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or master's students graduating 2027, 2028 · June to August, 10 weeks | New York, NY | $26/hr | Dec 27 |
@@ -31,8 +30,8 @@ This is your year in college today: a posting for rising juniors is for this yea
 | Grimco | [Field Sales Intern - Summer 2027](https://salesjobs.now/jobs/field-sales-intern-summer-2027-668b9efed417?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors in professional sales · 10 weeks · Housing stipend if relocating | Fenton, MO | $21–$23/hr | Dec 17 |
 | CDW | [2027 Sales Internship - Tampa](https://salesjobs.now/jobs/2027-sales-internship-tampa-a11ae56e3de8?utm_source=github&utm_medium=sales-internship-list)<br>Undergrads graduating December 2027 or May 2028 · June 2 to August 6, 10 weeks · No visa sponsorship | Tampa, FL | $19/hr | Dec 17 |
 | Zimmer Biomet | [2027 Summer Intern, Sales -Minneapolis, MN](https://salesjobs.now/jobs/2027-summer-intern-sales-minneapolis-mn-8b57fc418d25?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students with at least junior standing · No visa sponsorship · GPA 3.2 or higher | Minneapolis, MN |  | Dec 16 |
-| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-b8f5ce7e14b9?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors | Portland, OR | $23/hr | Dec 16 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-509b8a4d8478?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors | Seattle, WA | $23/hr | Dec 16 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-b8f5ce7e14b9?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors | Portland, OR | $23/hr | Dec 16 |
 | Honeywell | [Sales- Summer 2027 Intern](https://salesjobs.now/jobs/sales-summer-2027-intern-b75ce825a57c?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 or later · Apply by March 31 · No visa sponsorship · GPA 3.0 or higher · Relocation help and short-term housing |  | $20.00–$41.50/hr | Dec 16 |
 | HUD | [GTM Engineer Intern (Summer 2027)](https://salesjobs.now/jobs/gtm-engineer-intern-summer-2027-866a85919d57?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating in 2027 or 2028 | San Francisco, CA |  | Dec 16 |
 | Prysmian | [Sales Intern](https://salesjobs.now/jobs/sales-intern-72cff2a5b7f3?utm_source=github&utm_medium=sales-internship-list)<br>College students, sophomore level or higher · GPA 3.0 or higher | McKinney, TX |  | Dec 15 |
@@ -88,12 +87,9 @@ This is your year in college today: a posting for rising juniors is for this yea
 | Grimco | [Field Sales Intern - Summer 2027](https://salesjobs.now/jobs/field-sales-intern-summer-2027-aad4e8e25da9?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors in professional sales · 10 weeks · Housing stipend if relocating | Fenton, MO | $21–$23/hr | Nov 24 |
 | Grimco | [Field Sales Intern - Summer 2027](https://salesjobs.now/jobs/field-sales-intern-summer-2027-577de99b0747?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors in professional sales · 10 weeks · Housing stipend if relocating | Fenton, MO | $21–$23/hr | Nov 24 |
 | Grimco | [Field Sales Intern - Summer 2027](https://salesjobs.now/jobs/field-sales-intern-summer-2027-cfecf4afd539?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors in professional sales · 10 weeks · Housing stipend if relocating | Fenton, MO | $21–$23/hr | Nov 24 |
-| Grimco | [Field Sales Intern - Summer 2027](https://salesjobs.now/jobs/field-sales-intern-summer-2027-95854c868887?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors in professional sales · 10 weeks · Housing stipend if relocating | Fenton, MO | $21–$23/hr | Nov 24 |
-| Grimco | [Field Sales Intern - Summer 2027](https://salesjobs.now/jobs/field-sales-intern-summer-2027-31f344534046?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors in professional sales · 10 weeks · Housing stipend if relocating | Fenton, MO | $21–$23/hr | Nov 24 |
 | Grimco | [Field Sales Intern - Summer 2027](https://salesjobs.now/jobs/field-sales-intern-summer-2027-fa147a94f7a4?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors in professional sales · 10 weeks · Housing stipend if relocating | Fenton, MO | $21–$23/hr | Nov 24 |
 | Grimco | [Field Sales Intern - Summer 2027](https://salesjobs.now/jobs/field-sales-intern-summer-2027-ec97f1a7b9bc?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors in professional sales · 10 weeks · Housing stipend if relocating | Fenton, MO | $21–$23/hr | Nov 24 |
 | Grimco | [Field Sales Intern - Summer 2027](https://salesjobs.now/jobs/field-sales-intern-summer-2027-d404d5f416b1?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors in professional sales · 10 weeks · Housing stipend if relocating | Fenton, MO | $21–$23/hr | Nov 24 |
-| Grimco | [Field Sales Intern - Summer 2027](https://salesjobs.now/jobs/field-sales-intern-summer-2027-e50e7f2ac835?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors in professional sales · 10 weeks · Housing stipend if relocating | Fenton, MO | $21–$23/hr | Nov 24 |
 | Fortive | [Channel Sales Intern](https://salesjobs.now/jobs/channel-sales-intern-273bca89529c?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 or later | Everett, WA | $20–$40/hr | Nov 24 |
 | LP Building Solutions | [Outside Sales Intern- Salt Lake City](https://salesjobs.now/jobs/outside-sales-intern-salt-lake-city-74cf09225e4c?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students graduating December 2027 or May 2028 · May 24 to August 12 | Salt Lake, UT |  | Nov 23 |
 | LP Building Solutions | [Outside Sales Intern- Tampa](https://salesjobs.now/jobs/outside-sales-intern-tampa-8b65c76e57bc?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 or May 2028 · May 24 to August 12 | Tampa, FL |  | Nov 20 |
@@ -181,7 +177,6 @@ This is your year in college today: a posting for rising juniors is for this yea
 | UnitedHealth Group | [Sales Intern - Phoenix, AZ](https://salesjobs.now/jobs/sales-intern-phoenix-az-3402f1fd6c50?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors in summer 2027 · Starts June 1, 10 weeks · No visa sponsorship | Tempe, AZ | $18.00–$32.00/hr | Sep 23 |
 | Clorox | [Sales & Customer Analytics Intern Summer 2027](https://salesjobs.now/jobs/sales-customer-analytics-intern-summer-2027-c8675f9818c3?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors graduating Dec 2027, May 2028 · US citizens and permanent residents only · GPA 3.0 or higher · Housing stipend |  | $20–$28/hr | Sep 23 |
 | Ecolab | [Paper & Pulp Engineering Technical Sales Intern](https://salesjobs.now/jobs/paper-pulp-engineering-technical-sales-intern-678144329020?utm_source=github&utm_medium=sales-internship-list)<br>Undergrads graduating December 2027 or Summer 2028 · Starts June 1, 11 weeks · No visa sponsorship · Moving help may be available | Naperville, IL | $22–$25/hr | Sep 18 |
-| Adobe | [2027 Intern - Sales Velocity Analyst](https://salesjobs.now/jobs/2027-intern-sales-velocity-analyst-b465d9dd9faa?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 to June 2028 · May to September | New York | $25.00–$30.00/hr | Sep 18 |
 | Sherwin-Williams | [2027 Management and Sales Internship (Denver, CO)](https://salesjobs.now/jobs/2027-management-and-sales-internship-denver-co-336ceb1eb8e8?utm_source=github&utm_medium=sales-internship-list)<br>Current college students, juniors and seniors preferred · 10 weeks · No visa sponsorship | Denver, CO and 9 more places |  | Sep 17 |
 | Genuine Parts Company | [Sales Intern](https://salesjobs.now/jobs/sales-intern-598773e7295f?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · 10 weeks | Houston, TX |  | Sep 16 |
 | Gartner | [North America Summer 2027 Sales Internship](https://salesjobs.now/jobs/north-america-summer-2027-sales-internship-018fdc5b166b?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2027 or May 2028 · May 26 to July 30, 10 weeks | Fort Myers, FL | $17–$25/hr | Sep 16 |

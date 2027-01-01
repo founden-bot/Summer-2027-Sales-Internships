@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Virginia: summer and spring 2027"
-description: "17 open sales internships in Virginia, at Trane Technologies, ALKU, CrowdStrike and others. Updated every day."
+description: "16 open sales internships in Virginia, at Trane Technologies, ALKU, KnowBe4 and others. Updated every day."
 ---
 
 # Sales internships in Virginia: summer and spring 2027
 
-**17 open at 11 companies, newest first. Updated Dec 31, 2026.**
+**16 open at 11 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Virginia on SalesJobs.Now](https://salesjobs.now/virginia-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,7 +13,6 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| CrowdStrike | [Sales Tech Internship- Summer 2027](https://salesjobs.now/jobs/sales-tech-internship-summer-2027-6274ed712097?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors graduating December 2027-May 2028 · June 2 to July 23, 8 weeks | Arlington, VA | $28–$32/hr | Dec 28 |
 | CrowdStrike | [Customer Success Launch Intern - TAM (Summer 2027)](https://salesjobs.now/jobs/customer-success-launch-intern-tam-summer-2027-2f5fbcd0729d?utm_source=github&utm_medium=sales-internship-list)<br>Freshmen and sophomores graduating 2029, 2030 · June 2 to September 3 | Arlington, VA | $22–$30/hr | Dec 8 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-9eff780b9c87?utm_source=github&utm_medium=sales-internship-list)<br>Students in sales or related majors | Herndon, VA | $20.45–$30.70/hr | Dec 4 |
 | Ecolab | [Mining Engineering Technical Sales Intern](https://salesjobs.now/jobs/mining-engineering-technical-sales-intern-6921f58003f6?utm_source=github&utm_medium=sales-internship-list)<br>Engineering undergrads graduating December 2027 or Spring 2028 · Starts June 1, 11 weeks · No visa sponsorship · Possible moving help | Blacksburg, VA | $23.00–$25.00/hr | Dec 3 |

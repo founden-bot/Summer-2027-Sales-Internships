@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in New York: summer and spring 2027"
-description: "38 open sales internships in New York, at iHeartMedia, CLEAR, Coca-Cola Beverages Northeast and others. Updated every day."
+description: "37 open sales internships in New York, at iHeartMedia, CLEAR, Coca-Cola Beverages Northeast and others. Updated every day."
 ---
 
 # Sales internships in New York: summer and spring 2027
 
-**38 open at 25 companies, newest first. Updated Dec 31, 2026.**
+**37 open at 24 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [New York on SalesJobs.Now](https://salesjobs.now/new-york-state-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -46,7 +46,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Hermès | [Digital Sales Operations Intern (2027 Semester 1) - Generation H](https://salesjobs.now/jobs/digital-sales-operations-intern-2027-semester-1-generation-h-953d26b51fd3?utm_source=github&utm_medium=sales-internship-list)<br>January 11 to June 28 | New York, NY | $20/hr | Oct 19 |
 | Trane Technologies | [2027 Technical Sales Intern - Equipment](https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-80c57f6634c7?utm_source=github&utm_medium=sales-internship-list)<br>Engineering students who've finished sophomore year · 12 weeks · No visa sponsorship | East Syracuse, NY | $21–$30/hr | Oct 14 |
 | Fox Corporation | [Summer 2027 FOX Corporation Internship Program - Ad Sales](https://salesjobs.now/jobs/summer-2027-fox-corporation-internship-program-ad-sales-bd5ee2bab449?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and above, including graduate students · June 7 to August 13 · Apply by January 10 | New York, NY | $20.00/hr | Sep 28 |
-| Adobe | [2027 Intern - Sales Velocity Analyst](https://salesjobs.now/jobs/2027-intern-sales-velocity-analyst-b465d9dd9faa?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 to June 2028 · May to September | New York | $25.00–$30.00/hr | Sep 18 |
 | L3Harris | [Intern, Central Sales](https://salesjobs.now/jobs/intern-central-sales-53eaad803cc1?utm_source=github&utm_medium=sales-internship-list) | Rochester, NY | $18.50–$36.50/hr | Sep 10 |
 | Symphony | [Intern, Customer Success](https://salesjobs.now/jobs/intern-customer-success-7c6f1bd3b4c8?utm_source=github&utm_medium=sales-internship-list)<br>June to August | New York | $30/hr | Sep 3 |
 | Agentio | [Creator Partnerships Intern](https://salesjobs.now/jobs/creator-partnerships-intern-c6fbdc7c1c44?utm_source=github&utm_medium=sales-internship-list)<br>Current juniors and seniors | New York, NY | $20/hr | Dec 22, 2025 |
