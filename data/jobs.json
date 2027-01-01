@@ -4,6 +4,48 @@
  "updated": "2027-01-01",
  "jobs": [
   {
+   "company": "Marsh McLennan",
+   "title": "Sales Intern - Business Insurance",
+   "places": [
+    "Cedar Rapids, IA"
+   ],
+   "states": [
+    "IA"
+   ],
+   "cities": [],
+   "fields": [
+    "insurance sales",
+    "financial services sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2026-12-31",
+   "url": "https://salesjobs.now/jobs/sales-intern-business-insurance-0c9755662031?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
+   "company": "Evolv Technology",
+   "title": "Business Development Intern (Summer 27)",
+   "places": [
+    "Waltham, MA"
+   ],
+   "states": [
+    "MA"
+   ],
+   "cities": [
+    "Boston"
+   ],
+   "fields": [
+    "tech sales",
+    "cybersecurity sales"
+   ],
+   "kind": "account-executive",
+   "pay": "$20–$27/hr",
+   "season": null,
+   "posted": "2026-12-31",
+   "url": "https://salesjobs.now/jobs/business-development-intern-summer-27-32cd10f105b8?utm_source=github&utm_medium=sales-internship-list"
+  },
+  {
    "company": "CDW",
    "title": "2027 Sales Contact Center Internship - Holmdel",
    "places": [
@@ -2312,38 +2354,6 @@
    "company": "Uline",
    "title": "Outside Sales Internship - Summer 2027",
    "places": [
-    "Novi, MI"
-   ],
-   "states": [
-    "MI"
-   ],
-   "cities": [
-    "Detroit"
-   ],
-   "fields": [
-    "logistics sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": "Summer 2027",
-   "posted": "2026-12-10",
-   "url": "https://salesjobs.now/jobs/outside-sales-internship-summer-2027-71dba6c7113d?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "College sophomores and juniors"
-   ],
-   "terms": {
-    "who": "College sophomores and juniors",
-    "years": [
-     "sophomore",
-     "junior"
-    ]
-   }
-  },
-  {
-   "company": "Uline",
-   "title": "Outside Sales Internship - Summer 2027",
-   "places": [
     "New York, NY"
    ],
    "states": [
@@ -2534,36 +2544,6 @@
    "company": "Uline",
    "title": "Outside Sales Internship - Summer 2027",
    "places": [
-    "Youngstown, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "cities": [],
-   "fields": [
-    "logistics sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": "Summer 2027",
-   "posted": "2026-12-10",
-   "url": "https://salesjobs.now/jobs/outside-sales-internship-summer-2027-1b030068ef3f?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "College sophomores and juniors"
-   ],
-   "terms": {
-    "who": "College sophomores and juniors",
-    "years": [
-     "sophomore",
-     "junior"
-    ]
-   }
-  },
-  {
-   "company": "Uline",
-   "title": "Outside Sales Internship - Summer 2027",
-   "places": [
     "Columbus, OH"
    ],
    "states": [
@@ -2628,6 +2608,36 @@
    "company": "Uline",
    "title": "Outside Sales Internship - Summer 2027",
    "places": [
+    "Youngstown, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "cities": [],
+   "fields": [
+    "logistics sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": "Summer 2027",
+   "posted": "2026-12-10",
+   "url": "https://salesjobs.now/jobs/outside-sales-internship-summer-2027-1b030068ef3f?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "College sophomores and juniors"
+   ],
+   "terms": {
+    "who": "College sophomores and juniors",
+    "years": [
+     "sophomore",
+     "junior"
+    ]
+   }
+  },
+  {
+   "company": "Uline",
+   "title": "Outside Sales Internship - Summer 2027",
+   "places": [
     "Milwaukee, WI"
    ],
    "states": [
@@ -2677,6 +2687,38 @@
    "season": "Summer 2027",
    "posted": "2026-12-10",
    "url": "https://salesjobs.now/jobs/outside-sales-internship-summer-2027-ac6cffa6ece6?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "College sophomores and juniors"
+   ],
+   "terms": {
+    "who": "College sophomores and juniors",
+    "years": [
+     "sophomore",
+     "junior"
+    ]
+   }
+  },
+  {
+   "company": "Uline",
+   "title": "Outside Sales Internship - Summer 2027",
+   "places": [
+    "Novi, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "cities": [
+    "Detroit"
+   ],
+   "fields": [
+    "logistics sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": "Summer 2027",
+   "posted": "2026-12-10",
+   "url": "https://salesjobs.now/jobs/outside-sales-internship-summer-2027-71dba6c7113d?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "College sophomores and juniors"
    ],
@@ -7602,38 +7644,6 @@
    }
   },
   {
-   "company": "Carrier",
-   "title": "Field Sales Intern - Summer",
-   "places": [
-    "Phoenix, AZ"
-   ],
-   "states": [
-    "AZ"
-   ],
-   "cities": [
-    "Phoenix"
-   ],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$43,500–$87,500/yr",
-   "season": null,
-   "posted": "2026-11-10",
-   "url": "https://salesjobs.now/jobs/field-sales-intern-summer-5a21d7fcd527?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Sales, engineering, operations or business majors",
-    "No visa sponsorship",
-    "GPA 3.0 or higher"
-   ],
-   "terms": {
-    "gpa": 3,
-    "who": "Sales, engineering, operations or business majors",
-    "visa": "no"
-   }
-  },
-  {
    "company": "Vizient",
    "title": "2027 Summer Internship – Data & Digital Sales Operations",
    "places": [
@@ -8022,36 +8032,6 @@
    "company": "Uline",
    "title": "Outside Sales Internship - Summer 2027",
    "places": [
-    "Hudson, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "cities": [],
-   "fields": [
-    "logistics sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": "Summer 2027",
-   "posted": "2026-11-07",
-   "url": "https://salesjobs.now/jobs/outside-sales-internship-summer-2027-71b43248f154?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "College sophomores and juniors only"
-   ],
-   "terms": {
-    "who": "College sophomores and juniors only",
-    "years": [
-     "sophomore",
-     "junior"
-    ]
-   }
-  },
-  {
-   "company": "Uline",
-   "title": "Outside Sales Internship - Summer 2027",
-   "places": [
     "Omaha, NE"
    ],
    "states": [
@@ -8074,6 +8054,36 @@
    ],
    "terms": {
     "who": "College sophomores and juniors",
+    "years": [
+     "sophomore",
+     "junior"
+    ]
+   }
+  },
+  {
+   "company": "Uline",
+   "title": "Outside Sales Internship - Summer 2027",
+   "places": [
+    "Hudson, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "cities": [],
+   "fields": [
+    "logistics sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": "Summer 2027",
+   "posted": "2026-11-07",
+   "url": "https://salesjobs.now/jobs/outside-sales-internship-summer-2027-71b43248f154?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "College sophomores and juniors only"
+   ],
+   "terms": {
+    "who": "College sophomores and juniors only",
     "years": [
      "sophomore",
      "junior"
@@ -8864,38 +8874,6 @@
    }
   },
   {
-   "company": "Carrier",
-   "title": "Inside Sales Intern - Summer",
-   "places": [
-    "San Antonio, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "cities": [
-    "San Antonio"
-   ],
-   "fields": [
-    "construction sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": "$43,500–$87,500/yr",
-   "season": null,
-   "posted": "2026-11-06",
-   "url": "https://salesjobs.now/jobs/inside-sales-intern-summer-8df7dfeb6d29?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Engineering bachelor's or master's students",
-    "No visa sponsorship",
-    "GPA 3.0 or higher"
-   ],
-   "terms": {
-    "gpa": 3,
-    "who": "Engineering bachelor's or master's students",
-    "visa": "no"
-   }
-  },
-  {
    "company": "NBCUniversal",
    "title": "NBC Sports Bay Area & California - Sales & Digital Media Intern - Summer 2027",
    "places": [
@@ -9305,13 +9283,13 @@
    "company": "KnowBe4",
    "title": "Sales Development Representative Summer Internship (Hybrid)",
    "places": [
-    "Arlington, VA"
+    "Clearwater, FL"
    ],
    "states": [
-    "VA"
+    "FL"
    ],
    "cities": [
-    "Washington DC"
+    "Tampa"
    ],
    "fields": [
     "tech sales",
@@ -9321,7 +9299,7 @@
    "pay": null,
    "season": "Summer 2027",
    "posted": "2026-11-01",
-   "url": "https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Juniors and seniors",
     "May 24 to August 13, 12 weeks"
@@ -9341,13 +9319,13 @@
    "company": "KnowBe4",
    "title": "Sales Development Representative Summer Internship (Hybrid)",
    "places": [
-    "Clearwater, FL"
+    "Arlington, VA"
    ],
    "states": [
-    "FL"
+    "VA"
    ],
    "cities": [
-    "Tampa"
+    "Washington DC"
    ],
    "fields": [
     "tech sales",
@@ -9357,7 +9335,7 @@
    "pay": null,
    "season": "Summer 2027",
    "posted": "2026-11-01",
-   "url": "https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Juniors and seniors",
     "May 24 to August 13, 12 weeks"
@@ -13695,12 +13673,14 @@
    "company": "Trane Technologies",
    "title": "2027 Technical Sales Intern - Services",
    "places": [
-    "Ashland, VA"
+    "West Palm Beach, FL"
    ],
    "states": [
-    "VA"
+    "FL"
    ],
-   "cities": [],
+   "cities": [
+    "Miami"
+   ],
    "fields": [
     "industrial and distribution sales"
    ],
@@ -13708,7 +13688,7 @@
    "pay": "$21–$30/hr",
    "season": null,
    "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-services-1000ac08a39a?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-services-c68d1a3b457c?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Students done with sophomore year by summer",
     "12 weeks",
@@ -13729,14 +13709,12 @@
    "company": "Trane Technologies",
    "title": "2027 Technical Sales Intern - Services",
    "places": [
-    "West Palm Beach, FL"
+    "Ashland, VA"
    ],
    "states": [
-    "FL"
+    "VA"
    ],
-   "cities": [
-    "Miami"
-   ],
+   "cities": [],
    "fields": [
     "industrial and distribution sales"
    ],
@@ -13744,7 +13722,7 @@
    "pay": "$21–$30/hr",
    "season": null,
    "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-services-c68d1a3b457c?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-services-1000ac08a39a?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Students done with sophomore year by summer",
     "12 weeks",
@@ -13912,6 +13890,42 @@
    "company": "Trane Technologies",
    "title": "2027 Technical Sales Intern - Services",
    "places": [
+    "Jacksonville, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "cities": [
+    "Jacksonville"
+   ],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-engineering",
+   "pay": "$21–$30/hr",
+   "season": null,
+   "posted": "2026-08-31",
+   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-services-b9a7cf016dcf?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Students done with sophomore year by summer",
+    "12 weeks",
+    "No visa sponsorship"
+   ],
+   "terms": {
+    "who": "Students done with sophomore year by summer",
+    "visa": "no",
+    "weeks": 12,
+    "years": [
+     "sophomore",
+     "junior",
+     "graduate"
+    ]
+   }
+  },
+  {
+   "company": "Trane Technologies",
+   "title": "2027 Technical Sales Intern - Services",
+   "places": [
     "Fort Worth, TX"
    ],
    "states": [
@@ -13965,42 +13979,6 @@
    "season": null,
    "posted": "2026-08-31",
    "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-services-5d0ac42d9444?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Students done with sophomore year by summer",
-    "12 weeks",
-    "No visa sponsorship"
-   ],
-   "terms": {
-    "who": "Students done with sophomore year by summer",
-    "visa": "no",
-    "weeks": 12,
-    "years": [
-     "sophomore",
-     "junior",
-     "graduate"
-    ]
-   }
-  },
-  {
-   "company": "Trane Technologies",
-   "title": "2027 Technical Sales Intern - Services",
-   "places": [
-    "Jacksonville, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "cities": [
-    "Jacksonville"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-engineering",
-   "pay": "$21–$30/hr",
-   "season": null,
-   "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-services-b9a7cf016dcf?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Students done with sophomore year by summer",
     "12 weeks",
@@ -14317,43 +14295,6 @@
    "company": "Trane Technologies",
    "title": "2027 Technical Sales Intern - Equipment",
    "places": [
-    "Grand Rapids, MI"
-   ],
-   "states": [
-    "MI"
-   ],
-   "cities": [
-    "Grand Rapids"
-   ],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": "$21–$30/hr",
-   "season": null,
-   "posted": "2026-08-31",
-   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-b14a2971c43b?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Engineering students who've finished sophomore year",
-    "12 weeks",
-    "No visa sponsorship"
-   ],
-   "terms": {
-    "who": "Engineering students who've finished sophomore year",
-    "visa": "no",
-    "weeks": 12,
-    "years": [
-     "sophomore",
-     "junior",
-     "senior",
-     "graduate"
-    ]
-   }
-  },
-  {
-   "company": "Trane Technologies",
-   "title": "2027 Technical Sales Intern - Equipment",
-   "places": [
     "Ashland, VA"
    ],
    "states": [
@@ -14405,6 +14346,43 @@
    "season": null,
    "posted": "2026-08-31",
    "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-5cc5ec9743a8?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Engineering students who've finished sophomore year",
+    "12 weeks",
+    "No visa sponsorship"
+   ],
+   "terms": {
+    "who": "Engineering students who've finished sophomore year",
+    "visa": "no",
+    "weeks": 12,
+    "years": [
+     "sophomore",
+     "junior",
+     "senior",
+     "graduate"
+    ]
+   }
+  },
+  {
+   "company": "Trane Technologies",
+   "title": "2027 Technical Sales Intern - Equipment",
+   "places": [
+    "Grand Rapids, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "cities": [
+    "Grand Rapids"
+   ],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": "$21–$30/hr",
+   "season": null,
+   "posted": "2026-08-31",
+   "url": "https://salesjobs.now/jobs/2027-technical-sales-intern-equipment-b14a2971c43b?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Engineering students who've finished sophomore year",
     "12 weeks",
@@ -15844,25 +15822,6 @@
    "season": null,
    "posted": "2024-12-30",
    "url": "https://salesjobs.now/jobs/precision-agronomy-sales-intern-04a7255e40d2?utm_source=github&utm_medium=sales-internship-list"
-  },
-  {
-   "company": "Norder Supply",
-   "title": "Agronomy Sales Intern",
-   "places": [
-    "Blue Hill, NE"
-   ],
-   "states": [
-    "NE"
-   ],
-   "cities": [],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": null,
-   "posted": "2024-12-30",
-   "url": "https://salesjobs.now/jobs/agronomy-sales-intern-d35c65dff02b?utm_source=github&utm_medium=sales-internship-list"
   },
   {
    "company": "Henry Schein",

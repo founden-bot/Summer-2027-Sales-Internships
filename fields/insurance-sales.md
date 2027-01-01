@@ -1,11 +1,11 @@
 ---
 title: "Insurance sales internships: summer and spring 2027"
-description: "21 open insurance sales internships, at Marsh McLennan, IMA Financial Group, Cottingham & Butler and others. Updated every day."
+description: "22 open insurance sales internships, at Marsh McLennan, IMA Financial Group, Cottingham & Butler and others. Updated every day."
 ---
 
 # Insurance sales internships: summer and spring 2027
 
-**21 open at 9 companies, newest first. Updated Jan 1, 2027.**
+**22 open at 9 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Marsh McLennan | [Sales Intern - Business Insurance](https://salesjobs.now/jobs/sales-intern-business-insurance-0c9755662031?utm_source=github&utm_medium=sales-internship-list) | Cedar Rapids, IA |  | Dec 31 |
 | Guardian Life | [2027 Guardian Summer Intern, Sales Trainee - Atlanta, GA](https://salesjobs.now/jobs/2027-guardian-summer-intern-sales-trainee-atlanta-ga-15b5dab6cec2?utm_source=github&utm_medium=sales-internship-list)<br>Current juniors graduating May 2028 · May 27 to August 6, 10 weeks · No visa sponsorship | Atlanta, GA | $20–$35/hr | Dec 25 |
 | Marsh McLennan | [Houston Sales Intern - Summer 2027](https://salesjobs.now/jobs/houston-sales-intern-summer-2027-ab78e5e78ac5?utm_source=github&utm_medium=sales-internship-list)<br>Students entering their senior year | Houston, TX |  | Dec 14 |
 | Marsh McLennan | [Dallas Sales Intern - Summer 2027](https://salesjobs.now/jobs/dallas-sales-intern-summer-2027-3979c6d2c5ce?utm_source=github&utm_medium=sales-internship-list)<br>Students entering their senior year | Dallas, TX |  | Dec 14 |

@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Nebraska: summer and spring 2027"
-description: "8 open sales internships in Nebraska, at CHS, Norder Supply, Hudl and others. Updated every day."
+description: "7 open sales internships in Nebraska, at CHS, Hudl, Norder Supply and others. Updated every day."
 ---
 
 # Sales internships in Nebraska: summer and spring 2027
 
-**8 open at 6 companies, newest first. Updated Jan 1, 2027.**
+**7 open at 6 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Nebraska on SalesJobs.Now](https://salesjobs.now/nebraska-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -18,6 +18,5 @@ Every job here was still on its company's own careers page at our last reading, 
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-904136d487e3?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors | Omaha, NE |  | Nov 7 |
 | Pacific Life | [Summer 2027 Sales Intern](https://salesjobs.now/jobs/summer-2027-sales-intern-98d18876fd4d?utm_source=github&utm_medium=sales-internship-list)<br>Housing paid for if living far | Omaha, NE | $23.00/hr | Sep 11 |
 | Norder Supply | [Precision Agronomy Sales Intern](https://salesjobs.now/jobs/precision-agronomy-sales-intern-04a7255e40d2?utm_source=github&utm_medium=sales-internship-list) | Bruning, NE |  | Dec 30, 2024 |
-| Norder Supply | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-d35c65dff02b?utm_source=github&utm_medium=sales-internship-list) | Blue Hill, NE |  | Dec 30, 2024 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-9b3aac25b8dc?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Holdrege, NE |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-b5c81f1098f5?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Dixon, NE |  | Mar 20, 2021 |

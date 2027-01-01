@@ -1,11 +1,11 @@
 ---
 title: "Sales development (SDR and BDR) internships: summer and spring 2027"
-description: "147 open sales development (SDR and BDR) internships, at United Rentals, ALKU, Grainger and others. Updated every day."
+description: "145 open sales development (SDR and BDR) internships, at United Rentals, ALKU, Grainger and others. Updated every day."
 ---
 
 # Sales development (SDR and BDR) internships: summer and spring 2027
 
-**147 open at 86 companies, newest first. Updated Jan 1, 2027.**
+**145 open at 85 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -91,12 +91,11 @@ Every job here was still on its company's own careers page at our last reading, 
 | Crane | [Business Development Intern](https://salesjobs.now/jobs/business-development-intern-ac7dd9bf5ad7?utm_source=github&utm_medium=sales-internship-list) | Saddle Brook, NJ | $25.00/hr | Nov 7 |
 | White Cap | [Corporate Intern - Inside Sales](https://salesjobs.now/jobs/corporate-intern-inside-sales-72f9a631960f?utm_source=github&utm_medium=sales-internship-list) | Austin, TX |  | Nov 6 |
 | NetApp | [Intern - Sales](https://salesjobs.now/jobs/intern-sales-70399e8bb994?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating 12, 24 months after internship · Starts May, 10 weeks | Rtp, NC and 3 more places |  | Nov 6 |
-| Carrier | [Inside Sales Intern - Summer](https://salesjobs.now/jobs/inside-sales-intern-summer-8df7dfeb6d29?utm_source=github&utm_medium=sales-internship-list)<br>Engineering bachelor's or master's students · No visa sponsorship · GPA 3.0 or higher | San Antonio, TX | $43,500–$87,500/yr | Nov 6 |
 | Marsh McLennan | [Sales & Business Development Intern](https://salesjobs.now/jobs/sales-business-development-intern-09bf9cbebcd3?utm_source=github&utm_medium=sales-internship-list)<br>June 6 to August 6, 9 weeks | San Francisco, CA | $20/hr | Nov 4 |
 | Ally Logistics | [Sales Internship (Summer 2027)](https://salesjobs.now/jobs/sales-internship-summer-2027-91da42b525ca?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · 12 weeks | Grand Rapids, MI |  | Nov 4 |
 | ParetoHealth | [Sales Associate Summer Intern](https://salesjobs.now/jobs/sales-associate-summer-intern-a16dea8c2520?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors · June to August · No visa sponsorship | Philadelphia, PA |  | Nov 2 |
-| KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Arlington, VA |  | Nov 1 |
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Clearwater, FL |  | Nov 1 |
+| KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Arlington, VA |  | Nov 1 |
 | Allegion | [2027 Summer Intern - Multi-Family Sales & Business Development](https://salesjobs.now/jobs/2027-summer-intern-multi-family-sales-business-development-23a9455ef8ea?utm_source=github&utm_medium=sales-internship-list)<br>Students done with junior year by summer · No visa sponsorship | Wilmington, DE |  | Oct 31 |
 | IMA Financial Group | [Client Experience & Sales Intern - Summer 2027](https://salesjobs.now/jobs/client-experience-sales-intern-summer-2027-0e6ce10ec131?utm_source=github&utm_medium=sales-internship-list)<br>Graduating spring 2027 to spring 2028 | Pasadena, CA | $18–$22/hr | Oct 30 |
 | PatientPoint | [Client Sales Intern](https://salesjobs.now/jobs/client-sales-intern-51feaa2a3c8b?utm_source=github&utm_medium=sales-internship-list)<br>Current students, rising or graduating seniors preferred | New York, NY | $20–$23/hr | Oct 27 |
@@ -158,5 +157,4 @@ Every job here was still on its company's own careers page at our last reading, 
 | ALKU | [Sales Internship Program](https://salesjobs.now/jobs/sales-internship-program-c35006c8af0e?utm_source=github&utm_medium=sales-internship-list)<br>Any major · No visa sponsorship | Durham, NH | $16–$18/hr | Feb 28, 2025 |
 | ALKU | [Sales Internship Program](https://salesjobs.now/jobs/sales-internship-program-812040e7e575?utm_source=github&utm_medium=sales-internship-list)<br>Any major · No visa sponsorship | Charlotte, NC | $16–$18/hr | Feb 28, 2025 |
 | Norder Supply | [Precision Agronomy Sales Intern](https://salesjobs.now/jobs/precision-agronomy-sales-intern-04a7255e40d2?utm_source=github&utm_medium=sales-internship-list) | Bruning, NE |  | Dec 30, 2024 |
-| Norder Supply | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-d35c65dff02b?utm_source=github&utm_medium=sales-internship-list) | Blue Hill, NE |  | Dec 30, 2024 |
 | memoryBlue | [High-Tech Sales Development Representative INTERNSHIP (Summer 2027)](https://salesjobs.now/jobs/high-tech-sales-development-representative-internship-summer-2027-3a5b33bea1ee?utm_source=github&utm_medium=sales-internship-list) | Tysons, VA |  | Jul 31, 2023 |

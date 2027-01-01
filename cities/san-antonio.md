@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in San Antonio: summer and spring 2027"
-description: "6 open sales internships in and around San Antonio, at Carrier, Cintas, Grainger and others. Updated every day."
+description: "5 open sales internships in and around San Antonio, at Cintas, Grainger, SWBC and others. Updated every day."
 ---
 
 # Sales internships in San Antonio: summer and spring 2027
 
-**6 open at 6 companies, newest first. Updated Jan 1, 2027.**
+**5 open at 5 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [San Antonio on SalesJobs.Now](https://salesjobs.now/san-antonio-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -17,5 +17,4 @@ Every job here was still on its company's own careers page at our last reading, 
 | Sherwin-Williams | [2027 Management and Sales Intern- San Antonio](https://salesjobs.now/jobs/2027-management-and-sales-intern-san-antonio-ebe2585d642d?utm_source=github&utm_medium=sales-internship-list)<br>College students; juniors and seniors preferred · 10 weeks · No visa sponsorship | San Antonio, TX |  | Nov 7 |
 | Grainger | [Inside Sales Intern - San Antonio](https://salesjobs.now/jobs/inside-sales-intern-san-antonio-838099606170?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2027 to May 2028 · 10 weeks · No visa sponsorship · GPA 3.0 or higher · Housing support may be available | San Antonio, TX | $20/hr | Nov 7 |
 | Cintas | [Intern - Sales - Part Time](https://salesjobs.now/jobs/intern-sales-part-time-aeb78d41c45e?utm_source=github&utm_medium=sales-internship-list) | San Antonio, TX |  | Nov 7 |
-| Carrier | [Inside Sales Intern - Summer](https://salesjobs.now/jobs/inside-sales-intern-summer-8df7dfeb6d29?utm_source=github&utm_medium=sales-internship-list)<br>Engineering bachelor's or master's students · No visa sponsorship · GPA 3.0 or higher | San Antonio, TX | $43,500–$87,500/yr | Nov 6 |
 | SWBC | [Sales Intern](https://salesjobs.now/jobs/sales-intern-bf31be32d18d?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating May 2027 or later | San Antonio, TX |  | Sep 24 |

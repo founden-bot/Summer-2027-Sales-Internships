@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Texas: summer and spring 2027"
-description: "61 open sales internships in Texas, at Sherwin-Williams, Texas AirSystems, Hewlett Packard Enterprise and others. Updated every day."
+description: "60 open sales internships in Texas, at Sherwin-Williams, Texas AirSystems, Hewlett Packard Enterprise and others. Updated every day."
 ---
 
 # Sales internships in Texas: summer and spring 2027
 
-**61 open at 36 companies, newest first. Updated Jan 1, 2027.**
+**60 open at 35 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Texas on SalesJobs.Now](https://salesjobs.now/texas-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -40,7 +40,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Grainger | [Inside Sales Intern - San Antonio](https://salesjobs.now/jobs/inside-sales-intern-san-antonio-838099606170?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2027 to May 2028 · 10 weeks · No visa sponsorship · GPA 3.0 or higher · Housing support may be available | San Antonio, TX | $20/hr | Nov 7 |
 | Cintas | [Intern - Sales - Part Time](https://salesjobs.now/jobs/intern-sales-part-time-aeb78d41c45e?utm_source=github&utm_medium=sales-internship-list) | San Antonio, TX |  | Nov 7 |
 | White Cap | [Corporate Intern - Inside Sales](https://salesjobs.now/jobs/corporate-intern-inside-sales-72f9a631960f?utm_source=github&utm_medium=sales-internship-list) | Austin, TX |  | Nov 6 |
-| Carrier | [Inside Sales Intern - Summer](https://salesjobs.now/jobs/inside-sales-intern-summer-8df7dfeb6d29?utm_source=github&utm_medium=sales-internship-list)<br>Engineering bachelor's or master's students · No visa sponsorship · GPA 3.0 or higher | San Antonio, TX | $43,500–$87,500/yr | Nov 6 |
 | Trace3 | [Solutions Architect Intern](https://salesjobs.now/jobs/solutions-architect-intern-d97db5574943?utm_source=github&utm_medium=sales-internship-list)<br>Seniors, undergraduate or graduate programs · 12 weeks · GPA 2.5 or higher | Dallas, TX | $18–$25/hr | Oct 27 |
 | Trace3 | [Technology Sales Intern](https://salesjobs.now/jobs/technology-sales-intern-c60c085395d0?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · 12 weeks · GPA 2.5 or higher | Dallas, TX | $18–$22/hr | Oct 21 |
 | selfpublishing.com | [Sales Internship Program (Summer 2027) (Paid Internship)](https://salesjobs.now/jobs/sales-internship-program-summer-2027-paid-internship-954b249fa1c3?utm_source=github&utm_medium=sales-internship-list)<br>College students in any major | West Lake Hills, TX | $18–$25/hr | Oct 20 |

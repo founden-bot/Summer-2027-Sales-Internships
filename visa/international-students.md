@@ -5,7 +5,7 @@ description: "Sales internships whose posting does not rule out a student who ne
 
 # Sales internships for international students (2027)
 
-**173 of the 546 open jobs say they sponsor no visa or take only citizens or permanent residents. They are left out here. Updated Jan 1, 2027.**
+**171 of the 545 open jobs say they sponsor no visa or take only citizens or permanent residents. They are left out here. Updated Jan 1, 2027.**
 
 The jobs below do not say, so ask before you spend an evening on the application. On an F-1 visa your school can approve a paid internship that is part of your studies (CPT), and the company files nothing for it. Ask your international office first.
 
@@ -17,6 +17,8 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Marsh McLennan | [Sales Intern - Business Insurance](https://salesjobs.now/jobs/sales-intern-business-insurance-0c9755662031?utm_source=github&utm_medium=sales-internship-list) | Cedar Rapids, IA |  | Dec 31 |
+| Evolv Technology | [Business Development Intern (Summer 27)](https://salesjobs.now/jobs/business-development-intern-summer-27-32cd10f105b8?utm_source=github&utm_medium=sales-internship-list) | Waltham, MA | $20–$27/hr | Dec 31 |
 | CDW | [2027 Sales Contact Center Internship - Holmdel](https://salesjobs.now/jobs/2027-sales-contact-center-internship-holmdel-350e88cf02da?utm_source=github&utm_medium=sales-internship-list) | Bell Works | $19/hr | Dec 30 |
 | CDW | [2027 Sales Contact Center Internship - Chicago](https://salesjobs.now/jobs/2027-sales-contact-center-internship-chicago-670c48686adf?utm_source=github&utm_medium=sales-internship-list) | Chicago, IL and 1 more place | $19/hr | Dec 30 |
 | United Rentals | [Sales Intern - Paid](https://salesjobs.now/jobs/sales-intern-paid-189d336246e9?utm_source=github&utm_medium=sales-internship-list) | Westlake, LA |  | Dec 29 |
@@ -68,8 +70,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Hilton Grand Vacations | [2027 Summer Sales Internship](https://salesjobs.now/jobs/2027-summer-sales-internship-6fc68978129b?utm_source=github&utm_medium=sales-internship-list) | Boyne Falls, MI | $20/hr | Dec 11 |
 | Hilton Grand Vacations | [2027 Summer Sales Internship](https://salesjobs.now/jobs/2027-summer-sales-internship-733284091ee5?utm_source=github&utm_medium=sales-internship-list)<br>June to August | Wisconsin Dells, WI | $20/hr | Dec 11 |
 | thyssenkrupp Materials NA | [Sales Intern](https://salesjobs.now/jobs/sales-intern-7bddcf26324a?utm_source=github&utm_medium=sales-internship-list)<br>Current students or graduates within 1 year | Richburg, SC |  | Dec 10 |
-| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-71dba6c7113d?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors | Novi, MI |  | Dec 10 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-8cf3730b2bf5?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | New York, NY | $23.50/hr | Dec 10 |
+| Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-92b318635179?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | Fort Lauderdale, FL |  | Dec 10 |
 | NVIDIA | [Segment Sales Intern, NVIDIA Cloud Partner - Summer 2027](https://salesjobs.now/jobs/segment-sales-intern-nvidia-cloud-partner-summer-2027-713689cdffe2?utm_source=github&utm_medium=sales-internship-list) | Santa Clara, CA | $20–$94/hr | Dec 10 |
 | Marsh McLennan | [Sales Intern](https://salesjobs.now/jobs/sales-intern-05db33bdc8cd?utm_source=github&utm_medium=sales-internship-list)<br>June 6 to August 6, 9 weeks | Walnut Creek, CA | $34,800–$59,400/yr | Dec 9 |
 | Hubbell | [2027 Summer Intern: Sales - U.S. Southeast](https://salesjobs.now/jobs/2027-summer-intern-sales-u-s-southeast-80b5b7a06919?utm_source=github&utm_medium=sales-internship-list)<br>Full-time Bachelor's or Master's students · May to August, 10 weeks · GPA 3.0 or higher | Columbia, SC | $22.50–$29.00/hr | Dec 9 |
@@ -178,13 +180,12 @@ Every job here was still on its company's own careers page at our last reading, 
 | RR Donnelley | [Sales Intern - Summer 2027](https://salesjobs.now/jobs/sales-intern-summer-2027-fa23911332da?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors | Madison Heights, MI | $18/hr | Nov 4 |
 | Marsh McLennan | [Sales & Business Development Intern](https://salesjobs.now/jobs/sales-business-development-intern-09bf9cbebcd3?utm_source=github&utm_medium=sales-internship-list)<br>June 6 to August 6, 9 weeks | San Francisco, CA | $20/hr | Nov 4 |
 | Ally Logistics | [Sales Internship (Summer 2027)](https://salesjobs.now/jobs/sales-internship-summer-2027-91da42b525ca?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · 12 weeks | Grand Rapids, MI |  | Nov 4 |
-| Marsh McLennan | [2027 Summer Internship Program: Sales](https://salesjobs.now/jobs/2027-summer-internship-program-sales-1194d0776905?utm_source=github&utm_medium=sales-internship-list)<br>GPA 3.0 or higher | Beaverton, OR | $18.85/hr | Nov 3 |
 | White Cap | [Corporate Intern - Sales Strategy & Analytics](https://salesjobs.now/jobs/corporate-intern-sales-strategy-analytics-ece7e570af9f?utm_source=github&utm_medium=sales-internship-list) | Atlanta, GA |  | Nov 2 |
 | IMA Financial Group | [Sales Management Intern - Summer 2027](https://salesjobs.now/jobs/sales-management-intern-summer-2027-1564b92d9224?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating Spring 2027 to Spring 2028 | New York, NY | $18–$22/hr | Nov 2 |
 | Gordon Food Service | [Sales Internship](https://salesjobs.now/jobs/sales-internship-b035e84fe9bd?utm_source=github&utm_medium=sales-internship-list)<br>Rising juniors and seniors · 10 weeks · Housing allowance, based on location | Imperial, PA |  | Nov 2 |
 | Cadence | [CST Intern - Data Center GTM Intern](https://salesjobs.now/jobs/cst-intern-data-center-gtm-intern-4eaaf756c8e7?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors; exceptional master's students | San Jose, CA | $28.60–$53.12/hr | Nov 2 |
-| KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Arlington, VA |  | Nov 1 |
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Clearwater, FL |  | Nov 1 |
+| KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Arlington, VA |  | Nov 1 |
 | Townsquare Media | [Sales Internship, Townsquare Media Group – Boise](https://salesjobs.now/jobs/sales-internship-townsquare-media-group-boise-1c01e4339ad1?utm_source=github&utm_medium=sales-internship-list) | Boise, ID |  | Oct 31 |
 | Smithfield Foods | [Fresh Sales Summer Intern](https://salesjobs.now/jobs/fresh-sales-summer-intern-9ef0a5b4be0d?utm_source=github&utm_medium=sales-internship-list)<br>Students who have completed sophomore year · 10 weeks | Smithfield, VA |  | Oct 31 |
 | 3M | [Internship - 2027 Undergraduate Field Sales Intern – Consumer Business Group (CBG)](https://salesjobs.now/jobs/internship-2027-undergraduate-field-sales-intern-consumer-business-group-cbg-f00bde9a32ed?utm_source=github&utm_medium=sales-internship-list)<br>10 weeks · GPA 3.0 or higher | Minnesota and 1 more place |  | Oct 31 |
@@ -282,7 +283,6 @@ Every job here was still on its company's own careers page at our last reading, 
 | Maddox Transformer | [Sales Internship (6 Months)](https://salesjobs.now/jobs/sales-internship-6-months-878e6dbcbd5e?utm_source=github&utm_medium=sales-internship-list)<br>High school juniors/seniors or college students | Greer, SC | $18/hr | May 9, 2025 |
 | TransPerfect | [Sales Intern](https://salesjobs.now/?job=923bc8cb-b640-46dc-9396-a20a5dd8454b&utm_source=github&utm_medium=sales-internship-list) | New York |  | Apr 29, 2025 |
 | Norder Supply | [Precision Agronomy Sales Intern](https://salesjobs.now/jobs/precision-agronomy-sales-intern-04a7255e40d2?utm_source=github&utm_medium=sales-internship-list) | Bruning, NE |  | Dec 30, 2024 |
-| Norder Supply | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-d35c65dff02b?utm_source=github&utm_medium=sales-internship-list) | Blue Hill, NE |  | Dec 30, 2024 |
 | Henry Schein | [Field Sales Internship Opportunities](https://salesjobs.now/jobs/field-sales-internship-opportunities-3f55309456d4?utm_source=github&utm_medium=sales-internship-list)<br>Students who have taken a sales course · 10 weeks | West Allis, WI | $18/hr | Aug 2, 2024 |
 | memoryBlue | [High-Tech Sales Development Representative INTERNSHIP (Summer 2027)](https://salesjobs.now/jobs/high-tech-sales-development-representative-internship-summer-2027-3a5b33bea1ee?utm_source=github&utm_medium=sales-internship-list) | Tysons, VA |  | Jul 31, 2023 |
 | CHS | [Sales Intern](https://salesjobs.now/jobs/sales-intern-0186f4ab2509?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Miles City, MT |  | Mar 20, 2021 |

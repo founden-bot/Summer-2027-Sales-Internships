@@ -1,11 +1,11 @@
 ---
 title: "Sales internships in Iowa: summer and spring 2027"
-description: "6 open sales internships in Iowa, at United Rentals, Bimbo Bakeries USA, Cottingham & Butler and others. Updated every day."
+description: "7 open sales internships in Iowa, at United Rentals, Bimbo Bakeries USA, Cottingham & Butler and others. Updated every day."
 ---
 
 # Sales internships in Iowa: summer and spring 2027
 
-**6 open at 5 companies, newest first. Updated Jan 1, 2027.**
+**7 open at 6 companies, newest first. Updated Jan 1, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Iowa on SalesJobs.Now](https://salesjobs.now/iowa-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Marsh McLennan | [Sales Intern - Business Insurance](https://salesjobs.now/jobs/sales-intern-business-insurance-0c9755662031?utm_source=github&utm_medium=sales-internship-list) | Cedar Rapids, IA |  | Dec 31 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-18ffc5abc6e7?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Cedar Rapids, IA |  | Dec 18 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-a037c8fb24e9?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Waterloo, IA |  | Dec 18 |
 | Bimbo Bakeries USA | [Sales Intern](https://salesjobs.now/jobs/sales-intern-3b6fb8a71a8f?utm_source=github&utm_medium=sales-internship-list) | Ankeny, IA | $19–$21/hr | Oct 12 |
