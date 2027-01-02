@@ -5,7 +5,7 @@ description: "30 open sales internships in Michigan, at The Kendall Group, Unite
 
 # Sales internships in Michigan: summer and spring 2027
 
-**30 open at 25 companies, newest first. Updated Jan 1, 2027.**
+**30 open at 25 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Michigan on SalesJobs.Now](https://salesjobs.now/michigan-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

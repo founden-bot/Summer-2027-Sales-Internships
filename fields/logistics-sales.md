@@ -5,7 +5,7 @@ description: "28 open logistics sales internships, at Uline, Arrive Logistics, A
 
 # Logistics sales internships: summer and spring 2027
 
-**28 open at 6 companies, newest first. Updated Jan 1, 2027.**
+**28 open at 6 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -16,9 +16,9 @@ Every job here was still on its company's own careers page at our last reading, 
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-f2d75b9338a5?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | Chicago, IL | $22/hr | Dec 23 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-509b8a4d8478?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors | Seattle, WA | $23/hr | Dec 16 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-b8f5ce7e14b9?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors | Portland, OR | $23/hr | Dec 16 |
-| Arrive Logistics | [Business Development Internship (Summer 2027)](https://salesjobs.now/jobs/business-development-internship-summer-2027-3d40b5b846be?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors · May 24 to July 30, 10 weeks · Apply by January 6 | Phoenix, AZ |  | Dec 14 |
 | Arrive Logistics | [Business Development Internship (Summer 2027)](https://salesjobs.now/jobs/business-development-internship-summer-2027-729911114da5?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors · May 24 to July 30, 10 weeks | Tampa, FL |  | Dec 14 |
 | Arrive Logistics | [Business Development Internship (Summer 2027)](https://salesjobs.now/jobs/business-development-internship-summer-2027-2dececc7e9d6?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors · May 24 to July 30, 10 weeks | Columbus |  | Dec 14 |
+| Arrive Logistics | [Business Development Internship (Summer 2027)](https://salesjobs.now/jobs/business-development-internship-summer-2027-3d40b5b846be?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors · May 24 to July 30, 10 weeks · Apply by January 6 | Phoenix, AZ |  | Dec 14 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-8cf3730b2bf5?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | New York, NY | $23.50/hr | Dec 10 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-92b318635179?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | Fort Lauderdale, FL |  | Dec 10 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-98979d22cbbf?utm_source=github&utm_medium=sales-internship-list)<br>Sophomores and juniors | Philadelphia, PA |  | Dec 10 |

@@ -5,7 +5,7 @@ description: "6 open sales internships in and around Salt Lake City, at IMA Fina
 
 # Sales internships in Salt Lake City: summer and spring 2027
 
-**6 open at 6 companies, newest first. Updated Jan 1, 2027.**
+**6 open at 6 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Salt Lake City on SalesJobs.Now](https://salesjobs.now/salt-lake-city-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

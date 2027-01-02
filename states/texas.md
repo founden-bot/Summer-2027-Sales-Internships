@@ -5,7 +5,7 @@ description: "60 open sales internships in Texas, at Sherwin-Williams, Texas Air
 
 # Sales internships in Texas: summer and spring 2027
 
-**60 open at 35 companies, newest first. Updated Jan 1, 2027.**
+**60 open at 35 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Texas on SalesJobs.Now](https://salesjobs.now/texas-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

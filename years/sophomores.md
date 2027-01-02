@@ -5,7 +5,7 @@ description: "122 open sales internships whose posting says sophomores can apply
 
 # Sales internships for sophomores (2027)
 
-**122 open at 39 companies, newest first. Updated Jan 1, 2027.**
+**122 open at 39 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 

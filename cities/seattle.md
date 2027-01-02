@@ -5,7 +5,7 @@ description: "10 open sales internships in and around Seattle, at Schindler, Tra
 
 # Sales internships in Seattle: summer and spring 2027
 
-**10 open at 8 companies, newest first. Updated Jan 1, 2027.**
+**10 open at 8 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Seattle on SalesJobs.Now](https://salesjobs.now/seattle-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

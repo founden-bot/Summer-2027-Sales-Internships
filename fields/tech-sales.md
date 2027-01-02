@@ -1,11 +1,11 @@
 ---
 title: "Tech sales internships: summer and spring 2027"
-description: "83 open tech sales internships, at Hewlett Packard Enterprise, Palo Alto Networks, Barracuda Networks and others. Updated every day."
+description: "84 open tech sales internships, at Hewlett Packard Enterprise, Palo Alto Networks, Barracuda Networks and others. Updated every day."
 ---
 
 # Tech sales internships: summer and spring 2027
 
-**83 open at 54 companies, newest first. Updated Jan 1, 2027.**
+**84 open at 55 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Truist | [2028 Sales & Trading Summer Analyst (Internship)](https://salesjobs.now/jobs/2028-sales-trading-summer-analyst-internship-e2fc62e3a22b?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $48/hr | Jan 1 |
 | Evolv Technology | [Business Development Intern (Summer 27)](https://salesjobs.now/jobs/business-development-intern-summer-27-32cd10f105b8?utm_source=github&utm_medium=sales-internship-list) | Waltham, MA | $20–$27/hr | Dec 31 |
 | CLEAR | [Revenue Operations Intern](https://salesjobs.now/jobs/revenue-operations-intern-e2a59249194e?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating spring 2027 to spring 2028 · June to August, 10 weeks | New York, NY | $26/hr | Dec 27 |
 | CLEAR | [Revenue Enablement Intern](https://salesjobs.now/jobs/revenue-enablement-intern-c5fafefa940a?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or master's students graduating 2027, 2028 · June to August, 10 weeks | New York, NY | $26/hr | Dec 27 |
@@ -67,8 +68,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Axos | [Treasury Management Sales Intern](https://salesjobs.now/jobs/treasury-management-sales-intern-805a658715a9?utm_source=github&utm_medium=sales-internship-list)<br>May 25 to September 3, 12 weeks | San Diego, CA | $20–$24/hr | Nov 8 |
 | NetApp | [Intern - Sales](https://salesjobs.now/jobs/intern-sales-70399e8bb994?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating 12, 24 months after internship · Starts May, 10 weeks | Rtp, NC and 3 more places |  | Nov 6 |
 | Cadence | [CST Intern - Data Center GTM Intern](https://salesjobs.now/jobs/cst-intern-data-center-gtm-intern-4eaaf756c8e7?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors; exceptional master's students | San Jose, CA | $28.60–$53.12/hr | Nov 2 |
-| KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Clearwater, FL |  | Nov 1 |
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Arlington, VA |  | Nov 1 |
+| KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Clearwater, FL |  | Nov 1 |
 | Hewlett Packard Enterprise | [Sales Cyber Security Intern](https://salesjobs.now/jobs/sales-cyber-security-intern-cc24a4168a3b?utm_source=github&utm_medium=sales-internship-list) | Westford, MA | $26–$30/hr | Oct 27 |
 | Hewlett Packard Enterprise | [Customer Success Manager Intern](https://salesjobs.now/jobs/customer-success-manager-intern-9119b87ac462?utm_source=github&utm_medium=sales-internship-list) | Alpharetta, GA | $35–$41/hr | Oct 27 |
 | Axos | [Enablement Intern](https://salesjobs.now/jobs/enablement-intern-170a71439d93?utm_source=github&utm_medium=sales-internship-list)<br>May 25 to September 3, 12 weeks | Centennial, CO | $20–$25/hr | Oct 26 |

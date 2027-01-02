@@ -5,7 +5,7 @@ description: "8 open sales internships in and around Boston, at ALKU, Bimbo Bake
 
 # Sales internships in Boston: summer and spring 2027
 
-**8 open at 8 companies, newest first. Updated Jan 1, 2027.**
+**8 open at 8 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Boston on SalesJobs.Now](https://salesjobs.now/boston-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

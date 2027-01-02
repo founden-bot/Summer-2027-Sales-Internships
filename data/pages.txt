@@ -21,8 +21,8 @@ https://founden-bot.github.io/Summer-2027-Sales-Internships/states/new-york.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/fields/cpg-sales.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/states/illinois.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/states/michigan.html
-https://founden-bot.github.io/Summer-2027-Sales-Internships/fields/logistics-sales.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/new-york.html
+https://founden-bot.github.io/Summer-2027-Sales-Internships/fields/logistics-sales.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/employers/sherwin-williams.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/fields/cybersecurity-sales.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/chicago.html
@@ -55,10 +55,10 @@ https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/detroit.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/st-louis.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/employers/grainger.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/fields/education-sales.html
+https://founden-bot.github.io/Summer-2027-Sales-Internships/fields/fintech-sales.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/fields/medical-sales.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/states/arizona.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/cities/seattle.html
-https://founden-bot.github.io/Summer-2027-Sales-Internships/fields/fintech-sales.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/states/indiana.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/states/maryland.html
 https://founden-bot.github.io/Summer-2027-Sales-Internships/work/partner-sales.html

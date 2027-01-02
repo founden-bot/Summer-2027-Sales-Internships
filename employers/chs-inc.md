@@ -5,7 +5,7 @@ description: "22 open sales internships at CHS. Updated every day."
 
 # CHS: sales internships (2027)
 
-**22 open, newest first. Updated Jan 1, 2027.**
+**22 open, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [CHS on SalesJobs.Now](https://salesjobs.now/platforms/chs-inc?utm_source=github&utm_medium=sales-internship-list) says how it hires and pays.
 
@@ -28,10 +28,10 @@ Every job here was still on its company's own careers page at our last reading, 
 | CHS | [Agronomy Sales/Operations Intern](https://salesjobs.now/jobs/agronomy-sales-operations-intern-13a28a5fb88a?utm_source=github&utm_medium=sales-internship-list) | Gwinner, ND |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales/Operations Intern](https://salesjobs.now/jobs/agronomy-sales-operations-intern-7ba5c64a76e2?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Valley City, ND |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales/Operations Intern](https://salesjobs.now/jobs/agronomy-sales-operations-intern-8b48375c8e35?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Kindred, ND |  | Mar 20, 2021 |
-| CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-18aa5626c575?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Bridgewater, SD |  | Mar 20, 2021 |
-| CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-464bc99d529b?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Worthing, SD |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-9b3aac25b8dc?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Holdrege, NE |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-eceb2111d9fa?utm_source=github&utm_medium=sales-internship-list)<br>Students in agriculture-related degrees | Mitchell, SD |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-9fb2e1542058?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Lynden, WA |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-6c86218bff87?utm_source=github&utm_medium=sales-internship-list) | Ethan, SD |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-b5c81f1098f5?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Dixon, NE |  | Mar 20, 2021 |
+| CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-18aa5626c575?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Bridgewater, SD |  | Mar 20, 2021 |
+| CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-464bc99d529b?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Worthing, SD |  | Mar 20, 2021 |

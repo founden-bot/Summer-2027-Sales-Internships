@@ -5,7 +5,7 @@ description: "34 open CPG sales internships, at Coca-Cola Beverages Northeast, P
 
 # CPG sales internships: summer and spring 2027
 
-**34 open at 20 companies, newest first. Updated Jan 1, 2027.**
+**34 open at 20 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -40,8 +40,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Bimbo Bakeries USA | [Sales Intern](https://salesjobs.now/jobs/sales-intern-2ec3fc264328?utm_source=github&utm_medium=sales-internship-list) | Wilmington, MA | $19–$21/hr | Oct 12 |
 | Bimbo Bakeries USA | [Sales Intern](https://salesjobs.now/jobs/sales-intern-3b6fb8a71a8f?utm_source=github&utm_medium=sales-internship-list) | Ankeny, IA | $19–$21/hr | Oct 12 |
 | Bimbo Bakeries USA | [Foodservice Sales Intern](https://salesjobs.now/jobs/foodservice-sales-intern-e775353ded25?utm_source=github&utm_medium=sales-internship-list) | Irving, TX | $19–$21/hr | Oct 8 |
-| Pepsi Bottling Ventures | [Sales Intern](https://salesjobs.now/jobs/sales-intern-997dd1dd9984?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship | Winston-Salem, NC |  | Oct 6 |
 | Pepsi Bottling Ventures | [Sales Intern](https://salesjobs.now/jobs/sales-intern-2f319150e47c?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship | North Myrtle Beach, SC |  | Oct 6 |
+| Pepsi Bottling Ventures | [Sales Intern](https://salesjobs.now/jobs/sales-intern-997dd1dd9984?utm_source=github&utm_medium=sales-internship-list)<br>No visa sponsorship | Winston-Salem, NC |  | Oct 6 |
 | Procter & Gamble | [Procter & Gamble - Sales Internship - Summer 2027](https://salesjobs.now/jobs/procter-gamble-sales-internship-summer-2027-e52ab7cd167f?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's students graduating winter 2027 or spring 2028 · 10 weeks · No visa sponsorship | Cincinnati General, OH | $29.00–$50.00/hr | Oct 1 |
 | Clorox | [Sales & Customer Analytics Intern Summer 2027](https://salesjobs.now/jobs/sales-customer-analytics-intern-summer-2027-c8675f9818c3?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors graduating Dec 2027, May 2028 · US citizens and permanent residents only · GPA 3.0 or higher · Housing stipend |  | $20–$28/hr | Sep 23 |
 | Keurig Dr Pepper | [Summer 2027 Intern - Field Sales Management (Irving, TX)](https://salesjobs.now/jobs/summer-2027-intern-field-sales-management-irving-tx-8c796dabac02?utm_source=github&utm_medium=sales-internship-list)<br>Juniors graduating Fall 2027 or Spring 2028 · June 7 to August 13 · No visa sponsorship | Irving, TX | $28.00/hr | Aug 20 |

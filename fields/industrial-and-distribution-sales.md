@@ -5,7 +5,7 @@ description: "317 open industrial and distribution sales internships, at United 
 
 # Industrial and distribution sales internships: summer and spring 2027
 
-**317 open at 77 companies, newest first. Updated Jan 1, 2027.**
+**317 open at 77 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -44,9 +44,9 @@ Every job here was still on its company's own careers page at our last reading, 
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-2444a2440b1b?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | East Chicago, IN |  | Dec 15 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-8ed7ce6a1d6c?utm_source=github&utm_medium=sales-internship-list)<br>Sales or related majors | Cross Lanes, WV |  | Dec 15 |
 | Prysmian | [Sales Intern](https://salesjobs.now/jobs/sales-intern-72cff2a5b7f3?utm_source=github&utm_medium=sales-internship-list)<br>College students, sophomore level or higher · GPA 3.0 or higher | McKinney, TX |  | Dec 15 |
-| Arrive Logistics | [Business Development Internship (Summer 2027)](https://salesjobs.now/jobs/business-development-internship-summer-2027-3d40b5b846be?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors · May 24 to July 30, 10 weeks · Apply by January 6 | Phoenix, AZ |  | Dec 14 |
 | Arrive Logistics | [Business Development Internship (Summer 2027)](https://salesjobs.now/jobs/business-development-internship-summer-2027-729911114da5?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors · May 24 to July 30, 10 weeks | Tampa, FL |  | Dec 14 |
 | Arrive Logistics | [Business Development Internship (Summer 2027)](https://salesjobs.now/jobs/business-development-internship-summer-2027-2dececc7e9d6?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors · May 24 to July 30, 10 weeks | Columbus |  | Dec 14 |
+| Arrive Logistics | [Business Development Internship (Summer 2027)](https://salesjobs.now/jobs/business-development-internship-summer-2027-3d40b5b846be?utm_source=github&utm_medium=sales-internship-list)<br>Rising seniors · May 24 to July 30, 10 weeks · Apply by January 6 | Phoenix, AZ |  | Dec 14 |
 | thyssenkrupp Materials NA | [Sales Intern](https://salesjobs.now/jobs/sales-intern-7bddcf26324a?utm_source=github&utm_medium=sales-internship-list)<br>Current students or graduates within 1 year | Richburg, SC |  | Dec 10 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-8cf3730b2bf5?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | New York, NY | $23.50/hr | Dec 10 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-92b318635179?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | Fort Lauderdale, FL |  | Dec 10 |
@@ -323,10 +323,10 @@ Every job here was still on its company's own careers page at our last reading, 
 | CHS | [Agronomy Sales/Operations Intern](https://salesjobs.now/jobs/agronomy-sales-operations-intern-13a28a5fb88a?utm_source=github&utm_medium=sales-internship-list) | Gwinner, ND |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales/Operations Intern](https://salesjobs.now/jobs/agronomy-sales-operations-intern-7ba5c64a76e2?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Valley City, ND |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales/Operations Intern](https://salesjobs.now/jobs/agronomy-sales-operations-intern-8b48375c8e35?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Kindred, ND |  | Mar 20, 2021 |
-| CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-18aa5626c575?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Bridgewater, SD |  | Mar 20, 2021 |
-| CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-464bc99d529b?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Worthing, SD |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-9b3aac25b8dc?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Holdrege, NE |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-eceb2111d9fa?utm_source=github&utm_medium=sales-internship-list)<br>Students in agriculture-related degrees | Mitchell, SD |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-9fb2e1542058?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Lynden, WA |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-6c86218bff87?utm_source=github&utm_medium=sales-internship-list) | Ethan, SD |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-b5c81f1098f5?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Dixon, NE |  | Mar 20, 2021 |
+| CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-18aa5626c575?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Bridgewater, SD |  | Mar 20, 2021 |
+| CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-464bc99d529b?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Worthing, SD |  | Mar 20, 2021 |

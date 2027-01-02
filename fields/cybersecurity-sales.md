@@ -5,7 +5,7 @@ description: "25 open cybersecurity sales internships, at Palo Alto Networks, Ba
 
 # Cybersecurity sales internships: summer and spring 2027
 
-**25 open at 10 companies, newest first. Updated Jan 1, 2027.**
+**25 open at 10 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -27,8 +27,8 @@ Every job here was still on its company's own careers page at our last reading, 
 | Barracuda Networks | [Sales Enablement Intern](https://salesjobs.now/jobs/sales-enablement-intern-a33dd2a7dc15?utm_source=github&utm_medium=sales-internship-list)<br>June to August · No visa sponsorship | Alpharetta, GA |  | Nov 23 |
 | Barracuda Networks | [Sales Development Intern](https://salesjobs.now/jobs/sales-development-intern-2341b799cae3?utm_source=github&utm_medium=sales-internship-list)<br>June to August · No visa sponsorship | Campbell, CA | $25.00–$31.00/hr OTE | Nov 23 |
 | Cohesity | [Inside Sales Intern (Summer 2027)](https://salesjobs.now/jobs/inside-sales-intern-summer-2027-d83e3a7dda7c?utm_source=github&utm_medium=sales-internship-list)<br>Graduating August 2027 to June 2028 | Heathrow, FL |  | Nov 17 |
-| KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Clearwater, FL |  | Nov 1 |
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Arlington, VA |  | Nov 1 |
+| KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Clearwater, FL |  | Nov 1 |
 | Sprinto | [Field Sales Intern](https://salesjobs.now/jobs/field-sales-intern-71fc4290c9b9?utm_source=github&utm_medium=sales-internship-list)<br>University students graduating in 2026 or 2027 · 12 weeks | San Francisco Bay Area, CA | $20–$40/hr | Oct 20 |
 | KnowBe4 | [Sales Development Representative Intern (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-intern-hybrid-be283b2a691e?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · January 25 to April 16, 12 weeks | Clearwater, FL |  | Oct 6 |
 | KnowBe4 | [Sales Development Representative Intern (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-intern-hybrid-8d7a5844f157?utm_source=github&utm_medium=sales-internship-list)<br>Juniors or seniors · January 25 to April 16, 12 weeks | Arlington, VA |  | Oct 6 |

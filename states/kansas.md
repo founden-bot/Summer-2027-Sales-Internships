@@ -5,7 +5,7 @@ description: "5 open sales internships in Kansas, at United Rentals, Kunkel & As
 
 # Sales internships in Kansas: summer and spring 2027
 
-**5 open at 4 companies, newest first. Updated Jan 1, 2027.**
+**5 open at 4 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Kansas on SalesJobs.Now](https://salesjobs.now/kansas-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

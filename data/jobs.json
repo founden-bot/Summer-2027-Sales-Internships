@@ -1,8 +1,30 @@
 {
  "source": "SalesJobs.Now (https://salesjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "jobs": [
+  {
+   "company": "Truist",
+   "title": "2028 Sales & Trading Summer Analyst (Internship)",
+   "places": [
+    "New York, NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "cities": [
+    "New York"
+   ],
+   "fields": [
+    "tech sales",
+    "fintech sales"
+   ],
+   "kind": "account-executive",
+   "pay": "$48/hr",
+   "season": "Summer 2028",
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/2028-sales-trading-summer-analyst-internship-e2fc62e3a22b?utm_source=github&utm_medium=sales-internship-list"
+  },
   {
    "company": "Marsh McLennan",
    "title": "Sales Intern - Business Insurance",
@@ -2088,43 +2110,6 @@
    "company": "Arrive Logistics",
    "title": "Business Development Internship (Summer 2027)",
    "places": [
-    "Phoenix, AZ"
-   ],
-   "states": [
-    "AZ"
-   ],
-   "cities": [
-    "Phoenix"
-   ],
-   "fields": [
-    "logistics sales",
-    "industrial and distribution sales"
-   ],
-   "kind": "sales-development",
-   "pay": null,
-   "season": "Summer 2027",
-   "posted": "2026-12-14",
-   "url": "https://salesjobs.now/jobs/business-development-internship-summer-2027-3d40b5b846be?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Rising seniors",
-    "May 24 to July 30, 10 weeks",
-    "Apply by January 6"
-   ],
-   "terms": {
-    "end": "2027-07-30",
-    "who": "Rising seniors",
-    "start": "2027-05-24",
-    "weeks": 10,
-    "years": [
-     "junior"
-    ],
-    "deadline": "2027-01-06"
-   }
-  },
-  {
-   "company": "Arrive Logistics",
-   "title": "Business Development Internship (Summer 2027)",
-   "places": [
     "Tampa, FL"
    ],
    "states": [
@@ -2187,6 +2172,43 @@
      "junior"
     ],
     "deadline": "2026-01-06"
+   }
+  },
+  {
+   "company": "Arrive Logistics",
+   "title": "Business Development Internship (Summer 2027)",
+   "places": [
+    "Phoenix, AZ"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "cities": [
+    "Phoenix"
+   ],
+   "fields": [
+    "logistics sales",
+    "industrial and distribution sales"
+   ],
+   "kind": "sales-development",
+   "pay": null,
+   "season": "Summer 2027",
+   "posted": "2026-12-14",
+   "url": "https://salesjobs.now/jobs/business-development-internship-summer-2027-3d40b5b846be?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Rising seniors",
+    "May 24 to July 30, 10 weeks",
+    "Apply by January 6"
+   ],
+   "terms": {
+    "end": "2027-07-30",
+    "who": "Rising seniors",
+    "start": "2027-05-24",
+    "weeks": 10,
+    "years": [
+     "junior"
+    ],
+    "deadline": "2027-01-06"
    }
   },
   {
@@ -9283,13 +9305,13 @@
    "company": "KnowBe4",
    "title": "Sales Development Representative Summer Internship (Hybrid)",
    "places": [
-    "Clearwater, FL"
+    "Arlington, VA"
    ],
    "states": [
-    "FL"
+    "VA"
    ],
    "cities": [
-    "Tampa"
+    "Washington DC"
    ],
    "fields": [
     "tech sales",
@@ -9299,7 +9321,7 @@
    "pay": null,
    "season": "Summer 2027",
    "posted": "2026-11-01",
-   "url": "https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Juniors and seniors",
     "May 24 to August 13, 12 weeks"
@@ -9319,13 +9341,13 @@
    "company": "KnowBe4",
    "title": "Sales Development Representative Summer Internship (Hybrid)",
    "places": [
-    "Arlington, VA"
+    "Clearwater, FL"
    ],
    "states": [
-    "VA"
+    "FL"
    ],
    "cities": [
-    "Washington DC"
+    "Tampa"
    ],
    "fields": [
     "tech sales",
@@ -9335,7 +9357,7 @@
    "pay": null,
    "season": "Summer 2027",
    "posted": "2026-11-01",
-   "url": "https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list",
+   "url": "https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Juniors and seniors",
     "May 24 to August 13, 12 weeks"
@@ -11250,33 +11272,6 @@
    "company": "Pepsi Bottling Ventures",
    "title": "Sales Intern",
    "places": [
-    "Winston-Salem, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "cities": [
-    "Greensboro"
-   ],
-   "fields": [
-    "CPG sales"
-   ],
-   "kind": "account-management",
-   "pay": null,
-   "season": null,
-   "posted": "2026-10-06",
-   "url": "https://salesjobs.now/jobs/sales-intern-997dd1dd9984?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "No visa sponsorship"
-   ],
-   "terms": {
-    "visa": "no"
-   }
-  },
-  {
-   "company": "Pepsi Bottling Ventures",
-   "title": "Sales Intern",
-   "places": [
     "North Myrtle Beach, SC"
    ],
    "states": [
@@ -11293,6 +11288,33 @@
    "season": null,
    "posted": "2026-10-06",
    "url": "https://salesjobs.now/jobs/sales-intern-2f319150e47c?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "No visa sponsorship"
+   ],
+   "terms": {
+    "visa": "no"
+   }
+  },
+  {
+   "company": "Pepsi Bottling Ventures",
+   "title": "Sales Intern",
+   "places": [
+    "Winston-Salem, NC"
+   ],
+   "states": [
+    "NC"
+   ],
+   "cities": [
+    "Greensboro"
+   ],
+   "fields": [
+    "CPG sales"
+   ],
+   "kind": "account-management",
+   "pay": null,
+   "season": null,
+   "posted": "2026-10-06",
+   "url": "https://salesjobs.now/jobs/sales-intern-997dd1dd9984?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "No visa sponsorship"
    ],
@@ -16244,56 +16266,6 @@
    "company": "CHS",
    "title": "Agronomy Sales Intern",
    "places": [
-    "Bridgewater, SD"
-   ],
-   "states": [
-    "SD"
-   ],
-   "cities": [],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": null,
-   "posted": "2021-03-20",
-   "url": "https://salesjobs.now/jobs/agronomy-sales-intern-18aa5626c575?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Agriculture-related majors"
-   ],
-   "terms": {
-    "who": "Agriculture-related majors"
-   }
-  },
-  {
-   "company": "CHS",
-   "title": "Agronomy Sales Intern",
-   "places": [
-    "Worthing, SD"
-   ],
-   "states": [
-    "SD"
-   ],
-   "cities": [],
-   "fields": [
-    "industrial and distribution sales"
-   ],
-   "kind": "account-executive",
-   "pay": null,
-   "season": null,
-   "posted": "2021-03-20",
-   "url": "https://salesjobs.now/jobs/agronomy-sales-intern-464bc99d529b?utm_source=github&utm_medium=sales-internship-list",
-   "facts": [
-    "Agriculture-related majors"
-   ],
-   "terms": {
-    "who": "Agriculture-related majors"
-   }
-  },
-  {
-   "company": "CHS",
-   "title": "Agronomy Sales Intern",
-   "places": [
     "Holdrege, NE"
    ],
    "states": [
@@ -16402,6 +16374,56 @@
    "season": null,
    "posted": "2021-03-20",
    "url": "https://salesjobs.now/jobs/agronomy-sales-intern-b5c81f1098f5?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Agriculture-related majors"
+   ],
+   "terms": {
+    "who": "Agriculture-related majors"
+   }
+  },
+  {
+   "company": "CHS",
+   "title": "Agronomy Sales Intern",
+   "places": [
+    "Bridgewater, SD"
+   ],
+   "states": [
+    "SD"
+   ],
+   "cities": [],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2021-03-20",
+   "url": "https://salesjobs.now/jobs/agronomy-sales-intern-18aa5626c575?utm_source=github&utm_medium=sales-internship-list",
+   "facts": [
+    "Agriculture-related majors"
+   ],
+   "terms": {
+    "who": "Agriculture-related majors"
+   }
+  },
+  {
+   "company": "CHS",
+   "title": "Agronomy Sales Intern",
+   "places": [
+    "Worthing, SD"
+   ],
+   "states": [
+    "SD"
+   ],
+   "cities": [],
+   "fields": [
+    "industrial and distribution sales"
+   ],
+   "kind": "account-executive",
+   "pay": null,
+   "season": null,
+   "posted": "2021-03-20",
+   "url": "https://salesjobs.now/jobs/agronomy-sales-intern-464bc99d529b?utm_source=github&utm_medium=sales-internship-list",
    "facts": [
     "Agriculture-related majors"
    ],

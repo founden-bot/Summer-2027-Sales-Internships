@@ -1,11 +1,11 @@
 ---
 title: "Account executive internships: summer and spring 2027"
-description: "216 open account executive internships, at United Rentals, Uline, CHS and others. Updated every day."
+description: "217 open account executive internships, at United Rentals, Uline, CHS and others. Updated every day."
 ---
 
 # Account executive internships: summer and spring 2027
 
-**216 open at 84 companies, newest first. Updated Jan 1, 2027.**
+**217 open at 85 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Truist | [2028 Sales & Trading Summer Analyst (Internship)](https://salesjobs.now/jobs/2028-sales-trading-summer-analyst-internship-e2fc62e3a22b?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $48/hr | Jan 1 |
 | Marsh McLennan | [Sales Intern - Business Insurance](https://salesjobs.now/jobs/sales-intern-business-insurance-0c9755662031?utm_source=github&utm_medium=sales-internship-list) | Cedar Rapids, IA |  | Dec 31 |
 | Evolv Technology | [Business Development Intern (Summer 27)](https://salesjobs.now/jobs/business-development-intern-summer-27-32cd10f105b8?utm_source=github&utm_medium=sales-internship-list) | Waltham, MA | $20–$27/hr | Dec 31 |
 | CDW | [2027 Sales Contact Center Internship - Holmdel](https://salesjobs.now/jobs/2027-sales-contact-center-internship-holmdel-350e88cf02da?utm_source=github&utm_medium=sales-internship-list) | Bell Works | $19/hr | Dec 30 |
@@ -222,10 +223,10 @@ Every job here was still on its company's own careers page at our last reading, 
 | CHS | [Energy Sales Intern](https://salesjobs.now/jobs/energy-sales-intern-4ed2b62e3a80?utm_source=github&utm_medium=sales-internship-list)<br>Energy, agriculture or related majors | Inver Grove Heights, MN |  | Mar 20, 2021 |
 | CHS | [Energy Sales Intern](https://salesjobs.now/jobs/energy-sales-intern-5e2b547675fe?utm_source=github&utm_medium=sales-internship-list)<br>Energy, agriculture or related majors | Inver Grove Heights, MN |  | Mar 20, 2021 |
 | CHS | [Energy Sales Intern](https://salesjobs.now/jobs/energy-sales-intern-aaf747682c77?utm_source=github&utm_medium=sales-internship-list) | Inver Grove Heights, MN |  | Mar 20, 2021 |
-| CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-18aa5626c575?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Bridgewater, SD |  | Mar 20, 2021 |
-| CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-464bc99d529b?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Worthing, SD |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-9b3aac25b8dc?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Holdrege, NE |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-eceb2111d9fa?utm_source=github&utm_medium=sales-internship-list)<br>Students in agriculture-related degrees | Mitchell, SD |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-9fb2e1542058?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Lynden, WA |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-6c86218bff87?utm_source=github&utm_medium=sales-internship-list) | Ethan, SD |  | Mar 20, 2021 |
 | CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-b5c81f1098f5?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Dixon, NE |  | Mar 20, 2021 |
+| CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-18aa5626c575?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Bridgewater, SD |  | Mar 20, 2021 |
+| CHS | [Agronomy Sales Intern](https://salesjobs.now/jobs/agronomy-sales-intern-464bc99d529b?utm_source=github&utm_medium=sales-internship-list)<br>Agriculture-related majors | Worthing, SD |  | Mar 20, 2021 |

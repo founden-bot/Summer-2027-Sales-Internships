@@ -5,7 +5,7 @@ description: "13 open food and beverage sales internships, at Keurig Dr Pepper, 
 
 # Food and beverage sales internships: summer and spring 2027
 
-**13 open at 9 companies, newest first. Updated Jan 1, 2027.**
+**13 open at 9 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 

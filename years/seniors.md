@@ -5,7 +5,7 @@ description: "115 open sales internships whose posting says seniors can apply, a
 
 # Sales internships for seniors (2027)
 
-**115 open at 52 companies, newest first. Updated Jan 1, 2027.**
+**115 open at 52 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -67,8 +67,8 @@ This is your year in college today: a posting for rising juniors is for this yea
 | NBCUniversal | [NBC Sports Bay Area & California - Sales & Digital Media Intern - Summer 2027](https://salesjobs.now/jobs/nbc-sports-bay-area-california-sales-digital-media-intern-summer-2027-fca8e5143dd1?utm_source=github&utm_medium=sales-internship-list)<br>Sophomores and up, not spring 2027 graduates · June 7 to August 13 · No visa sponsorship · GPA 3.0 or higher | San Francisco, CA | $19.61/hr | Nov 5 |
 | Ally Logistics | [Sales Internship (Summer 2027)](https://salesjobs.now/jobs/sales-internship-summer-2027-91da42b525ca?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · 12 weeks | Grand Rapids, MI |  | Nov 4 |
 | IMA Financial Group | [Sales Management Intern - Summer 2027](https://salesjobs.now/jobs/sales-management-intern-summer-2027-1564b92d9224?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating Spring 2027 to Spring 2028 | New York, NY | $18–$22/hr | Nov 2 |
-| KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Clearwater, FL |  | Nov 1 |
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-e846c0d4e67a?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Arlington, VA |  | Nov 1 |
+| KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://salesjobs.now/jobs/sales-development-representative-summer-internship-hybrid-f7a30e099313?utm_source=github&utm_medium=sales-internship-list)<br>Juniors and seniors · May 24 to August 13, 12 weeks | Clearwater, FL |  | Nov 1 |
 | Smithfield Foods | [Fresh Sales Summer Intern](https://salesjobs.now/jobs/fresh-sales-summer-intern-9ef0a5b4be0d?utm_source=github&utm_medium=sales-internship-list)<br>Students who have completed sophomore year · 10 weeks | Smithfield, VA |  | Oct 31 |
 | Allegion | [2027 Summer Intern - Multi-Family Sales & Business Development](https://salesjobs.now/jobs/2027-summer-intern-multi-family-sales-business-development-23a9455ef8ea?utm_source=github&utm_medium=sales-internship-list)<br>Students done with junior year by summer · No visa sponsorship | Wilmington, DE |  | Oct 31 |
 | IMA Financial Group | [Client Experience & Sales Intern - Summer 2027](https://salesjobs.now/jobs/client-experience-sales-intern-summer-2027-0e6ce10ec131?utm_source=github&utm_medium=sales-internship-list)<br>Graduating spring 2027 to spring 2028 | Pasadena, CA | $18–$22/hr | Oct 30 |

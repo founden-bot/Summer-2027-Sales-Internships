@@ -5,7 +5,7 @@ description: "10 open sales internships in Indiana, at United Rentals, Sherwin-W
 
 # Sales internships in Indiana: summer and spring 2027
 
-**10 open at 7 companies, newest first. Updated Jan 1, 2027.**
+**10 open at 7 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. [Indiana on SalesJobs.Now](https://salesjobs.now/indiana-sales-jobs/intern?utm_source=github&utm_medium=sales-internship-list) has the same jobs with filters.
 

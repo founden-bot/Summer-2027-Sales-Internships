@@ -1,11 +1,11 @@
 ---
 title: "Fintech sales internships: summer and spring 2027"
-description: "10 open fintech sales internships, at Axos, BlackRock, Bottomline and others. Updated every day."
+description: "11 open fintech sales internships, at Axos, BlackRock, Bottomline and others. Updated every day."
 ---
 
 # Fintech sales internships: summer and spring 2027
 
-**10 open at 9 companies, newest first. Updated Jan 1, 2027.**
+**11 open at 10 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline. The field is what the company sells, so one company can be in two.
 
@@ -13,6 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Truist | [2028 Sales & Trading Summer Analyst (Internship)](https://salesjobs.now/jobs/2028-sales-trading-summer-analyst-internship-e2fc62e3a22b?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $48/hr | Jan 1 |
 | State Street | [Sales Enablement- Summer internship - CRD](https://salesjobs.now/jobs/sales-enablement-summer-internship-crd-c188d36658f8?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or Master's students | Burlington, MA | $41,600–$65,000/yr | Dec 17 |
 | BlackRock | [2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional Wealth - Chicago](https://salesjobs.now/jobs/2027-quantitative-masters-internship-program-sales-relationship-management-588ae5b95a5c?utm_source=github&utm_medium=sales-internship-list)<br>Quantitative master's students graduating Sept 2027, July 2028 | Chicago, IL | $5,500–$7,500/mo | Dec 9 |
 | HSBC | [Markets - Sales and Trading - Internship](https://salesjobs.now/jobs/markets-sales-and-trading-internship-dbaea28d75f3?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2028 to June 2029 · June 5 to August 13, 10 weeks · No visa sponsorship · GPA 3.2 or higher | New York, NY |  | Dec 1 |
