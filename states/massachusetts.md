@@ -13,7 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Evolv Technology | [Business Development Intern (Summer 27)](https://salesjobs.now/jobs/business-development-intern-summer-27-32cd10f105b8?utm_source=github&utm_medium=sales-internship-list) | Waltham, MA | $20–$27/hr | Dec 31 |
+| Evolv Technology | [Business Development Intern (Summer 27)](https://salesjobs.now/jobs/business-development-intern-summer-27-32cd10f105b8?utm_source=github&utm_medium=sales-internship-list)<br>Students returning to school after summer 2027 · 10 weeks | Waltham, MA | $20–$27/hr | Dec 31 |
 | Johnson Controls | [BEST Sales Intern - Fire](https://salesjobs.now/jobs/best-sales-intern-fire-9672f73258f6?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate or graduate students | Canton, MA | $20.00–$23.50/hr | Dec 21 |
 | State Street | [Sales Enablement- Summer internship - CRD](https://salesjobs.now/jobs/sales-enablement-summer-internship-crd-c188d36658f8?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or Master's students | Burlington, MA | $41,600–$65,000/yr | Dec 17 |
 | InterSystems | [Sales Operations Intern](https://salesjobs.now/jobs/sales-operations-intern-908dbcbbfbb7?utm_source=github&utm_medium=sales-internship-list)<br>June 1 to August 20, 12 weeks | Boston, MA |  | Dec 17 |

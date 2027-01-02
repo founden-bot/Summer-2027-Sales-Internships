@@ -13,7 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Truist | [2028 Sales & Trading Summer Analyst (Internship)](https://salesjobs.now/jobs/2028-sales-trading-summer-analyst-internship-e2fc62e3a22b?utm_source=github&utm_medium=sales-internship-list) | New York, NY | $48/hr | Jan 1 |
+| Truist | [2028 Sales & Trading Summer Analyst (Internship)](https://salesjobs.now/jobs/2028-sales-trading-summer-analyst-internship-e2fc62e3a22b?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2028 to June 2029 · 10 weeks · No visa sponsorship | New York, NY | $48/hr | Jan 1 |
 | CLEAR | [Revenue Operations Intern](https://salesjobs.now/jobs/revenue-operations-intern-e2a59249194e?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating spring 2027 to spring 2028 · June to August, 10 weeks | New York, NY | $26/hr | Dec 27 |
 | CLEAR | [Revenue Enablement Intern](https://salesjobs.now/jobs/revenue-enablement-intern-c5fafefa940a?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or master's students graduating 2027, 2028 · June to August, 10 weeks | New York, NY | $26/hr | Dec 27 |
 | CLEAR | [Channel Partnerships MBA Intern](https://salesjobs.now/jobs/channel-partnerships-mba-intern-e6d6848b4a85?utm_source=github&utm_medium=sales-internship-list)<br>MBA students graduating Spring 2027, Spring 2028 · June to August, 10 weeks | New York, NY | $30/hr | Dec 27 |

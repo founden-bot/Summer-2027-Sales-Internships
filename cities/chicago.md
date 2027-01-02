@@ -13,7 +13,7 @@ Every job here was still on its company's own careers page at our last reading, 
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| CDW | [2027 Sales Contact Center Internship - Chicago](https://salesjobs.now/jobs/2027-sales-contact-center-internship-chicago-670c48686adf?utm_source=github&utm_medium=sales-internship-list) | Chicago, IL and 1 more place | $19/hr | Dec 30 |
+| CDW | [2027 Sales Contact Center Internship - Chicago](https://salesjobs.now/jobs/2027-sales-contact-center-internship-chicago-670c48686adf?utm_source=github&utm_medium=sales-internship-list)<br>Undergrads graduating December 2027 or May 2028 · June 2 to August 6, 10 weeks · No visa sponsorship | Chicago, IL and 1 more place | $19/hr | Dec 30 |
 | Codal | [Sales Intern - Summer 2027 Internship](https://salesjobs.now/jobs/sales-intern-summer-2027-internship-db369316723e?utm_source=github&utm_medium=sales-internship-list)<br>Graduating December 2027 or May 2028 · Starts June 1, 10 weeks | Chicago, IL | $27–$34/hr | Dec 28 |
 | Uline | [Outside Sales Internship - Summer 2027](https://salesjobs.now/jobs/outside-sales-internship-summer-2027-f2d75b9338a5?utm_source=github&utm_medium=sales-internship-list)<br>College sophomores and juniors only | Chicago, IL | $22/hr | Dec 23 |
 | United Rentals | [Sales Intern (Paid)](https://salesjobs.now/jobs/sales-intern-paid-8e832f84aba7?utm_source=github&utm_medium=sales-internship-list)<br>Students in sales or related majors | Chicago, IL | $20.45–$30.70/hr | Dec 15 |

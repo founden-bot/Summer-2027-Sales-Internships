@@ -1,11 +1,11 @@
 ---
 title: "Sales internships for freshmen (2027)"
-description: "14 open sales internships whose posting says freshmen can apply, at Johnson Controls, Micron, Motorola Solutions and others. Updated every day."
+description: "16 open sales internships whose posting says freshmen can apply, at Johnson Controls, Micron, Motorola Solutions and others. Updated every day."
 ---
 
 # Sales internships for freshmen (2027)
 
-**14 open at 11 companies, newest first. Updated Jan 2, 2027.**
+**16 open at 13 companies, newest first. Updated Jan 2, 2027.**
 
 Every job here was still on its company's own careers page at our last reading, and leaves this list when the company takes it down. "Posted" is the day the company put it up, not a deadline.
 
@@ -15,6 +15,7 @@ This is your year in college today: a posting for rising juniors is for this yea
 
 | Company | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Evolv Technology | [Business Development Intern (Summer 27)](https://salesjobs.now/jobs/business-development-intern-summer-27-32cd10f105b8?utm_source=github&utm_medium=sales-internship-list)<br>Students returning to school after summer 2027 · 10 weeks | Waltham, MA | $20–$27/hr | Dec 31 |
 | Johnson Controls | [BEST Sales Intern - Fire](https://salesjobs.now/jobs/best-sales-intern-fire-9672f73258f6?utm_source=github&utm_medium=sales-internship-list)<br>Undergraduate or graduate students | Canton, MA | $20.00–$23.50/hr | Dec 21 |
 | Honeywell | [Sales- Summer 2027 Intern](https://salesjobs.now/jobs/sales-summer-2027-intern-b75ce825a57c?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 or later · Apply by March 31 · No visa sponsorship · GPA 3.0 or higher · Relocation help and short-term housing |  | $20.00–$41.50/hr | Dec 16 |
 | Johnson Controls | [Life Safety Fire Systems Sales Representative Intern](https://salesjobs.now/jobs/life-safety-fire-systems-sales-representative-intern-743c54fc7329?utm_source=github&utm_medium=sales-internship-list)<br>Full-time students, sophomore standing by internship · No visa sponsorship | Roswell, GA | $20.00–$23.50/hr | Dec 10 |
@@ -28,4 +29,5 @@ This is your year in college today: a posting for rising juniors is for this yea
 | Motorola Solutions | [Global Sales Operations - 2027 Internship](https://salesjobs.now/jobs/global-sales-operations-2027-internship-1f228b7657b1?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating December 2027 or later · No visa sponsorship | Chicago, IL |  | Oct 31 |
 | Motorola Solutions | [COEE Presales System Engineer (2027 Internship)](https://salesjobs.now/jobs/coee-presales-system-engineer-2027-internship-1e696bd9d10f?utm_source=github&utm_medium=sales-internship-list)<br>Bachelor's or master's students graduating December 2027+ | Chicago, IL |  | Oct 26 |
 | Sherwin-Williams | [2027 Management and Sales Summer Internship (Fresno)](https://salesjobs.now/jobs/2027-management-and-sales-summer-internship-fresno-d0aab50683d5?utm_source=github&utm_medium=sales-internship-list)<br>College students, juniors and seniors preferred · 10 weeks · No visa sponsorship | Fresno, CA |  | Oct 20 |
+| Qualcomm | [Sales & Business Development Internship - Summer 2027](https://salesjobs.now/jobs/sales-business-development-internship-summer-2027-f0a34a1a1cd4?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating November 2027 or later · 11 weeks · No visa sponsorship · Possible housing and moving help | San Diego, CA | $17–$98/hr | Sep 30 |
 | SWBC | [Sales Intern](https://salesjobs.now/jobs/sales-intern-bf31be32d18d?utm_source=github&utm_medium=sales-internship-list)<br>Students graduating May 2027 or later | San Antonio, TX |  | Sep 24 |
